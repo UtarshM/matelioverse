@@ -62,7 +62,7 @@ export default function AboutPage() {
 
           <div style={{ borderRadius: 20, overflow: 'hidden', boxShadow: '0 12px 36px rgba(0,0,0,0.08)' }}>
             <img
-              src="https://api.matelioverse.com/assets/86b3e000-054c-47b6-ba67-c8cb893ce26d"
+              src="/images/heavy-plant-freight.jpg"
               alt="Matelioverse Supply Chain Intelligence"
               style={{ width: '100%', height: '100%', objectFit: 'cover' }}
             />

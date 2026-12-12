@@ -14,7 +14,7 @@ export default function Footer() {
             <div className="footer-logo-wrap">
               <Link href="/">
                 <img
-                  src="https://api.matelioverse.com/assets/e0847d46-2489-475e-8dfc-e7b520e1df15"
+                  src="/logo-white.svg"
                   alt="Matelioverse"
                   className="footer-logo-img"
                   width={180}

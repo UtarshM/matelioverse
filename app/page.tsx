@@ -49,7 +49,7 @@ export default function HomePage() {
         <div className="site-container">
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 16 }}>
             {/* Left: Value Proposition */}
-            <div style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
+            <div className="hero-value-row" style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
               <div style={{ background: 'rgba(249, 121, 56, 0.2)', color: 'var(--primary-orange)', padding: '6px 14px', borderRadius: 20, fontSize: 12, fontWeight: 900, textTransform: 'uppercase', letterSpacing: '0.5px', display: 'flex', alignItems: 'center', gap: 6 }}>
                 <span>⚡</span> 90-Minute Delivery
               </div>
@@ -387,7 +387,7 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 20 }}>
+          <div className="pc-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 20 }}>
             {filteredInstantProducts.map((prod) => (
               <ProductCard key={prod.id} product={prod} />
             ))}
@@ -417,7 +417,7 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 20 }}>
+          <div className="pc-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 20 }}>
             {heavyMaterials.map((prod) => (
               <ProductCard key={prod.id} product={prod} />
             ))}

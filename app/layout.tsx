@@ -41,9 +41,9 @@ export const metadata: Metadata = {
     description: 'Fast delivery on construction materials with verified private labels: CemXtra, Tuffar TMT, EzyWall AAC, and TileTrendz. Up to ₹25 Lakhs B2B credit line.',
     images: [
       {
-        url: 'https://api.matelioverse.com/assets/e0847d46-2489-475e-8dfc-e7b520e1df15',
-        width: 1200,
-        height: 630,
+        url: 'https://qk.matelioverse.com/logo.png',
+        width: 1024,
+        height: 1024,
         alt: 'Matelioverse Platform',
       },
     ],
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Matelioverse — India’s Smartest Building Materials Platform',
     description: '90-min to same-day delivery for contractors, builders, and dealers across India. Backed by BuilditIndia.',
-    images: ['https://api.matelioverse.com/assets/e0847d46-2489-475e-8dfc-e7b520e1df15'],
+    images: ['https://qk.matelioverse.com/logo.png'],
   },
   robots: {
     index: true,
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: 'https://matelioverse.com/favicon.svg',
+    icon: '/favicon.svg',
   },
 };
 
@@ -80,7 +80,7 @@ export default function RootLayout({
     '@type': 'Organization',
     name: 'Matelioverse',
     url: 'https://matelioverse.com',
-    logo: 'https://api.matelioverse.com/assets/e0847d46-2489-475e-8dfc-e7b520e1df15',
+    logo: 'https://qk.matelioverse.com/logo.png',
     description: "India's smartest quick-commerce building materials platform backed by BuilditIndia.",
     parentOrganization: {
       '@type': 'Organization',

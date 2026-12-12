@@ -526,7 +526,7 @@ export default function CategoriesPage() {
           </div>
         ) : (
           <>
-            <div className="categories-product-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 20 }}>
+            <div className="categories-product-grid pc-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 20 }}>
             {products.map((prod) => (
               <ProductCard key={prod.id} product={prod} />
             ))}

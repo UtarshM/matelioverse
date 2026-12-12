@@ -125,7 +125,7 @@ export default function ProductDetailPage({ params }: Props) {
                 </Link>
               </div>
 
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 20 }}>
+              <div className="pc-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 20 }}>
                 {relatedProducts.map((rel) => (
                   <ProductCard key={rel.id} product={rel} />
                 ))}

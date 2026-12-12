@@ -250,7 +250,7 @@ export default function PromoBannerSlider() {
             >
               {/* Card Top Row: Headlines and Brand Logo */}
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', position: 'relative', zIndex: 3 }}>
-                <div>
+                <div className="promo-text-col" style={{ maxWidth: '58%' }}>
                   <h3
                     style={{
                       fontSize: 22,
@@ -374,10 +374,10 @@ export default function PromoBannerSlider() {
               <div
                 style={{
                   position: 'absolute',
-                  right: 12,
-                  bottom: 12,
-                  width: '46%',
-                  height: '75%',
+                  right: 14,
+                  bottom: 14,
+                  width: '38%',
+                  height: '58%',
                   display: 'flex',
                   alignItems: 'flex-end',
                   justifyContent: 'flex-end',
@@ -392,8 +392,11 @@ export default function PromoBannerSlider() {
                     maxHeight: '100%',
                     maxWidth: '100%',
                     objectFit: 'contain',
-                    filter: 'drop-shadow(0 12px 20px rgba(0, 0, 0, 0.45))',
-                    transform: 'translateY(2px)',
+                    background: '#FFFFFF',
+                    borderRadius: 16,
+                    padding: 6,
+                    boxSizing: 'border-box',
+                    boxShadow: '0 10px 24px rgba(0, 0, 0, 0.35)',
                   }}
                 />
               </div>
@@ -442,8 +445,12 @@ export default function PromoBannerSlider() {
         }
         @media (max-width: 768px) {
           .promo-card {
-            flex: 0 0 84% !important;
+            flex: 0 0 86% !important;
             min-width: 260px !important;
+            height: 220px !important;
+          }
+          .promo-card h3 {
+            font-size: 19px !important;
           }
           .promo-slider-nav-btn {
             display: none !important;

@@ -4128,3 +4128,60 @@ img {
   background: rgba(255, 255, 255, 0.35) !important;
   transform: scale(1.08) !important;
 }
+
+/* ─── Mobile responsive fixes (Dec 2026) ───
+   Many layouts set grid columns inline, which beats normal CSS,
+   so these phone rules use !important on purpose. */
+@media (max-width: 900px) {
+  .contact-layout-2col {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 20px !important;
+  }
+  .contact-layout-2col > * { min-width: 0; }
+}
+
+@media (max-width: 600px) {
+  /* Product lists: 2 cards per row instead of 1 giant card */
+  .pc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+  .pc-grid > * { min-width: 0; }
+  .pc-img { height: 130px !important; }
+  .pc-img img { padding: 8px !important; }
+  .pc-body { padding: 10px !important; }
+  .pc-brand-row { flex-wrap: wrap; gap: 2px; }
+  .pc-brand-row span { font-size: 10px !important; }
+  .pc-name {
+    font-size: 12.5px !important;
+    min-height: 34px !important;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .pc-trust { display: none !important; }
+  .pc-bulk { font-size: 10px !important; padding: 4px !important; }
+  .pc-bulk span:last-child { display: none; }
+  .pc-price-row { flex-direction: column; align-items: stretch !important; gap: 6px; }
+  .pc-price { font-size: 15px !important; }
+  .pc-add .product-initial-add-btn,
+  .pc-add .product-add-stepper-wrap { width: 100%; justify-content: space-between; }
+  .pc-img .sla-badge-instant,
+  .pc-img .sla-badge-scheduled { font-size: 9.5px !important; padding: 2px 6px !important; }
+
+  /* Header logo: keep it readable next to the menu button */
+  .brand-logo-img { height: 24px !important; width: auto !important; max-width: 170px; }
+}
+
+@media (max-width: 600px) {
+  /* Home hero: badge on its own line, never wrapped */
+  .hero-value-row { flex-wrap: wrap; gap: 8px !important; }
+  .hero-value-row > div:first-child { white-space: nowrap; }
+}
+
+@media (max-width: 600px) {
+  /* Paired form fields and depot cards: one per row on phones */
+  .two-col-stack { grid-template-columns: minmax(0, 1fr) !important; }
+}

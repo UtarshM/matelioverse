@@ -55,7 +55,7 @@ export default function ProductCard({ product }: ProductCardProps) {
         className="product-card-hover"
       >
         {/* Image & Badges Container */}
-        <div style={{ position: 'relative', height: 180, background: '#F8FAFC', overflow: 'hidden' }}>
+        <div className="pc-img" style={{ position: 'relative', height: 180, background: '#F8FAFC', overflow: 'hidden' }}>
           <Link href={`/products/${product.slug}`} style={{ display: 'block', width: '100%', height: '100%' }}>
             <img
               src={product.image}
@@ -129,10 +129,10 @@ export default function ProductCard({ product }: ProductCardProps) {
         </div>
 
         {/* Content Body */}
-        <div style={{ padding: '14px 16px', display: 'flex', flexDirection: 'column', flex: 1, justifyContent: 'space-between' }}>
+        <div className="pc-body" style={{ padding: '14px 16px', display: 'flex', flexDirection: 'column', flex: 1, justifyContent: 'space-between' }}>
           <div>
             {/* Brand and Unit */}
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 4 }}>
+            <div className="pc-brand-row" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 4 }}>
               <span style={{ fontSize: 11.5, fontWeight: 800, color: 'var(--primary-orange)', textTransform: 'uppercase' }}>
                 {product.brand}
               </span>
@@ -142,14 +142,14 @@ export default function ProductCard({ product }: ProductCardProps) {
             </div>
 
             {/* Product Name */}
-            <h3 style={{ fontSize: 13.5, fontWeight: 700, color: '#0F172A', lineHeight: 1.35, minHeight: 38, marginBottom: 6 }}>
+            <h3 className="pc-name" style={{ fontSize: 13.5, fontWeight: 700, color: '#0F172A', lineHeight: 1.35, minHeight: 38, marginBottom: 6 }}>
               <Link href={`/products/${product.slug}`} style={{ textDecoration: 'none', color: 'inherit' }}>
                 {product.name}
               </Link>
             </h3>
 
             {/* Trust Badges Row */}
-            <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', marginBottom: 10 }}>
+            <div className="pc-trust" style={{ display: 'flex', gap: 6, flexWrap: 'wrap', marginBottom: 10 }}>
               {product.qrBatchVerified && (
                 <span className="trust-badge-pill" title="Lab Tested Batch Verification">
                   <span style={{ color: 'var(--primary-orange)' }}>✓</span> QR Verified
@@ -166,6 +166,7 @@ export default function ProductCard({ product }: ProductCardProps) {
             {lowestBulkPrice && (
               <button
                 type="button"
+                className="pc-bulk"
                 onClick={() => setIsBulkModalOpen(true)}
                 style={{
                   display: 'flex',
@@ -191,10 +192,10 @@ export default function ProductCard({ product }: ProductCardProps) {
           </div>
 
           {/* Pricing & ADD Button Row */}
-          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginTop: 4 }}>
+          <div className="pc-price-row" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginTop: 4 }}>
             <div>
-              <div style={{ display: 'flex', alignItems: 'baseline', gap: 6 }}>
-                <span style={{ fontSize: 17, fontWeight: 900, color: '#0F172A' }}>
+              <div style={{ display: 'flex', alignItems: 'baseline', gap: 6, flexWrap: 'wrap' }}>
+                <span className="pc-price" style={{ fontSize: 17, fontWeight: 900, color: '#0F172A' }}>
                   ₹{product.sellingPrice}
                 </span>
                 <span style={{ fontSize: 12, color: '#94A3B8', textDecoration: 'line-through' }}>
@@ -207,7 +208,7 @@ export default function ProductCard({ product }: ProductCardProps) {
             </div>
 
             {/* Add / Stepper Button */}
-            <div>
+            <div className="pc-add">
               {quantity === 0 ? (
                 <button
                   type="button"

@@ -161,7 +161,7 @@ export default function TopNav({
 
           <Link href="/" className="brand-logo-wrap" aria-label="Matelioverse Homepage">
             <img
-              src="https://api.matelioverse.com/assets/e0847d46-2489-475e-8dfc-e7b520e1df15"
+              src="/logo.svg"
               alt="Matelioverse — India's Smartest Building Materials Platform"
               className="brand-logo-img"
               width={160}

@@ -24,7 +24,7 @@ export default function MobileDrawer({ isOpen, onClose, onOpenLogin }: MobileDra
       <div className="mobile-drawer-card">
         <div className="mob-drawer-header">
           <img
-            src="https://api.matelioverse.com/assets/e0847d46-2489-475e-8dfc-e7b520e1df15"
+            src="/logo.svg"
             alt="Matelioverse"
             style={{ height: 24, width: 'auto' }}
           />

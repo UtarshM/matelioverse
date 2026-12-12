@@ -196,9 +196,9 @@ export default function LoginModal(props: LoginModalProps = {}) {
         {/* Header Branding */}
         <div style={{ background: 'linear-gradient(135deg, #0E3128 0%, #174237 100%)', padding: '24px 24px 18px 24px', textAlign: 'center', color: '#FFFFFF' }}>
           <img
-            src="https://api.matelioverse.com/assets/e0847d46-2489-475e-8dfc-e7b520e1df15"
+            src="/logo-white.svg"
             alt="Matelioverse"
-            style={{ height: 26, width: 'auto', margin: '0 auto 8px auto', filter: 'brightness(0) invert(1)' }}
+            style={{ height: 26, width: 'auto', margin: '0 auto 8px auto' }}
           />
           <h3 style={{ fontSize: 18, fontWeight: 900, margin: '4px 0 2px 0', color: '#FFFFFF' }}>
             {step === 'otp'
