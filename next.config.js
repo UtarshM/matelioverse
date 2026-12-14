@@ -37,6 +37,18 @@ const nextConfig = {
       },
     ],
   },
+  // Public, read-only catalogue data may be read from other origins (app web build, partners).
+  async headers() {
+    const cors = [
+      { key: 'Access-Control-Allow-Origin', value: '*' },
+      { key: 'Access-Control-Allow-Methods', value: 'GET' },
+    ];
+    return [
+      { source: '/api/products', headers: cors },
+      { source: '/api/categories', headers: cors },
+      { source: '/api/hubs', headers: cors },
+    ];
+  },
   webpack: (config) => {
     config.resolve.alias['@'] = path.resolve(__dirname);
     return config;

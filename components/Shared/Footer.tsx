@@ -42,6 +42,8 @@ export default function Footer() {
               <li><Link href="/partner">matelio STAR Loyalty</Link></li>
               <li><Link href="/about">About Matelioverse</Link></li>
               <li><Link href="/contact">Contact &amp; Hub Addresses</Link></li>
+              <li><Link href="/privacy">Privacy Policy</Link></li>
+              <li><Link href="/delete-account">Delete Account</Link></li>
             </ul>
           </div>
 

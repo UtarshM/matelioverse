@@ -55,10 +55,38 @@ export default function RFQPage() {
     }, 1200);
   };
 
-  const handleFinalSubmit = () => {
-    const id = `BOQ-${Math.floor(10000 + Math.random() * 90000)}`;
-    setQuoteId(id);
-    setIsSubmitted(true);
+  const handleFinalSubmit = async () => {
+    try {
+      const res = await fetch('/api/rfq', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: contactName,
+          phone: mobileNumber.replace(/\D/g, '').slice(-10),
+          company: companyName,
+          city: `${deliveryCity} ${pincode}`.trim(),
+          projectName: projectType,
+          items: selectedCategories.map((material) => ({ material, quantity: 'As per BOQ', unit: '' })),
+          notes: [
+            `Target date: ${targetPourDate}`,
+            `Crane / truck access: ${craneAccess ? 'Yes' : 'No'}`,
+            gstin ? `GSTIN: ${gstin}` : '',
+            uploadedFileName ? `BOQ file selected: ${uploadedFileName} (ask the customer to WhatsApp it)` : '',
+          ]
+            .filter(Boolean)
+            .join('\n'),
+        }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || !data.success) {
+        window.alert(data.message || 'Could not send your request. Please try again or call +91 98249 39888.');
+        return;
+      }
+      setQuoteId(data.quoteId);
+      setIsSubmitted(true);
+    } catch {
+      window.alert('Network error. Please try again or call +91 98249 39888.');
+    }
   };
 
   return (
