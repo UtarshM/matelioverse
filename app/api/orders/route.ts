@@ -2,16 +2,32 @@ import { NextResponse } from 'next/server';
 import { randomInt } from 'crypto';
 import { PRODUCTS } from '@/data/products';
 import { cleanText, escapeHtml, isEmail, isPhone, mailConfig, sendMail } from '../_lib/mailer';
+import { isDbReady, select } from '@/lib/panel/db';
+import { saveNewOrder } from '@/lib/panel/orders';
+import { getHubSettings, hubName, promiseTime, resolveHubId, slaMinutes } from '@/lib/panel/hubs';
+import { HUBS } from '@/data/hubs';
+import type { Order } from '@/lib/panel/constants';
 
 const PRODUCT_BY_ID = new Map(PRODUCTS.map((p) => [p.id, p]));
+
+/** Price changes and hidden products set in Admin → Catalogue. */
+async function loadOverrides(ids: string[]) {
+  try {
+    const rows = await select<{ product_id: string; price: number | null; active: boolean }>('product_overrides', { in: { product_id: ids.filter(Boolean) } });
+    return new Map(rows.map((r) => [r.product_id, r]));
+  } catch {
+    return new Map();
+  }
+}
 const PAYMENT_LABELS: Record<string, string> = {
   cod: 'Cash on delivery',
   upi: 'UPI on delivery',
 };
 
 /**
- * Places an order request. Prices are taken from the catalogue on the server,
- * never from the app. The order is emailed to the sales desk, who confirm by phone.
+ * Places an order. Prices are taken from the catalogue on the server, never from the app.
+ * The order is saved to the database (Admin and Hub panels), copied to the Google
+ * Sheet, and emailed to the sales desk and the customer.
  */
 export async function POST(request: Request) {
   try {
@@ -35,11 +51,15 @@ export async function POST(request: Request) {
     }
 
     const rawItems: any[] = Array.isArray(body?.items) ? body.items.slice(0, 60) : [];
+    const overrides = isDbReady() ? await loadOverrides(rawItems.map((i) => String(i?.id || ''))) : new Map();
     const lines = rawItems
       .map((i) => {
-        const p = PRODUCT_BY_ID.get(String(i?.id || ''));
+        const base = PRODUCT_BY_ID.get(String(i?.id || ''));
+        const o = base ? overrides.get(base.id) : null;
+        if (!base || o?.active === false) return null;
+        const p = o?.price ? { ...base, sellingPrice: Number(o.price) } : base;
         const qty = Math.min(Math.max(parseInt(i?.quantity, 10) || 0, 0), 10000);
-        return p && qty > 0 ? { p, qty, lineTotal: p.sellingPrice * qty } : null;
+        return qty > 0 ? { p, qty, lineTotal: p.sellingPrice * qty } : null;
       })
       .filter(Boolean) as { p: (typeof PRODUCTS)[number]; qty: number; lineTotal: number }[];
 
@@ -47,13 +67,32 @@ export async function POST(request: Request) {
       return NextResponse.json({ success: false, message: 'Your cart is empty or has items we no longer sell.' }, { status: 400 });
     }
 
-    const subtotal = lines.reduce((s, l) => s + l.lineTotal, 0);
-    const deliveryFee = subtotal >= 499 ? 0 : 49;
-    const handlingFee = 9;
-    const total = subtotal + deliveryFee + handlingFee;
+    const hubId = resolveHubId(hub);
+    const hubInfo = HUBS.find((h) => h.id === hubId)!;
+    const settings = await getHubSettings(hubId);
+    if (!settings.open) {
+      return NextResponse.json(
+        { success: false, message: `The ${hubName(hubId)} hub is closed right now. Please choose another hub or call +91 98249 39888.` },
+        { status: 409 }
+      );
+    }
 
-    if (!mailConfig().ready) {
-      console.error('Order received but email is not configured (SMTP_PASS).');
+    const subtotal = lines.reduce((s, l) => s + l.lineTotal, 0);
+    if (settings.min_order > 0 && subtotal < settings.min_order) {
+      return NextResponse.json(
+        { success: false, message: `Minimum order at ${hubName(hubId)} is ₹${settings.min_order.toLocaleString('en-IN')}.` },
+        { status: 400 }
+      );
+    }
+    const deliveryFee = subtotal >= settings.free_above ? 0 : settings.delivery_fee;
+    const handlingFee = settings.handling_fee;
+    const total = subtotal + deliveryFee + handlingFee;
+    const anyScheduled = lines.some((l) => l.p.slaType === 'scheduled');
+    const deliveryType: 'instant' | 'scheduled' = anyScheduled || settings.fast_paused ? 'scheduled' : 'instant';
+
+    const dbReady = isDbReady();
+    if (!dbReady && !mailConfig().ready) {
+      console.error('Order received but neither the database nor email is configured.');
       return NextResponse.json(
         { success: false, message: 'Online ordering is temporarily unavailable. Please call +91 98249 39888 to order.' },
         { status: 503 }
@@ -61,6 +100,57 @@ export async function POST(request: Request) {
     }
 
     const orderId = `MAT-${new Date().toISOString().slice(2, 10).replace(/-/g, '')}-${randomInt(1000, 10000)}`;
+    const now = new Date();
+    const record: Order = {
+      id: orderId,
+      created_at: now.toISOString(),
+      updated_at: now.toISOString(),
+      hub_id: hubId,
+      status: 'new',
+      delivery_type: deliveryType,
+      promise_at: promiseTime(now, deliveryType, slaMinutes(hubInfo.instantSla)).toISOString(),
+      customer_name: name,
+      phone,
+      email: email || null,
+      business_name: businessName || null,
+      gstin: gstin || null,
+      address,
+      notes: cleanText(body?.notes, 500) || null,
+      payment_method: payment as 'cod' | 'upi',
+      payment_status: 'pending',
+      items: lines.map((l) => ({
+        id: l.p.id,
+        name: l.p.name,
+        brand: l.p.brand,
+        unit: l.p.unit,
+        price: l.p.sellingPrice,
+        qty: l.qty,
+        picked: null,
+        image: l.p.image,
+        slaType: l.p.slaType,
+      })),
+      subtotal,
+      delivery_fee: deliveryFee,
+      handling_fee: handlingFee,
+      total,
+      dispatch: null,
+      source: cleanText(body?.source, 20) || 'app',
+      stock_deducted: false,
+    };
+
+    let saved = false;
+    if (dbReady) {
+      try {
+        await saveNewOrder(record);
+        saved = true;
+      } catch (e) {
+        console.error('Could not save order to the database:', e);
+        if (!mailConfig().ready) {
+          return NextResponse.json({ success: false, message: 'Could not place the order. Please try again.' }, { status: 500 });
+        }
+      }
+    }
+
     const rupee = (n: number) => `₹${n.toLocaleString('en-IN')}`;
     const rowsHtml = lines
       .map(
@@ -75,24 +165,29 @@ export async function POST(request: Request) {
       <h2>New order ${orderId}</h2>
       <p><b>${escapeHtml(name)}</b> · +91 ${escapeHtml(phone)}${email ? ` · ${escapeHtml(email)}` : ''}<br>
       ${businessName ? `${escapeHtml(businessName)}<br>` : ''}${gstin ? `GSTIN: ${escapeHtml(gstin)}<br>` : ''}
-      Hub: ${escapeHtml(hub || '-')} · Payment: ${PAYMENT_LABELS[payment]}</p>
+      Hub: ${escapeHtml(hubName(hubId))} · ${deliveryType === 'instant' ? 'Fast delivery' : 'Scheduled delivery'} · Payment: ${PAYMENT_LABELS[payment]}</p>
       <p><b>Site address:</b><br>${escapeHtml(address)}</p>
       <table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse">
         <tr><th>Item</th><th>Qty</th><th>Price</th><th>Total</th></tr>${rowsHtml}
       </table>
       <p>${escapeHtml(summaryText)}</p>
-      <p>Placed from the Matelio app/website. Call the customer to confirm stock and delivery time.</p>`;
+      <p>Placed from the Matelio app/website.${saved ? ' Open it in the Admin panel: /admin/orders/' + orderId : ' Call the customer to confirm stock and delivery time.'}</p>`;
 
-    const { salesTo } = mailConfig();
-    await sendMail({
-      to: salesTo,
-      replyTo: email || undefined,
-      subject: `New order ${orderId} – ${name} – ${rupee(total)}`,
-      html,
-      text: `New order ${orderId}\n${name} +91 ${phone} ${email}\n${businessName} ${gstin}\nHub: ${hub}\nPayment: ${PAYMENT_LABELS[payment]}\nAddress: ${address}\n\n${rowsText}\n\n${summaryText}`,
-    });
+    const { salesTo, ready: mailReady } = mailConfig();
+    if (mailReady) {
+      const salesMail = sendMail({
+        to: salesTo,
+        replyTo: email || undefined,
+        subject: `New order ${orderId} – ${name} – ${rupee(total)}`,
+        html,
+        text: `New order ${orderId}\n${name} +91 ${phone} ${email}\n${businessName} ${gstin}\nHub: ${hubName(hubId)}\nPayment: ${PAYMENT_LABELS[payment]}\nAddress: ${address}\n\n${rowsText}\n\n${summaryText}`,
+      });
+      // Once the order is saved, a failed email must not fail the order.
+      if (saved) await salesMail.catch((e) => console.error('Sales order email failed:', e));
+      else await salesMail;
+    }
 
-    if (email) {
+    if (email && mailReady) {
       await sendMail({
         to: email,
         subject: `We received your order ${orderId}`,

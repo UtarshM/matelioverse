@@ -30,3 +30,6 @@ yarn-error.log*
 # Scraped cache
 scripts/*.json
 scripts/img_cache/
+
+# Local panel trial data
+.data/

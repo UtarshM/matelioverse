@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { cleanText, escapeHtml, isEmail, isPhone, mailConfig, sendMail } from '../../_lib/mailer';
+import { insert, isDbReady, newId } from '@/lib/panel/db';
 
 /**
  * Account deletion request (Google Play requirement).
@@ -22,14 +23,24 @@ export async function POST(request: Request) {
         { status: 400 }
       );
     }
+    const when = new Date().toISOString();
+    let saved = false;
+    if (isDbReady()) {
+      try {
+        await insert('requests', { id: newId('DEL'), at: when, type: 'deletion', email: email || null, phone: phone || null, reason: reason || null, source, status: 'open' });
+        saved = true;
+      } catch (e) {
+        console.error('Could not save deletion request:', e);
+      }
+    }
     if (!mailConfig().ready) {
+      if (saved) return NextResponse.json({ success: true });
       return NextResponse.json(
         { success: false, message: 'Please email hello@matelioverse.com to delete your account.' },
         { status: 503 }
       );
     }
 
-    const when = new Date().toISOString();
     await sendMail({
       to: mailConfig().salesTo,
       subject: `Account deletion request – ${email || phone}`,
