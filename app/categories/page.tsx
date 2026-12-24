@@ -7,6 +7,7 @@ import { Product } from '@/types';
 import { CURATED_PRODUCTS } from '@/data/curatedProducts';
 import categoryCountsData from '@/data/category_counts.json';
 import ProductCard from '@/components/Commerce/ProductCard';
+import { useDepartments } from '@/lib/useDepartments';
 
 const PVT_BRANDS = [
   'TileTrendz',
@@ -46,6 +47,11 @@ export default function CategoriesPage() {
   const [selectedSla, setSelectedSla] = useState<'all' | 'instant' | 'scheduled'>('all');
   const [onlyPrivateLabels, setOnlyPrivateLabels] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
+  const [correctedQuery, setCorrectedQuery] = useState<string | null>(null);
+  const departments = useDepartments();
+  // The older catalogue's count includes our own brands, which are a department too
+  const allCount =
+    TOTAL_CATALOG_COUNT + departments.reduce((sum, d) => sum + (d.slug === 'dept-own-brands' ? 0 : d.count), 0);
 
   const handleSelectCategory = (slug: string) => {
     setSelectedCategory(slug);
@@ -69,7 +75,7 @@ export default function CategoriesPage() {
         const target = qCat || rawHash;
         if (target) {
           // Direct Category match
-          const catExists = CATEGORIES.find((c) => c.slug === target);
+          const catExists = target.startsWith('dept-') || CATEGORIES.find((c) => c.slug === target);
           if (catExists) {
             setSelectedCategory(target);
             if (qBrand) {
@@ -126,9 +132,11 @@ export default function CategoriesPage() {
       });
       return Array.from(brandSet).slice(0, 16);
     }
+    const department = departments.find((d) => d.slug === selectedCategory);
+    if (department) return department.brands;
     const cat = CATEGORIES.find((c) => c.slug === selectedCategory);
     return cat?.associatedBrands || [];
-  }, [selectedCategory]);
+  }, [selectedCategory, departments]);
 
   const PAGE_SIZE = 36;
   const [currentPage, setCurrentPage] = useState(1);
@@ -150,6 +158,7 @@ export default function CategoriesPage() {
       setIsLoading(true);
       try {
         const params = new URLSearchParams();
+        params.set('catalog', 'all');
         params.set('page', currentPage.toString());
         params.set('limit', PAGE_SIZE.toString());
         if (selectedCategory !== 'all') params.set('category', selectedCategory);
@@ -165,6 +174,7 @@ export default function CategoriesPage() {
           setProducts(data.products || []);
           setTotalProducts(data.total || 0);
           setTotalPages(data.totalPages || 1);
+          setCorrectedQuery(data.correctedQuery || null);
         }
       } catch (err) {
         console.error('Catalog fetch error:', err);
@@ -368,8 +378,33 @@ export default function CategoriesPage() {
                 cursor: 'pointer',
               }}
             >
-              All Categories ({TOTAL_CATALOG_COUNT.toLocaleString()})
+              All Categories ({allCount.toLocaleString('en-IN')})
             </button>
+
+            {departments.map((d) => {
+              const isSelected = selectedCategory === d.slug;
+              return (
+                <button
+                  key={d.slug}
+                  id={d.slug}
+                  type="button"
+                  onClick={() => handleSelectCategory(d.slug)}
+                  style={{
+                    padding: '6px 14px',
+                    borderRadius: 20,
+                    fontSize: 12,
+                    fontWeight: 700,
+                    whiteSpace: 'nowrap',
+                    border: 'none',
+                    background: isSelected ? 'var(--primary-orange)' : 'var(--secondary-mint)',
+                    color: isSelected ? '#FFFFFF' : 'var(--secondary-green)',
+                    cursor: 'pointer',
+                  }}
+                >
+                  {d.name} ({d.count})
+                </button>
+              );
+            })}
 
             {CATEGORIES.map((cat) => {
               const isSelected = selectedCategory === cat.slug;
@@ -474,10 +509,13 @@ export default function CategoriesPage() {
           <div style={{ fontSize: 14, color: '#64748B' }}>
             Showing <strong>{totalProducts > 0 ? (currentPage - 1) * PAGE_SIZE + 1 : 0}–{Math.min(currentPage * PAGE_SIZE, totalProducts)}</strong> of <strong>{totalProducts.toLocaleString()}</strong> verified materials
             {selectedCategory !== 'all' && (
-              <span> in <em>{CATEGORIES.find((c) => c.slug === selectedCategory)?.name}</em></span>
+              <span> in <em>{[...departments, ...CATEGORIES].find((c) => c.slug === selectedCategory)?.name}</em></span>
             )}
             {selectedBrand !== 'all' && (
               <span> by <strong>{selectedBrand}</strong></span>
+            )}
+            {correctedQuery && (
+              <span> for “{correctedQuery}”</span>
             )}
           </div>
           <Link

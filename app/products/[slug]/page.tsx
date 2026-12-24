@@ -2,7 +2,13 @@ import React from 'react';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { PRODUCTS } from '@/data/products';
+import { PRODUCTS as SITE_PRODUCTS } from '@/data/products';
+import { APP_PRODUCTS, collapseVariants, variantsOf } from '@/lib/appCatalogue';
+import { departmentOf } from '@/lib/departments';
+import type { Product } from '@/types';
+
+// Links shared from the app open here too
+const PRODUCTS = [...SITE_PRODUCTS, ...APP_PRODUCTS];
 import ProductCard from '@/components/Commerce/ProductCard';
 import ProductDetailClient from './ProductDetailClient';
 
@@ -27,7 +33,7 @@ export function generateMetadata({ params }: Props): Metadata {
 
   return {
     title: `${product.name} | Direct Wholesale Price | Matelioverse`,
-    description: `${product.name} (${product.brand}) available at ₹${product.sellingPrice} per ${product.unit}. ${product.description.slice(0, 150)}... Certified by BuilditIndia.`,
+    description: `${product.name} (${product.brand}) available at ₹${product.sellingPrice} per ${product.unit}.${product.description ? ` ${product.description.slice(0, 150)}...` : ''}${product.qrBatchVerified ? ' Certified by BuilditIndia.' : ''}`,
     openGraph: {
       title: `${product.name} — Matelioverse`,
       description: `Buy ${product.name} with wholesale slab pricing. Delivery SLA: ${product.deliverySla}.`,
@@ -49,9 +55,22 @@ export default function ProductDetailPage({ params }: Props) {
     notFound();
   }
 
-  const relatedProducts = PRODUCTS.filter(
-    (p) => p.categorySlug === product.categorySlug && p.id !== product.id
+  // Suggestions stay within the product's own catalogue; other sizes of an app product count as one
+  const related = (p: Product) => p.categorySlug === product.categorySlug && p.id !== product.id;
+  const relatedProducts = (
+    SITE_PRODUCTS.includes(product)
+      ? SITE_PRODUCTS.filter(related)
+      : collapseVariants(APP_PRODUCTS.filter((p) => related(p) && (!p.variantGroup || p.variantGroup !== product.variantGroup)))
   ).slice(0, 4);
+
+  const isAppProduct = !SITE_PRODUCTS.includes(product);
+  const categoryHref = isAppProduct ? `/categories?category=${departmentOf(product.id)?.dept}` : `/categories#${product.categorySlug}`;
+  const sizes = (product.variantGroup ? variantsOf(product.variantGroup) : []).map((p) => ({
+    slug: p.slug,
+    label: p.variantLabel || p.unit,
+    price: p.sellingPrice,
+    inStock: p.inStock,
+  }));
 
   const jsonLdProduct = {
     '@context': 'https://schema.org',
@@ -73,11 +92,13 @@ export default function ProductDetailPage({ params }: Props) {
       availability: product.inStock ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
       itemCondition: 'https://schema.org/NewCondition',
     },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: product.rating,
-      reviewCount: product.reviewCount,
-    },
+    ...(product.reviewCount > 0 && {
+      aggregateRating: {
+        '@type': 'AggregateRating',
+        ratingValue: product.rating,
+        reviewCount: product.reviewCount,
+      },
+    }),
   };
 
   return (
@@ -95,7 +116,7 @@ export default function ProductDetailPage({ params }: Props) {
             <span>›</span>
             <Link href="/categories" style={{ textDecoration: 'none', color: '#64748B' }}>Categories</Link>
             <span>›</span>
-            <Link href={`/categories#${product.categorySlug}`} style={{ textDecoration: 'none', color: '#64748B' }}>
+            <Link href={categoryHref} style={{ textDecoration: 'none', color: '#64748B' }}>
               {product.category}
             </Link>
             <span>›</span>
@@ -103,7 +124,7 @@ export default function ProductDetailPage({ params }: Props) {
           </div>
 
           {/* Interactive PDP Client Component */}
-          <ProductDetailClient product={product} />
+          <ProductDetailClient key={product.id} product={product} sizes={sizes} />
 
           {/* Related Items Section */}
           {relatedProducts.length > 0 && (
@@ -118,7 +139,7 @@ export default function ProductDetailPage({ params }: Props) {
                   </p>
                 </div>
                 <Link
-                  href={`/categories#${product.categorySlug}`}
+                  href={categoryHref}
                   style={{ fontSize: 13, fontWeight: 700, color: 'var(--primary-orange)', textDecoration: 'none' }}
                 >
                   View Category ›

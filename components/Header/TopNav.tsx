@@ -78,7 +78,7 @@ export default function TopNav({
     }
     const timer = setTimeout(async () => {
       try {
-        const res = await fetch(`/api/products?q=${encodeURIComponent(q)}&limit=6`);
+        const res = await fetch(`/api/products?catalog=all&q=${encodeURIComponent(q)}&limit=6`);
         if (res.ok) {
           const data = await res.json();
           setApiProducts(data.products || []);
@@ -129,7 +129,7 @@ export default function TopNav({
     const matchingBrands = Array.from(brandSet).slice(0, 4);
 
     return { products: matchingProds, categories: matchingCats, brands: matchingBrands };
-  }, [searchQuery]);
+  }, [searchQuery, apiProducts]);
 
   const handleSearchSubmit = (e?: React.FormEvent) => {
     if (e) e.preventDefault();

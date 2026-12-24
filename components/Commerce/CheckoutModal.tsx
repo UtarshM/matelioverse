@@ -1,9 +1,8 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { useCart } from '@/context/CartContext';
 import { useLocation } from '@/context/LocationContext';
-import OrderTrackingModal from '@/components/Commerce/OrderTrackingModal';
 
 export default function CheckoutModal() {
   const { isCheckoutOpen, setIsCheckoutOpen, items, totalAmount, clearCart } = useCart();
@@ -18,27 +17,74 @@ export default function CheckoutModal() {
     isB2B: true,
     companyName: '',
     gstin: '',
-    paymentMethod: 'pod',
+    paymentMethod: 'cod',
     creditBand: '₹5 Lakhs',
   });
 
   const [isSuccess, setIsSuccess] = useState(false);
   const [orderId, setOrderId] = useState('');
-  const [isTrackingOpen, setIsTrackingOpen] = useState(false);
+  const [orderTotal, setOrderTotal] = useState(0);
+  const [isSending, setIsSending] = useState(false);
+  const [error, setError] = useState('');
+  const lastRequest = useRef<{ key: string; id: string } | null>(null);
 
   if (!isCheckoutOpen) return null;
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    const generatedId = `MAT-${Math.floor(100000 + Math.random() * 900000)}`;
-    setOrderId(generatedId);
-    setIsSuccess(true);
-    clearCart();
+    if (isSending) return;
+    setIsSending(true);
+    setError('');
+    const notes = [
+      formData.unloadingNotes,
+      formData.paymentMethod === 'credit' ? `Credit band asked for: ${formData.creditBand}` : '',
+    ].filter(Boolean).join(' | ');
+    const order = {
+      channel: 'web',
+      customer: {
+        name: formData.fullName,
+        phone: formData.phone,
+        businessName: formData.isB2B ? formData.companyName : '',
+        gstin: formData.isB2B ? formData.gstin : '',
+      },
+      address: `${formData.address} (Pincode ${pincode})`,
+      hub: currentHub.name,
+      paymentMethod: formData.paymentMethod,
+      notes,
+      items: items.map((i) => ({ id: i.product.id, quantity: i.quantity })),
+    };
+    // The same order sent again (the reply was lost) keeps its number
+    const key = JSON.stringify(order);
+    if (lastRequest.current?.key !== key) {
+      lastRequest.current = { key, id: `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 12)}` };
+    }
+    try {
+      const res = await fetch('/api/orders', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...order, requestId: lastRequest.current.id }),
+      });
+      const data = await res.json().catch(() => null);
+      if (!res.ok || !data?.orderId) {
+        setError(data?.message || 'Could not place the order. Please try again.');
+        return;
+      }
+      lastRequest.current = null;
+      setOrderId(data.orderId);
+      setOrderTotal(Number(data.total) || 0);
+      setIsSuccess(true);
+      clearCart();
+    } catch {
+      setError('Could not send the order. Check your internet connection and try again.');
+    } finally {
+      setIsSending(false);
+    }
   };
 
   const handleClose = () => {
     setIsCheckoutOpen(false);
     setIsSuccess(false);
+    setError('');
   };
 
   return (
@@ -57,10 +103,10 @@ export default function CheckoutModal() {
               <span style={{ fontSize: 22 }}>⚡</span>
               <div>
                 <h3 style={{ fontSize: 16, fontWeight: 800, color: '#0F172A', margin: 0 }}>
-                  {isSuccess ? 'Dispatch Commenced' : 'Instant Site Delivery & Checkout'}
+                  {isSuccess ? 'Order Received' : 'Site Delivery & Checkout'}
                 </h3>
                 <p style={{ fontSize: 12, color: '#64748B', margin: '2px 0 0 0' }}>
-                  90-Min Quick Fulfillment via {currentHub.name} Hub ({pincode})
+                  Delivered from {currentHub.name} Hub ({pincode})
                 </p>
               </div>
             </div>
@@ -76,21 +122,21 @@ export default function CheckoutModal() {
                   ✓
                 </div>
                 <h4 style={{ fontSize: 20, fontWeight: 800, color: '#0F172A', marginBottom: 8 }}>
-                  Order Dispatched to Site!
+                  Order Received!
                 </h4>
                 <p style={{ fontSize: 13.5, color: '#64748B', marginBottom: 16, lineHeight: 1.5 }}>
-                  Order <strong>#{orderId}</strong> is assigned to our <strong>{currentHub.name} Express Fleet</strong>. Estimated arrival: <strong>90–120 minutes</strong>.
+                  Order <strong>#{orderId}</strong> · Total <strong>₹{orderTotal.toLocaleString('en-IN')}</strong>. Our team will call you on <strong>+91 {formData.phone}</strong> to confirm stock and delivery time.
                 </p>
 
                 <div style={{ background: '#F8FAFC', border: '1px solid #E2E8F0', borderRadius: 12, padding: 14, textAlign: 'left', marginBottom: 20, fontSize: 13 }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 4 }}>
                     <span style={{ color: '#64748B' }}>Payment Method:</span>
                     <strong style={{ color: '#0F172A', textTransform: 'uppercase' }}>
-                      {formData.paymentMethod === 'credit_line'
+                      {formData.paymentMethod === 'credit'
                         ? `Matelio Credit (${formData.creditBand} · 90-Day)`
-                        : formData.paymentMethod === 'pod'
+                        : formData.paymentMethod === 'cod'
                         ? 'Pay on Delivery (POD)'
-                        : 'Instant Online UPI'}
+                        : 'UPI on delivery'}
                     </strong>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 4 }}>
@@ -106,35 +152,12 @@ export default function CheckoutModal() {
                   {formData.gstin && (
                     <div style={{ display: 'flex', justifyContent: 'space-between' }}>
                       <span style={{ color: '#64748B' }}>GST Invoice:</span>
-                      <strong style={{ color: '#047857' }}>{formData.gstin} (18% ITC Verified)</strong>
+                      <strong style={{ color: '#047857' }}>{formData.gstin}</strong>
                     </div>
                   )}
                 </div>
 
                 <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
-                  <button
-                    type="button"
-                    onClick={() => setIsTrackingOpen(true)}
-                    style={{
-                      flex: 1,
-                      background: 'var(--primary-orange)',
-                      color: '#FFFFFF',
-                      fontWeight: 800,
-                      fontSize: 13.5,
-                      padding: '12px 16px',
-                      borderRadius: 10,
-                      border: 'none',
-                      cursor: 'pointer',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      gap: 6,
-                      boxShadow: '0 4px 12px rgba(249, 121, 56, 0.3)',
-                    }}
-                  >
-                    <span>🚚 Live Fleet Telematics</span>
-                  </button>
-
                   <a
                     href={`https://wa.me/919824939888?text=Hello%20Matelioverse,%20I%20placed%20order%20${orderId}%20for%20site%20delivery.`}
                     target="_blank"
@@ -191,7 +214,7 @@ export default function CheckoutModal() {
                   }}
                 >
                   <div style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 12, fontWeight: 700, color: 'var(--secondary-green)' }}>
-                    <span>⚡</span> 90-Min Express Site Dispatch Guaranteed
+                    <span>📞</span> We call you to confirm stock and delivery time
                   </div>
                   <span style={{ fontSize: 11, fontWeight: 800, color: '#047857' }}>NO MIN ORDER</span>
                 </div>
@@ -299,8 +322,8 @@ export default function CheckoutModal() {
                         justifyContent: 'space-between',
                         padding: '10px 14px',
                         borderRadius: 10,
-                        border: `1.5px solid ${formData.paymentMethod === 'pod' ? 'var(--primary-orange)' : '#CBD5E1'}`,
-                        background: formData.paymentMethod === 'pod' ? 'var(--primary-orange-light)' : '#FFFFFF',
+                        border: `1.5px solid ${formData.paymentMethod === 'cod' ? 'var(--primary-orange)' : '#CBD5E1'}`,
+                        background: formData.paymentMethod === 'cod' ? 'var(--primary-orange-light)' : '#FFFFFF',
                         cursor: 'pointer',
                       }}
                     >
@@ -308,9 +331,9 @@ export default function CheckoutModal() {
                         <input
                           type="radio"
                           name="paymentMethod"
-                          value="pod"
-                          checked={formData.paymentMethod === 'pod'}
-                          onChange={() => setFormData({ ...formData, paymentMethod: 'pod' })}
+                          value="cod"
+                          checked={formData.paymentMethod === 'cod'}
+                          onChange={() => setFormData({ ...formData, paymentMethod: 'cod' })}
                           style={{ accentColor: 'var(--primary-orange)' }}
                         />
                         <div>
@@ -329,8 +352,8 @@ export default function CheckoutModal() {
                         justifyContent: 'space-between',
                         padding: '10px 14px',
                         borderRadius: 10,
-                        border: `1.5px solid ${formData.paymentMethod === 'online' ? 'var(--primary-orange)' : '#CBD5E1'}`,
-                        background: formData.paymentMethod === 'online' ? 'var(--primary-orange-light)' : '#FFFFFF',
+                        border: `1.5px solid ${formData.paymentMethod === 'upi' ? 'var(--primary-orange)' : '#CBD5E1'}`,
+                        background: formData.paymentMethod === 'upi' ? 'var(--primary-orange-light)' : '#FFFFFF',
                         cursor: 'pointer',
                       }}
                     >
@@ -338,14 +361,14 @@ export default function CheckoutModal() {
                         <input
                           type="radio"
                           name="paymentMethod"
-                          value="online"
-                          checked={formData.paymentMethod === 'online'}
-                          onChange={() => setFormData({ ...formData, paymentMethod: 'online' })}
+                          value="upi"
+                          checked={formData.paymentMethod === 'upi'}
+                          onChange={() => setFormData({ ...formData, paymentMethod: 'upi' })}
                           style={{ accentColor: 'var(--primary-orange)' }}
                         />
                         <div>
-                          <div style={{ fontSize: 13, fontWeight: 700, color: '#0F172A' }}>Instant Online (UPI / Card / QR)</div>
-                          <div style={{ fontSize: 11, color: '#64748B' }}>Zero transaction fee, instant payment receipt</div>
+                          <div style={{ fontSize: 13, fontWeight: 700, color: '#0F172A' }}>UPI on Delivery</div>
+                          <div style={{ fontSize: 11, color: '#64748B' }}>Scan and pay when the material arrives</div>
                         </div>
                       </div>
                       <span style={{ fontSize: 16 }}>⚡</span>
@@ -358,8 +381,8 @@ export default function CheckoutModal() {
                         flexDirection: 'column',
                         padding: '10px 14px',
                         borderRadius: 10,
-                        border: `1.5px solid ${formData.paymentMethod === 'credit_line' ? '#D97706' : '#CBD5E1'}`,
-                        background: formData.paymentMethod === 'credit_line' ? '#FEF3C7' : '#FFFFFF',
+                        border: `1.5px solid ${formData.paymentMethod === 'credit' ? '#D97706' : '#CBD5E1'}`,
+                        background: formData.paymentMethod === 'credit' ? '#FEF3C7' : '#FFFFFF',
                         cursor: 'pointer',
                       }}
                     >
@@ -368,9 +391,9 @@ export default function CheckoutModal() {
                           <input
                             type="radio"
                             name="paymentMethod"
-                            value="credit_line"
-                            checked={formData.paymentMethod === 'credit_line'}
-                            onChange={() => setFormData({ ...formData, paymentMethod: 'credit_line' })}
+                            value="credit"
+                            checked={formData.paymentMethod === 'credit'}
+                            onChange={() => setFormData({ ...formData, paymentMethod: 'credit' })}
                             style={{ accentColor: '#D97706' }}
                           />
                           <div>
@@ -381,7 +404,7 @@ export default function CheckoutModal() {
                         <span style={{ fontSize: 16 }}>💎</span>
                       </div>
 
-                      {formData.paymentMethod === 'credit_line' && (
+                      {formData.paymentMethod === 'credit' && (
                         <div style={{ marginTop: 10, paddingTop: 10, borderTop: '1px dashed #FCD34D' }}>
                           <div style={{ fontSize: 11.5, fontWeight: 700, color: '#92400E', marginBottom: 6 }}>
                             Select Pre-Approved Credit Band:
@@ -413,9 +436,16 @@ export default function CheckoutModal() {
                   </div>
                 </div>
 
+                {error && (
+                  <div role="alert" style={{ background: '#FEF2F2', color: '#B91C1C', fontWeight: 700, fontSize: 13, borderRadius: 10, padding: 12, marginBottom: 12 }}>
+                    {error}
+                  </div>
+                )}
+
                 {/* Action button */}
                 <button
                   type="submit"
+                  disabled={isSending}
                   className="checkout-action-btn"
                   style={{
                     height: 50,
@@ -424,7 +454,7 @@ export default function CheckoutModal() {
                     boxShadow: '0 4px 16px rgba(249, 121, 56, 0.35)',
                   }}
                 >
-                  <span>CONFIRM 90-MIN DISPATCH</span>
+                  <span>{isSending ? 'SENDING ORDER…' : 'PLACE ORDER'}</span>
                   <span>₹{totalAmount.toLocaleString('en-IN')} →</span>
                 </button>
               </form>
@@ -432,13 +462,6 @@ export default function CheckoutModal() {
           </div>
         </div>
       </div>
-
-      {/* Embedded Live Order Tracker Modal */}
-      <OrderTrackingModal
-        isOpen={isTrackingOpen}
-        onClose={() => setIsTrackingOpen(false)}
-        initialOrderId={orderId}
-      />
     </>
   );
 }

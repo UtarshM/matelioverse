@@ -79,8 +79,8 @@ export default function BulkPricingModal({
                 {product.bulkPricing.map((tier, idx) => {
                   const label = tier.maxQty
                     ? `${tier.minQty} - ${tier.maxQty} ${product.unit}s`
-                    : `${tier.minQty}+ ${product.unit}s (Direct Plant)`;
-                  const saving = product.sellingPrice - tier.pricePerUnit;
+                    : `${tier.minQty}+ ${product.unit}s${product.qrBatchVerified ? ' (Direct Plant)' : ''}`;
+                  const saving = Math.round((product.sellingPrice - tier.pricePerUnit) * 100) / 100;
                   return (
                     <tr key={idx} style={{ borderBottom: '1px solid #F1F5F9', background: 'var(--secondary-mint)' }}>
                       <td style={{ padding: '10px 14px', fontWeight: 700, color: 'var(--secondary-green)' }}>{label}</td>

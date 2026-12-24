@@ -34,7 +34,8 @@ export default function ProductCard({ product }: ProductCardProps) {
     updateQuantity(product.id, quantity + 1);
   };
 
-  const lowestBulkPrice = product.bulkPricing && product.bulkPricing.length > 0
+  // Sizes have their own bulk prices, shown on the product page
+  const lowestBulkPrice = product.inStock && (product.variantCount || 1) === 1 && product.bulkPricing && product.bulkPricing.length > 0
     ? product.bulkPricing[product.bulkPricing.length - 1].pricePerUnit
     : null;
 
@@ -198,25 +199,39 @@ export default function ProductCard({ product }: ProductCardProps) {
                 <span className="pc-price" style={{ fontSize: 17, fontWeight: 900, color: '#0F172A' }}>
                   ₹{product.sellingPrice}
                 </span>
-                <span style={{ fontSize: 12, color: '#94A3B8', textDecoration: 'line-through' }}>
-                  ₹{product.mrp}
-                </span>
+                {product.mrp > product.sellingPrice && (
+                  <span style={{ fontSize: 12, color: '#94A3B8', textDecoration: 'line-through' }}>
+                    ₹{product.mrp}
+                  </span>
+                )}
               </div>
-              <div style={{ fontSize: 10.5, color: '#059669', fontWeight: 700 }}>
-                Save ₹{product.mrp - product.sellingPrice}
-              </div>
+              {product.mrp > product.sellingPrice && (
+                <div style={{ fontSize: 10.5, color: '#059669', fontWeight: 700 }}>
+                  Save ₹{Math.round((product.mrp - product.sellingPrice) * 100) / 100}
+                </div>
+              )}
             </div>
 
             {/* Add / Stepper Button */}
             <div className="pc-add">
-              {quantity === 0 ? (
+              {(product.variantCount || 1) > 1 ? (
+                <Link
+                  href={`/products/${product.slug}`}
+                  className="product-initial-add-btn"
+                  style={{ textDecoration: 'none' }}
+                  aria-label={`Choose a size of ${product.name}`}
+                >
+                  {product.variantCount} sizes
+                </Link>
+              ) : quantity === 0 ? (
                 <button
                   type="button"
                   className="product-initial-add-btn"
                   onClick={handleInitialAdd}
+                  disabled={!product.inStock}
                   aria-label={`Add ${product.name} to cart`}
                 >
-                  + ADD
+                  {product.inStock ? '+ ADD' : 'SOLD OUT'}
                 </button>
               ) : (
                 <div className="product-add-stepper-wrap">

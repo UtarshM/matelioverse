@@ -2,6 +2,7 @@
 
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import { Product, CartItem } from '@/types';
+import { WEB_FREE_DELIVERY_FROM, gstToAdd, unitPrice as priceFor, webDeliveryFee } from '@/lib/pricing';
 
 interface CartContextType {
   items: CartItem[];
@@ -24,22 +25,8 @@ interface CartContextType {
   getItemQuantity: (productId: string) => number;
 }
 
-const FREE_DELIVERY_THRESHOLD = 2500;
-const STANDARD_DELIVERY_FEE = 150;
-
-function calculateTierUnitPrice(product: Product, quantity: number): number {
-  if (!product.bulkPricing || product.bulkPricing.length === 0) {
-    return product.sellingPrice;
-  }
-  // Sort descending by minQty
-  const sortedTiers = [...product.bulkPricing].sort((a, b) => b.minQty - a.minQty);
-  for (const tier of sortedTiers) {
-    if (quantity >= tier.minQty) {
-      return tier.pricePerUnit;
-    }
-  }
-  return product.sellingPrice;
-}
+/** The order API lowers a larger quantity to this. */
+const MAX_QUANTITY = 10000;
 
 const CartContext = createContext<CartContextType | undefined>(undefined);
 
@@ -72,8 +59,8 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   const addToCart = (product: Product, quantity: number = 1) => {
     setItems((prev) => {
       const existing = prev.find((item) => item.product.id === product.id);
-      const newQty = existing ? existing.quantity + quantity : quantity;
-      const unitPrice = calculateTierUnitPrice(product, newQty);
+      const newQty = Math.min((existing?.quantity || 0) + quantity, MAX_QUANTITY);
+      const unitPrice = priceFor(product, newQty);
 
       if (existing) {
         return prev.map((item) =>
@@ -86,7 +73,8 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     });
   };
 
-  const updateQuantity = (productId: string, quantity: number) => {
+  const updateQuantity = (productId: string, wanted: number) => {
+    const quantity = Math.min(wanted, MAX_QUANTITY);
     if (quantity <= 0) {
       removeFromCart(productId);
       return;
@@ -94,7 +82,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     setItems((prev) =>
       prev.map((item) => {
         if (item.product.id === productId) {
-          const unitPrice = calculateTierUnitPrice(item.product, quantity);
+          const unitPrice = priceFor(item.product, quantity);
           return { ...item, quantity, unitPrice };
         }
         return item;
@@ -128,10 +116,10 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   );
 
   const savings = Math.max(0, totalMrp - subtotal);
-  const gstAmount = Math.round(subtotal * 0.18); // 18% standard GST
-  const deliveryFee = subtotal >= FREE_DELIVERY_THRESHOLD || subtotal === 0 ? 0 : STANDARD_DELIVERY_FEE;
+  const gstAmount = gstToAdd(items);
+  const deliveryFee = webDeliveryFee(subtotal);
   const totalAmount = subtotal + gstAmount + deliveryFee;
-  const amountNeededForFreeDelivery = Math.max(0, FREE_DELIVERY_THRESHOLD - subtotal);
+  const amountNeededForFreeDelivery = Math.max(0, WEB_FREE_DELIVERY_FROM - subtotal);
 
   return (
     <CartContext.Provider
@@ -143,7 +131,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
         gstAmount,
         deliveryFee,
         totalAmount,
-        freeDeliveryThreshold: FREE_DELIVERY_THRESHOLD,
+        freeDeliveryThreshold: WEB_FREE_DELIVERY_FROM,
         amountNeededForFreeDelivery,
         isCartOpen,
         isCheckoutOpen,

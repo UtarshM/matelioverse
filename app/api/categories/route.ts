@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { PRODUCTS } from '@/data/products';
+import { DEPARTMENT_LIST } from '@/lib/departments';
 
 /** Category list built from the live catalogue, with counts, a cover image and top sub-categories. */
 function buildCategories() {
@@ -38,10 +39,13 @@ function buildCategories() {
 }
 
 const CATEGORIES = buildCategories();
+const DEPARTMENTS_TOTAL = DEPARTMENT_LIST.reduce((sum, d) => sum + d.count, 0); // sizes of one product count once
 
-export async function GET() {
+/** ?view=departments → merged shopping categories with sub-categories (used by the app). */
+export async function GET(request: Request) {
+  const departments = new URL(request.url).searchParams.get('view') === 'departments';
   return NextResponse.json(
-    { categories: CATEGORIES, total: PRODUCTS.length },
+    { categories: departments ? DEPARTMENT_LIST : CATEGORIES, total: departments ? DEPARTMENTS_TOTAL : PRODUCTS.length },
     { headers: { 'Cache-Control': 'public, s-maxage=3600, stale-while-revalidate=86400' } }
   );
 }

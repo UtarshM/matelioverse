@@ -7,6 +7,7 @@ import { CURATED_PRODUCTS } from '@/data/curatedProducts';
 import { HUBS } from '@/data/hubs';
 import ProductCard from '@/components/Commerce/ProductCard';
 import PromoBannerSlider from '@/components/Commerce/PromoBannerSlider';
+import ShopCategories from '@/components/Commerce/ShopCategories';
 import CreditLineBanner from '@/components/B2B/CreditLineBanner';
 import { useLocation } from '@/context/LocationContext';
 
@@ -197,6 +198,8 @@ export default function HomePage() {
            PROMOTIONAL OFFER BANNER SLIDER
            ========================================================================== */}
       <PromoBannerSlider />
+
+      <ShopCategories />
 
       {/* ==========================================================================
            11,800+ BUILDING MATERIALS DIRECTORY BY CATEGORY (MADOVERBUILDINGS SYNC)

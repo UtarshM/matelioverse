@@ -1,11 +1,19 @@
 'use client';
 
 import React, { useState } from 'react';
+import Link from 'next/link';
 import { Product } from '@/types';
 import { useCart } from '@/context/CartContext';
 import { useLocation } from '@/context/LocationContext';
 
-export default function ProductDetailClient({ product }: { product: Product }) {
+interface Size {
+  slug: string;
+  label: string;
+  price: number;
+  inStock: boolean;
+}
+
+export default function ProductDetailClient({ product, sizes = [] }: { product: Product; sizes?: Size[] }) {
   const { addToCart, setIsCartOpen } = useCart();
   const { currentHub, pincode, openLocationModal } = useLocation();
 
@@ -57,6 +65,13 @@ export default function ProductDetailClient({ product }: { product: Product }) {
               target.src = '/images/product-placeholder.svg';
             }}
           />
+          {(product.imageIsIllustration || product.imageCredit) && (
+            <span style={{ position: 'absolute', bottom: 6, left: 12, right: 12, fontSize: 11, color: '#475569', textAlign: 'center' }}>
+              {[product.imageIsIllustration && 'Image for illustration. The actual product may look different.', product.imageCredit]
+                .filter(Boolean)
+                .join(' ')}
+            </span>
+          )}
 
           {product.discountPercent > 0 && (
             <span
@@ -98,8 +113,8 @@ export default function ProductDetailClient({ product }: { product: Product }) {
           )}
         </div>
 
-        {/* Action Buttons: Datasheet & QR Batch */}
-        <div className="pdp-action-buttons" style={{ display: 'flex', gap: 12, marginTop: 16 }}>
+        {/* Action Buttons: Datasheet & QR Batch. Both promise BIS papers, so only for verified products */}
+        {product.qrBatchVerified && <div className="pdp-action-buttons" style={{ display: 'flex', gap: 12, marginTop: 16 }}>
           <button
             type="button"
             onClick={() => setDownloadModal(true)}
@@ -143,7 +158,7 @@ export default function ProductDetailClient({ product }: { product: Product }) {
           >
             <span>🔍</span> QR Batch Mill Certificate
           </button>
-        </div>
+        </div>}
       </div>
 
       {/* Right: Pricing, Slabs, Unit, Steppers, Specs */}
@@ -164,12 +179,20 @@ export default function ProductDetailClient({ product }: { product: Product }) {
 
         {/* Rating and Reviews */}
         <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 18 }}>
-          <div style={{ display: 'inline-flex', alignItems: 'center', gap: 4, background: '#FEF3C7', color: '#92400E', padding: '3px 8px', borderRadius: 6, fontSize: 12, fontWeight: 800 }}>
-            <span>★</span> {product.rating}
-          </div>
-          <span style={{ fontSize: 13, color: '#64748B' }}>{product.reviewCount} Verified Site Inspections</span>
-          <span style={{ color: '#CBD5E1' }}>•</span>
-          <span style={{ fontSize: 12.5, color: '#047857', fontWeight: 700 }}>✓ In Stock ({currentHub.name} Hub)</span>
+          {product.reviewCount > 0 && (
+            <>
+              <div style={{ display: 'inline-flex', alignItems: 'center', gap: 4, background: '#FEF3C7', color: '#92400E', padding: '3px 8px', borderRadius: 6, fontSize: 12, fontWeight: 800 }}>
+                <span>★</span> {product.rating}
+              </div>
+              <span style={{ fontSize: 13, color: '#64748B' }}>{product.reviewCount} Verified Site Inspections</span>
+              <span style={{ color: '#CBD5E1' }}>•</span>
+            </>
+          )}
+          {product.inStock ? (
+            <span style={{ fontSize: 12.5, color: '#047857', fontWeight: 700 }}>✓ In Stock ({currentHub.name} Hub)</span>
+          ) : (
+            <span style={{ fontSize: 12.5, color: '#B91C1C', fontWeight: 700 }}>Out of stock</span>
+          )}
         </div>
 
         {/* Price Box */}
@@ -178,15 +201,19 @@ export default function ProductDetailClient({ product }: { product: Product }) {
             <span style={{ fontSize: 32, fontWeight: 900, color: '#0F172A' }}>
               ₹{currentUnitPrice.toLocaleString('en-IN')}
             </span>
-            <span style={{ fontSize: 16, color: '#94A3B8', textDecoration: 'line-through' }}>
-              ₹{product.mrp}
-            </span>
-            <span style={{ fontSize: 13, color: '#059669', fontWeight: 800 }}>
-              Save ₹{product.mrp - currentUnitPrice}/{product.unit.split(' ')[0]}
-            </span>
+            {product.mrp > currentUnitPrice && (
+              <>
+                <span style={{ fontSize: 16, color: '#94A3B8', textDecoration: 'line-through' }}>
+                  ₹{product.mrp}
+                </span>
+                <span style={{ fontSize: 13, color: '#059669', fontWeight: 800 }}>
+                  Save ₹{Math.round((product.mrp - currentUnitPrice) * 100) / 100}/{product.unit.split(' ')[0]}
+                </span>
+              </>
+            )}
           </div>
           <div style={{ fontSize: 12, color: '#64748B', marginTop: 4 }}>
-            Unit of Sale: <strong>{product.unit}</strong> · Exclusive of 18% GST (B2B Tax Credit Eligible)
+            Unit of Sale: <strong>{product.unit}</strong> · {product.gstIncluded ? 'Inclusive of GST' : 'Exclusive of 18% GST (B2B Tax Credit Eligible)'}
           </div>
         </div>
 
@@ -208,6 +235,42 @@ export default function ProductDetailClient({ product }: { product: Product }) {
             Change Pincode
           </button>
         </div>
+
+        {sizes.length > 1 && (
+          <div style={{ marginBottom: 24 }}>
+            <div style={{ fontSize: 13, fontWeight: 800, color: '#0F172A', marginBottom: 8 }}>Choose an option ({sizes.length})</div>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+              {sizes.map((s) => {
+                const on = s.slug === product.slug;
+                return (
+                  <Link
+                    key={s.slug}
+                    href={`/products/${s.slug}`}
+                    replace
+                    scroll={false}
+                    aria-current={on ? 'true' : undefined}
+                    style={{
+                      padding: '8px 12px',
+                      borderRadius: 10,
+                      border: `1.5px solid ${on ? 'var(--primary-orange)' : '#CBD5E1'}`,
+                      background: on ? 'var(--primary-orange-light)' : '#FFFFFF',
+                      color: '#0F172A',
+                      fontSize: 13,
+                      fontWeight: 700,
+                      textDecoration: 'none',
+                      opacity: s.inStock ? 1 : 0.55,
+                    }}
+                  >
+                    {s.label}
+                    <span style={{ display: 'block', fontSize: 12, fontWeight: 500, color: '#475569' }}>
+                      {s.inStock ? `₹${s.price.toLocaleString('en-IN')}` : 'Out of stock'}
+                    </span>
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        )}
 
         {/* Wholesale Slab Pricing Table */}
         {product.bulkPricing && product.bulkPricing.length > 0 && (
@@ -237,7 +300,7 @@ export default function ProductDetailClient({ product }: { product: Product }) {
                         }}
                       >
                         <td style={{ padding: '8px 12px' }}>
-                          {tier.maxQty ? `${tier.minQty} - ${tier.maxQty}` : `${tier.minQty}+ (Mill Direct)`} {product.unit}s
+                          {tier.maxQty ? `${tier.minQty} - ${tier.maxQty}` : `${tier.minQty}+${product.qrBatchVerified ? ' (Mill Direct)' : ''}`} {product.unit}s
                         </td>
                         <td style={{ padding: '8px 12px', color: 'var(--primary-orange)', fontWeight: 800 }}>
                           ₹{tier.pricePerUnit}
@@ -279,7 +342,9 @@ export default function ProductDetailClient({ product }: { product: Product }) {
           <button
             type="button"
             onClick={handleAddToCart}
+            disabled={!product.inStock}
             style={{
+              opacity: product.inStock ? 1 : 0.5,
               flex: 1,
               height: 48,
               background: 'var(--primary-orange)',
@@ -292,7 +357,7 @@ export default function ProductDetailClient({ product }: { product: Product }) {
               justifyContent: 'center',
               gap: 10,
               border: 'none',
-              cursor: 'pointer',
+              cursor: product.inStock ? 'pointer' : 'not-allowed',
               boxShadow: '0 4px 16px rgba(0, 168, 107, 0.35)',
             }}
           >
