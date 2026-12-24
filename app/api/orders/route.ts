@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { createHash, randomInt } from 'crypto';
 import { PRODUCTS } from '@/data/products';
 import { APP_PRODUCTS } from '@/lib/appCatalogue';
-import { gstToAdd, unitPrice, webDeliveryFee } from '@/lib/pricing';
+import { unitPrice, webDeliveryFee } from '@/lib/pricing';
 import { cleanText, escapeHtml, isEmail, isPhone, mailConfig, sendMail } from '../_lib/mailer';
 
 const PRODUCT_BY_ID = new Map([...PRODUCTS, ...APP_PRODUCTS].map((p) => [p.id, p]));
@@ -80,12 +80,11 @@ export async function POST(request: Request) {
     }
 
     const subtotal = money(lines.reduce((s, l) => s + l.lineTotal, 0));
-    // The website's cart has its own fees, and adds GST to the products priced without it
+    // The website's cart has its own fees. Prices include GST.
     const isWeb = body?.channel === 'web';
-    const gst = isWeb ? gstToAdd(lines.map((l) => ({ product: l.p, unitPrice: l.price, quantity: l.qty }))) : 0;
     const deliveryFee = isWeb ? webDeliveryFee(subtotal) : subtotal >= 499 ? 0 : 49;
     const handlingFee = isWeb ? 0 : 9;
-    const total = money(subtotal + gst + deliveryFee + handlingFee);
+    const total = money(subtotal + deliveryFee + handlingFee);
 
     if (!mailConfig().ready) {
       console.error('Order received but email is not configured (SMTP_PASS).');
@@ -111,7 +110,7 @@ export async function POST(request: Request) {
       )
       .join('');
     const rowsText = lines.map((l) => `- ${l.p.name} (${l.p.id}) x ${l.qty} ${l.p.unit} @ ${rupee(l.price)} = ${rupee(l.lineTotal)}`).join('\n');
-    const summaryText = `Subtotal ${rupee(subtotal)}${gst ? ` | GST ${rupee(gst)}` : ''} | Delivery ${rupee(deliveryFee)} | Handling ${rupee(handlingFee)} | Total ${rupee(total)} (incl. GST)`;
+    const summaryText = `Subtotal ${rupee(subtotal)} | Delivery ${rupee(deliveryFee)} | Handling ${rupee(handlingFee)} | Total ${rupee(total)} (incl. GST)`;
 
     const html = `
       <h2>New order ${orderId}</h2>
@@ -148,7 +147,6 @@ export async function POST(request: Request) {
       success: true,
       orderId,
       subtotal,
-      ...(isWeb ? { gst } : {}),
       deliveryFee,
       handlingFee,
       total,

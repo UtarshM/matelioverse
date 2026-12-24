@@ -44,8 +44,6 @@ export interface Product {
   variantCount?: number;
   /** The photo shows this type of product, not the exact item sold */
   imageIsIllustration?: boolean;
-  /** The price already includes GST, so the cart adds none (app catalogue) */
-  gstIncluded?: boolean;
   /** Credit line the photo's licence asks for */
   imageCredit?: string;
 }

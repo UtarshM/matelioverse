@@ -2,14 +2,13 @@
 
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import { Product, CartItem } from '@/types';
-import { WEB_FREE_DELIVERY_FROM, gstToAdd, unitPrice as priceFor, webDeliveryFee } from '@/lib/pricing';
+import { WEB_FREE_DELIVERY_FROM, unitPrice as priceFor, webDeliveryFee } from '@/lib/pricing';
 
 interface CartContextType {
   items: CartItem[];
   cartCount: number;
   subtotal: number;
   savings: number;
-  gstAmount: number;
   deliveryFee: number;
   totalAmount: number;
   freeDeliveryThreshold: number;
@@ -116,9 +115,8 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   );
 
   const savings = Math.max(0, totalMrp - subtotal);
-  const gstAmount = gstToAdd(items);
   const deliveryFee = webDeliveryFee(subtotal);
-  const totalAmount = subtotal + gstAmount + deliveryFee;
+  const totalAmount = subtotal + deliveryFee;
   const amountNeededForFreeDelivery = Math.max(0, WEB_FREE_DELIVERY_FROM - subtotal);
 
   return (
@@ -128,7 +126,6 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
         cartCount,
         subtotal,
         savings,
-        gstAmount,
         deliveryFee,
         totalAmount,
         freeDeliveryThreshold: WEB_FREE_DELIVERY_FROM,

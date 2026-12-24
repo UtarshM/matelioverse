@@ -213,7 +213,7 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
             )}
           </div>
           <div style={{ fontSize: 12, color: '#64748B', marginTop: 4 }}>
-            Unit of Sale: <strong>{product.unit}</strong> · {product.gstIncluded ? 'Inclusive of GST' : 'Exclusive of 18% GST (B2B Tax Credit Eligible)'}
+            Unit of Sale: <strong>{product.unit}</strong> · Inclusive of GST
           </div>
         </div>
 

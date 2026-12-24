@@ -11,7 +11,6 @@ export default function CartDrawer() {
     cartCount,
     subtotal,
     savings,
-    gstAmount,
     deliveryFee,
     totalAmount,
     freeDeliveryThreshold,
@@ -175,8 +174,8 @@ export default function CartDrawer() {
             )}
 
             <div className="cart-summary-row">
-              <span>{gstAmount > 0 || !items.some((i) => i.product.gstIncluded) ? 'GST (18% B2B Input Credit)' : 'GST'}</span>
-              <span>{gstAmount > 0 || !items.some((i) => i.product.gstIncluded) ? `₹${gstAmount.toLocaleString('en-IN')}` : 'Included'}</span>
+              <span>GST</span>
+              <span>Included</span>
             </div>
 
             <div className="cart-summary-row">

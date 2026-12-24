@@ -3,7 +3,7 @@ import { PRODUCTS } from '@/data/products';
 import data from '@/data/appCatalogue.json';
 
 /** Products sold in the mobile app. Separate from the website's catalogue in data/products.ts. */
-export const APP_PRODUCTS: Product[] = (data as unknown as Product[]).map((p) => ({ ...p, gstIncluded: true }));
+export const APP_PRODUCTS: Product[] = data as unknown as Product[];
 
 /** Our private-label products stay in the app, in their own category. Price, id and page are the website's. */
 export const OWN_BRANDS: Product[] = PRODUCTS.filter((p) => p.isPrivateLabel).map((p) => ({
