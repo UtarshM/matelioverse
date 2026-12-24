@@ -3,24 +3,25 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { useLocation } from '@/context/LocationContext';
-import { CATEGORIES } from '@/data/categories';
+import { useDepartments } from '@/lib/useDepartments';
 
 const PRIVATE_LABEL_BRANDS = [
-  { name: 'TileTrendz', desc: 'Vitrified & GVT Tiles', slug: 'tiles' },
-  { name: 'Tuffar', desc: 'Fe550D TMT Steel', slug: 'tmt-bars' },
-  { name: 'EzyWall', desc: 'AAC Wall Panels', slug: 'aac-wall-panel' },
-  { name: 'Bondex', desc: 'Tile Adhesives & Grouts', slug: 'adhesive-waterproofing' },
-  { name: 'Sanivo', desc: 'Sanitaryware & Bath', slug: 'bath-fittings-sanitary' },
-  { name: 'HydroLine', desc: 'CPVC & UPVC Pipes', slug: 'plumbing' },
-  { name: 'CemXtra', desc: 'OPC 53 Grade Cement', slug: 'cement' },
-  { name: 'Strongfab', desc: 'Structural Steel', slug: 'structural-steel' },
-  { name: 'ReflectoGlass', desc: 'Architectural Glass', slug: 'tiles' },
+  { name: 'TileTrendz', desc: 'Vitrified & GVT Tiles' },
+  { name: 'Tuffar', desc: 'Fe550D TMT Steel' },
+  { name: 'EzyWall', desc: 'AAC Wall Panels' },
+  { name: 'Bondex', desc: 'Tile Adhesives & Grouts' },
+  { name: 'Sanivo', desc: 'Sanitaryware & Bath' },
+  { name: 'HydroLine', desc: 'CPVC & UPVC Pipes' },
+  { name: 'CemXtra', desc: 'OPC 53 Grade Cement' },
+  { name: 'Strongfab', desc: 'Structural Steel' },
+  { name: 'ReflectoGlass', desc: 'Architectural Glass' },
 ];
 
 export default function SubNav() {
   const { currentHub } = useLocation();
-  const [activeCategorySlug, setActiveCategorySlug] = useState<string>(CATEGORIES[0]?.slug || 'tmt-bars');
-  const activeCat = CATEGORIES.find((c) => c.slug === activeCategorySlug) || CATEGORIES[0];
+  const departments = useDepartments();
+  const [activeCategorySlug, setActiveCategorySlug] = useState('');
+  const activeCat = departments.find((c) => c.slug === activeCategorySlug) || departments[0];
 
   return (
     <>
@@ -63,23 +64,23 @@ export default function SubNav() {
             <div className="categories-dropdown-menu">
               {/* Left Sidebar: 15 Core Categories */}
               <div className="cat-dropdown-sidebar">
-                {CATEGORIES.map((cat) => {
-                  const isActive = activeCategorySlug === cat.slug;
+                {departments.map((cat) => {
+                  const isActive = activeCat?.slug === cat.slug;
                   return (
                     <div
-                      key={cat.id}
+                      key={cat.slug}
                       className={`cat-mega-nav-item ${isActive ? 'active' : ''}`}
                       onMouseEnter={() => setActiveCategorySlug(cat.slug)}
                     >
                       <Link
-                        href={`/categories?category=${cat.slug}#${cat.slug}`}
+                        href={`/categories?category=${cat.slug}`}
                         className="cat-mega-nav-link"
                       >
                         <div className="cat-mega-nav-info">
                           <div className="cat-mega-nav-name">{cat.name}</div>
                           <div className="cat-mega-nav-brands-preview">
-                            {cat.associatedBrands?.slice(0, 3).join(', ')}
-                            {cat.associatedBrands && cat.associatedBrands.length > 3 ? '...' : ''}
+                            {cat.brands.slice(0, 3).join(', ')}
+                            {cat.brands.length > 3 ? '...' : ''}
                           </div>
                         </div>
                         <span className="cat-mega-arrow">›</span>
@@ -118,7 +119,7 @@ export default function SubNav() {
                       {PRIVATE_LABEL_BRANDS.map((pvt) => (
                         <Link
                           key={pvt.name}
-                          href={`/categories?category=${pvt.slug}&brand=${encodeURIComponent(pvt.name)}#${pvt.slug}`}
+                          href={`/categories?brand=${encodeURIComponent(pvt.name)}`}
                           style={{
                             display: 'inline-flex',
                             alignItems: 'center',
@@ -145,29 +146,28 @@ export default function SubNav() {
                       <img src={activeCat.image} alt={activeCat.name} />
                     </div>
                     <div className="cat-mega-detail-meta">
-                      <div className="cat-mega-detail-badge">{activeCat.tag || 'Verified Direct Plant'}</div>
+                      <div className="cat-mega-detail-badge">{activeCat.count} products</div>
                       <h3 className="cat-mega-detail-title">{activeCat.name}</h3>
-                      <p className="cat-mega-detail-desc">{activeCat.description}</p>
                     </div>
                   </div>
 
                   <div className="cat-mega-brands-section">
                     <div className="cat-mega-brands-label">
-                      <span>ASSOCIATED VERIFIED BRANDS</span>
+                      <span>BRANDS</span>
                       <span className="cat-mega-brands-count">
-                        {activeCat.associatedBrands?.length || 0} Brands
+                        {activeCat.brands.length} Brands
                       </span>
                     </div>
 
                     <div className="cat-mega-brands-grid">
-                      {activeCat.associatedBrands?.map((brand) => {
+                      {activeCat.brands.map((brand) => {
                         const isPvt = PRIVATE_LABEL_BRANDS.some(
                           (b) => b.name.toLowerCase() === brand.toLowerCase() || brand.toLowerCase().includes(b.name.toLowerCase())
                         );
                         return (
                           <Link
                             key={brand}
-                            href={`/categories?category=${activeCat.slug}&brand=${encodeURIComponent(brand)}#${activeCat.slug}`}
+                            href={`/categories?category=${activeCat.slug}&brand=${encodeURIComponent(brand)}`}
                             className="cat-mega-brand-chip"
                             title={`Browse ${brand} ${activeCat.name}`}
                             style={
@@ -208,10 +208,10 @@ export default function SubNav() {
 
                   <div className="cat-mega-bottom-cta">
                     <Link
-                      href={`/categories?category=${activeCat.slug}#${activeCat.slug}`}
+                      href={`/categories?category=${activeCat.slug}`}
                       className="cat-mega-explore-btn"
                     >
-                      Explore All {activeCat.name} ({activeCat.itemCount || 10}) →
+                      Explore All {activeCat.name} ({activeCat.count}) →
                     </Link>
                     <div className="cat-mega-sla-pill">
                       ⚡ 90-Min Dispatch Available

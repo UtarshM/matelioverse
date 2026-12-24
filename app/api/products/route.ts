@@ -1,5 +1,4 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { PRODUCTS } from '@/data/products';
 import { APP_LIST, collapseVariants, variantsOf } from '@/lib/appCatalogue';
 import { departmentOf } from '@/lib/departments';
 import { appQuery, buildVocabulary, correctQuery, hasText, normaliseSizes } from '@/lib/search';
@@ -9,8 +8,6 @@ const APP_VOCABULARY = buildVocabulary(APP_LIST);
 const APP_TEXT = new Map(
   APP_LIST.map((p) => [p.id, [p.name, p.brand, p.category, p.subCategory || '', p.description].map(normaliseSizes).join('\n')])
 );
-// Our own brands are already in the app catalogue
-const SITE_WITHOUT_OWN_BRANDS = PRODUCTS.filter((p) => !p.isPrivateLabel);
 
 interface Filters {
   category: string;
@@ -25,18 +22,7 @@ function commonFilters(list: Product[], { sla, pvtOnly }: Filters) {
   return list.filter((p) => (sla === 'all' || p.slaType === sla) && (!pvtOnly || p.isPrivateLabel));
 }
 
-/** The website's older catalogue. */
-function findSite(list: Product[], f: Filters): Product[] {
-  const normBrand = f.brand.toLowerCase();
-  return commonFilters(list, f).filter((p) => {
-    if (f.category !== 'all' && p.categorySlug !== f.category) return false;
-    const productBrand = p.brand.toLowerCase();
-    if (f.brand !== 'all' && !productBrand.includes(normBrand) && !normBrand.includes(productBrand)) return false;
-    return !f.typed || [p.name, p.brand, p.category, p.subCategory || '', p.description].some((s) => s.toLowerCase().includes(f.typed));
-  });
-}
-
-/** The app catalogue: one card per product, words in any order, sizes and local words understood, typos corrected. */
+/** One card per product, words in any order, sizes and local words understood, typos corrected. */
 function findApp(f: Filters): { list: Product[]; correctedQuery: string | null } {
   const { category, sub, brand } = f;
   const filtered = commonFilters(APP_LIST, f).filter((p) => {
@@ -77,19 +63,13 @@ function findApp(f: Filters): { list: Product[]; correctedQuery: string | null }
   return { list: collapseVariants(found), correctedQuery };
 }
 
-/**
- * ?catalog=app → the mobile app's products
- * ?catalog=all → the website's pages: the app's products first, then the older website catalogue
- * neither      → the older website catalogue only (app versions before 1.1.0 use this)
- */
+/** The products of the website and of every app version. `catalog` (sent by the app) makes no difference. */
 export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url);
   const page = parseInt(searchParams.get('page') || '1', 10);
   const limit = parseInt(searchParams.get('limit') || '36', 10);
-  const catalog = searchParams.get('catalog');
-  const isApp = catalog === 'app';
   const group = searchParams.get('group');
-  if (isApp && group) {
+  if (group) {
     const products = variantsOf(group);
     return NextResponse.json({ products, total: products.length, totalPages: 1, page: 1, limit: products.length });
   }
@@ -103,22 +83,7 @@ export async function GET(request: NextRequest) {
     typed: (searchParams.get('q') || '').trim().toLowerCase(),
   };
 
-  let filtered: Product[];
-  let correctedQuery: string | null = null;
-  if (isApp) {
-    ({ list: filtered, correctedQuery } = findApp(filters));
-  } else if (catalog === 'all') {
-    // A category belongs to one of the two catalogues: "dept-cement" is the app's, "cement" the older one
-    const isDepartment = filters.category.startsWith('dept-');
-    const app = filters.category === 'all' || isDepartment ? findApp(filters) : { list: [], correctedQuery: null };
-    const site = isDepartment ? [] : findSite(SITE_WITHOUT_OWN_BRANDS, filters);
-    // A guess at a typo is only useful when nothing matches what was typed
-    const useApp = !app.correctedQuery || !site.length;
-    filtered = useApp ? [...app.list, ...site] : site;
-    correctedQuery = useApp ? app.correctedQuery : null;
-  } else {
-    filtered = findSite(PRODUCTS, filters);
-  }
+  const { list: filtered, correctedQuery } = findApp(filters);
 
   const total = filtered.length;
   const totalPages = Math.ceil(total / limit) || 1;
@@ -133,7 +98,7 @@ export async function GET(request: NextRequest) {
       totalPages,
       page: safePage,
       limit,
-      ...(catalog && { correctedQuery }),
+      correctedQuery,
     },
     {
       headers: {

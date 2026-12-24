@@ -51,14 +51,14 @@ export default function Footer() {
           <div>
             <h4 className="footer-col-h4">PROPRIETARY PRIVATE LABELS</h4>
             <ul className="footer-links-list">
-              <li><Link href="/categories#cement-ggbs">CemXtra (OPC 53 &amp; PPC Cement)</Link></li>
-              <li><Link href="/categories#tmt-steel">Tuffar® (Fe550D TMT Rebars)</Link></li>
-              <li><Link href="/categories#aac-panels">EzyWall (AAC Wall Panels)</Link></li>
-              <li><Link href="/categories#tiles-surfaces">TileTrendz (GVT &amp; Floor Tiles)</Link></li>
-              <li><Link href="/categories#plumbing-pipes">HydroLine (Piping &amp; Fittings)</Link></li>
-              <li><Link href="/categories#sanitaryware">Sanivo (Sanitaryware &amp; CP)</Link></li>
-              <li><Link href="/categories#adhesives-chemicals">Bondex (Tile Adhesives)</Link></li>
-              <li><Link href="/categories#structural-steel">Strongfab (Structural Beams)</Link></li>
+              <li><Link href="/categories?brand=CemXtra">CemXtra (OPC 53 &amp; PPC Cement)</Link></li>
+              <li><Link href="/categories?brand=Tuffar">Tuffar® (Fe550D TMT Rebars)</Link></li>
+              <li><Link href="/categories?brand=EzyWall">EzyWall (AAC Wall Panels)</Link></li>
+              <li><Link href="/categories?brand=TileTrendz">TileTrendz (GVT &amp; Floor Tiles)</Link></li>
+              <li><Link href="/categories?brand=HydroLine">HydroLine (Piping &amp; Fittings)</Link></li>
+              <li><Link href="/categories?brand=Sanivo">Sanivo (Sanitaryware &amp; CP)</Link></li>
+              <li><Link href="/categories?brand=Bondex">Bondex (Tile Adhesives)</Link></li>
+              <li><Link href="/categories?brand=Strongfab">Strongfab (Structural Beams)</Link></li>
             </ul>
           </div>
 
@@ -100,16 +100,15 @@ export default function Footer() {
             </Link>
           </div>
           <div className="footer-cat-pills-flex">
-            <Link href="/categories?category=tmt-bars&brand=Tuffar#tmt-bars" className="footer-cat-pill">Tuffar TMT Steel</Link>
-            <Link href="/categories?category=cement&brand=CemXtra#cement" className="footer-cat-pill">CemXtra Cement</Link>
-            <Link href="/categories?category=aac-wall-panel&brand=EzyWall#aac-wall-panel" className="footer-cat-pill">EzyWall AAC Panels</Link>
-            <Link href="/categories?category=aac-blocks#aac-blocks" className="footer-cat-pill">AAC Blocks (JK &amp; NXT)</Link>
-            <Link href="/categories?category=tiles&brand=TileTrendz#tiles" className="footer-cat-pill">TileTrendz GVT Tiles</Link>
-            <Link href="/categories?category=plumbing&brand=HydroLine#plumbing" className="footer-cat-pill">HydroLine CPVC Pipes</Link>
-            <Link href="/categories?category=bath-fittings-sanitary&brand=Sanivo#bath-fittings-sanitary" className="footer-cat-pill">Sanivo Sanitaryware</Link>
-            <Link href="/categories?category=adhesive-waterproofing&brand=Bondex#adhesive-waterproofing" className="footer-cat-pill">Bondex Adhesives</Link>
-            <Link href="/categories?category=structural-steel&brand=Strongfab#structural-steel" className="footer-cat-pill">Strongfab Structural Steel</Link>
-            <Link href="/categories?category=safety-equipment#safety-equipment" className="footer-cat-pill">SafeSite Safety PPE</Link>
+            <Link href="/categories?brand=Tuffar" className="footer-cat-pill">Tuffar TMT Steel</Link>
+            <Link href="/categories?brand=CemXtra" className="footer-cat-pill">CemXtra Cement</Link>
+            <Link href="/categories?brand=EzyWall" className="footer-cat-pill">EzyWall AAC Panels</Link>
+            <Link href="/categories?brand=TileTrendz" className="footer-cat-pill">TileTrendz GVT Tiles</Link>
+            <Link href="/categories?brand=HydroLine" className="footer-cat-pill">HydroLine CPVC Pipes</Link>
+            <Link href="/categories?brand=Sanivo" className="footer-cat-pill">Sanivo Sanitaryware</Link>
+            <Link href="/categories?brand=Bondex" className="footer-cat-pill">Bondex Adhesives</Link>
+            <Link href="/categories?brand=Strongfab" className="footer-cat-pill">Strongfab Structural Steel</Link>
+            <Link href="/categories?category=dept-safety" className="footer-cat-pill">Safety &amp; Workwear</Link>
           </div>
         </div>
 

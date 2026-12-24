@@ -1,11 +1,10 @@
 'use client';
 
-import React, { useState, useMemo, useEffect } from 'react';
+import React, { Suspense, useState, useMemo, useEffect } from 'react';
 import Link from 'next/link';
-import { CATEGORIES } from '@/data/categories';
+import { useSearchParams } from 'next/navigation';
 import { Product } from '@/types';
-import { CURATED_PRODUCTS } from '@/data/curatedProducts';
-import categoryCountsData from '@/data/category_counts.json';
+import { PRODUCTS as OWN_BRANDS } from '@/data/products';
 import ProductCard from '@/components/Commerce/ProductCard';
 import { useDepartments } from '@/lib/useDepartments';
 
@@ -23,23 +22,27 @@ const PVT_BRANDS = [
   'ReflectoGlass',
 ];
 
-const CATEGORY_ALIASES: Record<string, { categorySlug: string; brand?: string }> = {
-  'tmt-steel': { categorySlug: 'tmt-bars', brand: 'Tuffar' },
-  'tmt': { categorySlug: 'tmt-bars' },
-  'steel': { categorySlug: 'tmt-bars' },
-  'cement-ggbs': { categorySlug: 'cement', brand: 'CemXtra' },
-  'aac-panels': { categorySlug: 'aac-wall-panel', brand: 'EzyWall' },
-  'tiles-surfaces': { categorySlug: 'tiles', brand: 'TileTrendz' },
-  'plumbing-pipes': { categorySlug: 'plumbing', brand: 'HydroLine' },
-  'sanitaryware': { categorySlug: 'bath-fittings-sanitary', brand: 'Sanivo' },
-  'adhesives-chemicals': { categorySlug: 'adhesive-waterproofing', brand: 'Bondex' },
-  'structural-steel': { categorySlug: 'structural-steel', brand: 'Strongfab' },
-  'safety-equipment': { categorySlug: 'safety-equipment', brand: 'SafeSite' },
-  'architectural-glass': { categorySlug: 'tiles' },
+/** Categories of the older website, so that saved links still open something useful. */
+const OLD_CATEGORIES: Record<string, string> = {
+  cement: 'dept-cement', 'cement-ggbs': 'dept-cement', 'building-materials': 'dept-cement', 'false-ceiling-and-drywall': 'dept-cement',
+  tiles: 'dept-tiling', 'tiles-surfaces': 'dept-tiling', 'adhesives-chemicals': 'dept-adhesives', 'adhesive-waterproofing': 'dept-waterproofing',
+  paints: 'dept-paints', 'paints-putty-and-coatings': 'dept-paints', 'plywood-and-boards': 'dept-plywood', laminates: 'dept-plywood',
+  electrical: 'dept-electrical', lighting: 'dept-electrical', fans: 'dept-electrical',
+  bathroom: 'dept-bath', sanitaryware: 'dept-bath', 'bath-fittings-sanitary': 'dept-bath', kitchen: 'dept-furniture',
+  'hardware-and-fittings': 'dept-tools', 'tools-equipment-and-safety': 'dept-tools', 'safety-equipment': 'dept-safety',
+  plumbing: 'dept-plumbing', 'plumbing-pipes': 'dept-plumbing',
+  'tmt-bars': 'dept-own-brands', 'tmt-steel': 'dept-own-brands', 'structural-steel': 'dept-own-brands', 'aac-panels': 'dept-own-brands', 'aac-wall-panel': 'dept-own-brands',
 };
 
-const CATEGORY_COUNTS: Record<string, number> = categoryCountsData;
-const TOTAL_CATALOG_COUNT = 11822;
+/** Tells the page when a link changed the address, also while the page is already open. */
+function UrlWatcher({ onChange }: { onChange: (params: URLSearchParams) => void }) {
+  const params = useSearchParams();
+  useEffect(() => {
+    onChange(new URLSearchParams(params));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [params]);
+  return null;
+}
 
 export default function CategoriesPage() {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
@@ -49,93 +52,32 @@ export default function CategoriesPage() {
   const [searchQuery, setSearchQuery] = useState('');
   const [correctedQuery, setCorrectedQuery] = useState<string | null>(null);
   const departments = useDepartments();
-  // The older catalogue's count includes our own brands, which are a department too
-  const allCount =
-    TOTAL_CATALOG_COUNT + departments.reduce((sum, d) => sum + (d.slug === 'dept-own-brands' ? 0 : d.count), 0);
+  const allCount = departments.reduce((sum, d) => sum + d.count, 0);
 
   const handleSelectCategory = (slug: string) => {
     setSelectedCategory(slug);
     setSelectedBrand('all');
   };
 
-  // Auto-select category, brand, and search query from URL search params or hash
-  useEffect(() => {
-    const syncFromUrl = () => {
-      if (typeof window !== 'undefined') {
-        const searchParams = new URLSearchParams(window.location.search);
-        const qCat = searchParams.get('category');
-        const qBrand = searchParams.get('brand');
-        const qSearch = searchParams.get('q') || searchParams.get('search');
-        const rawHash = (window.location.hash || '').replace(/^#/, '').trim();
-
-        if (qSearch !== null && qSearch !== undefined) {
-          setSearchQuery(qSearch);
-        }
-
-        const target = qCat || rawHash;
-        if (target) {
-          // Direct Category match
-          const catExists = target.startsWith('dept-') || CATEGORIES.find((c) => c.slug === target);
-          if (catExists) {
-            setSelectedCategory(target);
-            if (qBrand) {
-              setSelectedBrand(qBrand);
-            } else {
-              setSelectedBrand('all');
-            }
-            return;
-          }
-
-          // Alias match
-          if (CATEGORY_ALIASES[target]) {
-            const alias = CATEGORY_ALIASES[target];
-            setSelectedCategory(alias.categorySlug);
-            if (qBrand) {
-              setSelectedBrand(qBrand);
-            } else if (alias.brand) {
-              setSelectedBrand(alias.brand);
-            } else {
-              setSelectedBrand('all');
-            }
-            return;
-          }
-
-          // Direct Brand match
-          const brandMatch = PVT_BRANDS.find((b) => b.toLowerCase() === target.toLowerCase());
-          if (brandMatch) {
-            setSelectedCategory('all');
-            setSelectedBrand(brandMatch);
-            return;
-          }
-        }
-
-        if (qBrand) {
-          setSelectedBrand(qBrand);
-        }
-      }
-    };
-
-    syncFromUrl();
-    window.addEventListener('hashchange', syncFromUrl);
-    window.addEventListener('popstate', syncFromUrl);
-    return () => {
-      window.removeEventListener('hashchange', syncFromUrl);
-      window.removeEventListener('popstate', syncFromUrl);
-    };
-  }, []);
+  /** Shows what the link asks for. Anything the link does not mention goes back to "all". */
+  const showFromUrl = (params: URLSearchParams) => {
+    const brand = params.get('brand') || 'all';
+    // Older links name the category after the "#"
+    const target = params.get('category') || window.location.hash.replace(/^#/, '').trim();
+    const ownBrand = PVT_BRANDS.find((b) => b.toLowerCase() === target.toLowerCase());
+    const isOldLink = !target.startsWith('dept-');
+    // Old links put our own brands in other categories: there the brand alone finds them
+    setSelectedCategory((isOldLink ? brand === 'all' && !ownBrand && OLD_CATEGORIES[target] : target) || 'all');
+    setSelectedBrand(ownBrand || brand);
+    setSearchQuery(params.get('q') || params.get('search') || '');
+    setSelectedSla('all');
+    setOnlyPrivateLabels(false);
+  };
 
   const activeBrands = useMemo(() => {
-    if (selectedCategory === 'all') {
-      const brandSet = new Set<string>();
-      CATEGORIES.forEach((c) => {
-        c.associatedBrands?.forEach((b) => brandSet.add(b));
-      });
-      return Array.from(brandSet).slice(0, 16);
-    }
-    const department = departments.find((d) => d.slug === selectedCategory);
-    if (department) return department.brands;
-    const cat = CATEGORIES.find((c) => c.slug === selectedCategory);
-    return cat?.associatedBrands || [];
+    if (selectedCategory !== 'all') return departments.find((d) => d.slug === selectedCategory)?.brands || [];
+    // The biggest brands of every category
+    return Array.from(new Set([0, 1].flatMap((i) => departments.flatMap((d) => d.brands[i] || [])))).slice(0, 20);
   }, [selectedCategory, departments]);
 
   const PAGE_SIZE = 36;
@@ -147,9 +89,9 @@ export default function CategoriesPage() {
   }, [selectedCategory, selectedBrand, selectedSla, onlyPrivateLabels, searchQuery]);
 
 
-  const [products, setProducts] = useState<Product[]>(() => CURATED_PRODUCTS.slice(0, 36));
-  const [totalProducts, setTotalProducts] = useState<number>(TOTAL_CATALOG_COUNT);
-  const [totalPages, setTotalPages] = useState<number>(Math.ceil(TOTAL_CATALOG_COUNT / PAGE_SIZE));
+  const [products, setProducts] = useState<Product[]>(OWN_BRANDS);
+  const [totalProducts, setTotalProducts] = useState<number>(OWN_BRANDS.length);
+  const [totalPages, setTotalPages] = useState<number>(1);
   const [isLoading, setIsLoading] = useState<boolean>(false);
 
   useEffect(() => {
@@ -158,7 +100,6 @@ export default function CategoriesPage() {
       setIsLoading(true);
       try {
         const params = new URLSearchParams();
-        params.set('catalog', 'all');
         params.set('page', currentPage.toString());
         params.set('limit', PAGE_SIZE.toString());
         if (selectedCategory !== 'all') params.set('category', selectedCategory);
@@ -191,6 +132,9 @@ export default function CategoriesPage() {
 
   return (
     <div style={{ background: '#F8FAFC', minHeight: '80vh', padding: '24px 0 60px 0' }}>
+      <Suspense fallback={null}>
+        <UrlWatcher onChange={showFromUrl} />
+      </Suspense>
       <div className="site-container">
         {/* Breadcrumb Header */}
         <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13, color: '#64748B', marginBottom: 12 }}>
@@ -280,7 +224,7 @@ export default function CategoriesPage() {
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search products by brand (e.g. Hindware, JSW, Dr. Fixit, UltraTech)..."
+                placeholder="Search products by brand (e.g. UltraTech, Fevicol, Hettich, Ozone)..."
                 style={{
                   width: '100%',
                   border: '1.5px solid #CBD5E1',
@@ -405,36 +349,6 @@ export default function CategoriesPage() {
                 </button>
               );
             })}
-
-            {CATEGORIES.map((cat) => {
-              const isSelected = selectedCategory === cat.slug;
-              const count = CATEGORY_COUNTS[cat.slug] || 0;
-              return (
-                <button
-                  key={cat.id}
-                  id={cat.slug}
-                  type="button"
-                  onClick={() => {
-                    setSelectedCategory(cat.slug);
-                    setSelectedBrand('all');
-                  }}
-                  style={{
-                    padding: '6px 14px',
-                    borderRadius: 20,
-                    fontSize: 12,
-                    fontWeight: 700,
-                    whiteSpace: 'nowrap',
-                    border: 'none',
-                    background: isSelected ? 'var(--primary-orange)' : '#F1F5F9',
-                    color: isSelected ? '#FFFFFF' : '#475569',
-                    cursor: 'pointer',
-                    transition: 'all 0.15s',
-                  }}
-                >
-                  {cat.shortName || cat.name} {count > 0 ? `(${count})` : ''}
-                </button>
-              );
-            })}
           </div>
 
           {/* Associated Brands Filter Chips */}
@@ -509,7 +423,7 @@ export default function CategoriesPage() {
           <div style={{ fontSize: 14, color: '#64748B' }}>
             Showing <strong>{totalProducts > 0 ? (currentPage - 1) * PAGE_SIZE + 1 : 0}–{Math.min(currentPage * PAGE_SIZE, totalProducts)}</strong> of <strong>{totalProducts.toLocaleString()}</strong> verified materials
             {selectedCategory !== 'all' && (
-              <span> in <em>{[...departments, ...CATEGORIES].find((c) => c.slug === selectedCategory)?.name}</em></span>
+              <span> in <em>{departments.find((c) => c.slug === selectedCategory)?.name}</em></span>
             )}
             {selectedBrand !== 'all' && (
               <span> by <strong>{selectedBrand}</strong></span>

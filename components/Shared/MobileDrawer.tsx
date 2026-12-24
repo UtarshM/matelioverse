@@ -76,22 +76,22 @@ export default function MobileDrawer({ isOpen, onClose, onOpenLogin }: MobileDra
                 20-35% Margin
               </span>
             </div>
-            <Link href="/categories?category=cement-ggbs&brand=CemXtra#cement-ggbs" className="mob-drawer-link" onClick={onClose} style={{ padding: '7px 8px', fontSize: 13, color: '#78350F' }}>
+            <Link href="/categories?brand=CemXtra" className="mob-drawer-link" onClick={onClose} style={{ padding: '7px 8px', fontSize: 13, color: '#78350F' }}>
               <span>🏗️</span> <span>CemXtra Cement</span>
             </Link>
-            <Link href="/categories?category=tmt-steel&brand=Tuffar#tmt-steel" className="mob-drawer-link" onClick={onClose} style={{ padding: '7px 8px', fontSize: 13, color: '#78350F' }}>
+            <Link href="/categories?brand=Tuffar" className="mob-drawer-link" onClick={onClose} style={{ padding: '7px 8px', fontSize: 13, color: '#78350F' }}>
               <span>🔩</span> <span>Tuffar Fe550D Steel</span>
             </Link>
-            <Link href="/categories?category=aac-panels&brand=EzyWall#aac-panels" className="mob-drawer-link" onClick={onClose} style={{ padding: '7px 8px', fontSize: 13, color: '#78350F' }}>
+            <Link href="/categories?brand=EzyWall" className="mob-drawer-link" onClick={onClose} style={{ padding: '7px 8px', fontSize: 13, color: '#78350F' }}>
               <span>🧱</span> <span>EzyWall AAC Panels</span>
             </Link>
-            <Link href="/categories?category=tiles-surfaces&brand=TileTrendz#tiles-surfaces" className="mob-drawer-link" onClick={onClose} style={{ padding: '7px 8px', fontSize: 13, color: '#78350F' }}>
+            <Link href="/categories?brand=TileTrendz" className="mob-drawer-link" onClick={onClose} style={{ padding: '7px 8px', fontSize: 13, color: '#78350F' }}>
               <span>✨</span> <span>TileTrendz Vitrified Tiles</span>
             </Link>
-            <Link href="/categories?category=adhesives-chemicals&brand=Bondex#adhesives-chemicals" className="mob-drawer-link" onClick={onClose} style={{ padding: '7px 8px', fontSize: 13, color: '#78350F' }}>
+            <Link href="/categories?brand=Bondex" className="mob-drawer-link" onClick={onClose} style={{ padding: '7px 8px', fontSize: 13, color: '#78350F' }}>
               <span>🧪</span> <span>Bondex Tile Adhesives</span>
             </Link>
-            <Link href="/categories?category=sanitaryware&brand=Sanivo#sanitaryware" className="mob-drawer-link" onClick={onClose} style={{ padding: '7px 8px', fontSize: 13, color: '#78350F' }}>
+            <Link href="/categories?brand=Sanivo" className="mob-drawer-link" onClick={onClose} style={{ padding: '7px 8px', fontSize: 13, color: '#78350F' }}>
               <span>🚿</span> <span>Sanivo Bathware &amp; CP</span>
             </Link>
           </div>

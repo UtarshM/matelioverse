@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next';
-import { CURATED_PRODUCTS } from '@/data/curatedProducts';
-import { CATEGORIES } from '@/data/categories';
+import { APP_LIST, collapseVariants } from '@/lib/appCatalogue';
+import { DEPARTMENT_LIST } from '@/lib/departments';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://matelioverse.com';
@@ -44,14 +44,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  const categoryRoutes: MetadataRoute.Sitemap = CATEGORIES.map((cat) => ({
+  const categoryRoutes: MetadataRoute.Sitemap = DEPARTMENT_LIST.map((cat) => ({
     url: `${baseUrl}/categories?category=${cat.slug}`,
     lastModified: new Date(),
     changeFrequency: 'daily',
     priority: 0.85,
   }));
 
-  const productRoutes: MetadataRoute.Sitemap = CURATED_PRODUCTS.map((prod) => ({
+  const productRoutes: MetadataRoute.Sitemap = collapseVariants(APP_LIST).map((prod) => ({
     url: `${baseUrl}/products/${prod.slug}`,
     lastModified: new Date(),
     changeFrequency: 'daily',

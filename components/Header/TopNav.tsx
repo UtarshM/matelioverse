@@ -6,8 +6,7 @@ import { useRouter } from 'next/navigation';
 import { useLocation } from '@/context/LocationContext';
 import { useCart } from '@/context/CartContext';
 import { useAuth } from '@/context/AuthContext';
-import { CURATED_PRODUCTS } from '@/data/curatedProducts';
-import { CATEGORIES } from '@/data/categories';
+import { useDepartments } from '@/lib/useDepartments';
 import { Product } from '@/types';
 
 interface TopNavProps {
@@ -69,6 +68,7 @@ export default function TopNav({
   }, []);
 
   const [apiProducts, setApiProducts] = useState<Product[]>([]);
+  const departments = useDepartments();
 
   useEffect(() => {
     const q = searchQuery.trim();
@@ -78,7 +78,7 @@ export default function TopNav({
     }
     const timer = setTimeout(async () => {
       try {
-        const res = await fetch(`/api/products?catalog=all&q=${encodeURIComponent(q)}&limit=6`);
+        const res = await fetch(`/api/products?q=${encodeURIComponent(q)}&limit=6`);
         if (res.ok) {
           const data = await res.json();
           setApiProducts(data.products || []);
@@ -94,42 +94,12 @@ export default function TopNav({
     const q = searchQuery.trim().toLowerCase();
     if (!q) return { products: [], categories: [], brands: [] };
 
-    const matchingCurated = CURATED_PRODUCTS.filter((p) => {
-      const matchName = p.name.toLowerCase().includes(q);
-      const matchBrand = p.brand.toLowerCase().includes(q);
-      const matchCat = p.category.toLowerCase().includes(q);
-      const matchSub = p.subCategory ? p.subCategory.toLowerCase().includes(q) : false;
-      const matchDesc = p.description.toLowerCase().includes(q);
-      return matchName || matchBrand || matchCat || matchSub || matchDesc;
-    }).slice(0, 6);
+    const matchingCats = departments.filter((c) => c.name.toLowerCase().includes(q)).slice(0, 3);
+    const brands = new Set(departments.flatMap((c) => c.brands));
+    const matchingBrands = Array.from(brands).filter((b) => b.toLowerCase().includes(q)).slice(0, 4);
 
-    const matchingProds = apiProducts.length > 0 ? apiProducts : matchingCurated;
-
-    const matchingCats = CATEGORIES.filter((c) => {
-      return (
-        c.name.toLowerCase().includes(q) ||
-        (c.shortName && c.shortName.toLowerCase().includes(q)) ||
-        c.slug.toLowerCase().includes(q)
-      );
-    }).slice(0, 3);
-
-    const brandSet = new Set<string>();
-    CURATED_PRODUCTS.forEach((p) => {
-      if (p.brand.toLowerCase().includes(q)) {
-        brandSet.add(p.brand);
-      }
-    });
-    CATEGORIES.forEach((c) => {
-      c.associatedBrands?.forEach((b) => {
-        if (b.toLowerCase().includes(q)) {
-          brandSet.add(b);
-        }
-      });
-    });
-    const matchingBrands = Array.from(brandSet).slice(0, 4);
-
-    return { products: matchingProds, categories: matchingCats, brands: matchingBrands };
-  }, [searchQuery, apiProducts]);
+    return { products: apiProducts, categories: matchingCats, brands: matchingBrands };
+  }, [searchQuery, apiProducts, departments]);
 
   const handleSearchSubmit = (e?: React.FormEvent) => {
     if (e) e.preventDefault();
@@ -337,7 +307,7 @@ export default function TopNav({
                       <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
                         {searchResults.categories.map((c) => (
                           <button
-                            key={c.id}
+                            key={c.slug}
                             type="button"
                             onClick={() => {
                               setIsSearchFocused(false);

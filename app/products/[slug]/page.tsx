@@ -2,13 +2,9 @@ import React from 'react';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { PRODUCTS as SITE_PRODUCTS } from '@/data/products';
-import { APP_PRODUCTS, collapseVariants, variantsOf } from '@/lib/appCatalogue';
+import { APP_LIST as PRODUCTS, collapseVariants, variantsOf } from '@/lib/appCatalogue';
 import { departmentOf } from '@/lib/departments';
 import type { Product } from '@/types';
-
-// Links shared from the app open here too
-const PRODUCTS = [...SITE_PRODUCTS, ...APP_PRODUCTS];
 import ProductCard from '@/components/Commerce/ProductCard';
 import ProductDetailClient from './ProductDetailClient';
 
@@ -55,16 +51,13 @@ export default function ProductDetailPage({ params }: Props) {
     notFound();
   }
 
-  // Suggestions stay within the product's own catalogue; other sizes of an app product count as one
-  const related = (p: Product) => p.categorySlug === product.categorySlug && p.id !== product.id;
-  const relatedProducts = (
-    SITE_PRODUCTS.includes(product)
-      ? SITE_PRODUCTS.filter(related)
-      : collapseVariants(APP_PRODUCTS.filter((p) => related(p) && (!p.variantGroup || p.variantGroup !== product.variantGroup)))
+  // Other sizes of a product count as one
+  const relatedProducts = collapseVariants(
+    PRODUCTS.filter(
+      (p) => p.categorySlug === product.categorySlug && p.id !== product.id && (!p.variantGroup || p.variantGroup !== product.variantGroup)
+    )
   ).slice(0, 4);
-
-  const isAppProduct = !SITE_PRODUCTS.includes(product);
-  const categoryHref = isAppProduct ? `/categories?category=${departmentOf(product.id)?.dept}` : `/categories#${product.categorySlug}`;
+  const categoryHref = `/categories?category=${departmentOf(product.id)?.dept}`;
   const sizes = (product.variantGroup ? variantsOf(product.variantGroup) : []).map((p) => ({
     slug: p.slug,
     label: p.variantLabel || p.unit,

@@ -1,5 +1,4 @@
 import { Product } from '@/types';
-import scrapedMaterialsRaw from './scraped_products.json';
 
 export const CURATED_PRODUCTS: Product[] = [
   // ──────────────────────────────────────────────────────────────────────────
