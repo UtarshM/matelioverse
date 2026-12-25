@@ -61,6 +61,7 @@ function build() {
       for (const p of items) {
         const sub = CLASSIFIED.get(p.id)!.sub;
         const s = subs.get(sub) || { name: sub, count: 0, image: p.image };
+        if (s.image.startsWith('/images/art/') && p.image.startsWith('/images/photos/')) s.image = p.image; // a real photo before a drawing
         s.count++;
         subs.set(sub, s);
       }
@@ -70,7 +71,7 @@ function build() {
       const perBrand = new Map<string, number>();
       items.forEach((p) => p.brand && p.brand !== 'Generic' && perBrand.set(p.brand, (perBrand.get(p.brand) || 0) + 1));
       const brands = Array.from(perBrand).sort((a, b) => b[1] - a[1]).map(([b]) => b);
-      return { slug, name, count: items.length, image: subcategories[0]?.image || '', subcategories, brands };
+      return { slug, name, count: items.length, image: (subcategories.find((x) => !x.image.startsWith('/images/art/')) || subcategories[0])?.image || '', subcategories, brands };
     })
     .filter((d) => d.count > 0);
 }

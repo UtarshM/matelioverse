@@ -13,3 +13,14 @@ export function unitPrice(p: { sellingPrice: number; bulkPricing?: Slab[] }, qty
 /** Delivery in the website cart. (The app has its own: see the order route.) */
 export const WEB_FREE_DELIVERY_FROM = 2500;
 export const webDeliveryFee = (subtotal: number) => (subtotal >= WEB_FREE_DELIVERY_FROM || subtotal === 0 ? 0 : 150);
+
+/** The word a unit is sold by: "Bag" in "50kg Bag", "Bundle" in "Bundle (5 Pcs / 53kg)"; none when it is only a size ("90 meter, Red"). */
+const soldBy = (unit: string) => unit.match(/^Meter\b|\b(Piece|Bag|Box|Bundle|Drum|Length|Roll|Set|Pair|Pack|Sq\. Ft)\b/i)?.[0];
+/** "/Bag" after a price. */
+export const perUnit = (unit: string) => (soldBy(unit) ? `/${soldBy(unit)}` : '');
+/** "Bags" after a quantity. */
+export const unitPlural = (unit: string) => {
+  const word = soldBy(unit);
+  if (!word) return 'pcs';
+  return /ft$/i.test(word) ? word : /x$/i.test(word) ? `${word}es` : `${word}s`;
+};

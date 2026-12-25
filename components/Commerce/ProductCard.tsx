@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Product } from '@/types';
 import { useCart } from '@/context/CartContext';
 import BulkPricingModal from './BulkPricingModal';
+import { perUnit } from '@/lib/pricing';
 
 interface ProductCardProps {
   product: Product;
@@ -186,7 +187,7 @@ export default function ProductCard({ product }: ProductCardProps) {
                   justifyContent: 'center',
                 }}
               >
-                <span>📦 Buy bulk from ₹{lowestBulkPrice}/{product.unit.split(' ')[0]}</span>
+                <span>📦 Buy bulk from ₹{lowestBulkPrice}{perUnit(product.unit)}</span>
                 <span>▾</span>
               </button>
             )}

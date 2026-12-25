@@ -46,6 +46,7 @@ function findApp(f: Filters): { list: Product[]; correctedQuery: string | null }
   let correctedQuery: string | null = null;
   let found = matching(query);
   if (!found.length) found = matchingAllWords(query); // "cement ultratech"
+  if (!found.length) found = matching(normaliseSizes(f.typed)); // "tap adaptor": a local word that is really in the name
   if (!found.length) {
     const fixed = correctQuery(query, APP_VOCABULARY); // "cemnt"
     if (fixed) {

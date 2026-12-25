@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { Product } from '@/types';
+import { perUnit, unitPlural } from '@/lib/pricing';
 
 interface BulkPricingModalProps {
   product: Product | null;
@@ -58,7 +59,7 @@ export default function BulkPricingModal({
               <tbody>
                 {/* Standard Base Rate */}
                 <tr style={{ borderBottom: '1px solid #F1F5F9' }}>
-                  <td style={{ padding: '10px 14px', fontWeight: 600, color: '#0F172A' }}>1 - {(product.bulkPricing[0]?.minQty || 10) - 1} {product.unit}s</td>
+                  <td style={{ padding: '10px 14px', fontWeight: 600, color: '#0F172A' }}>1 - {(product.bulkPricing[0]?.minQty || 10) - 1} {unitPlural(product.unit)}</td>
                   <td style={{ padding: '10px 14px', fontWeight: 800, color: '#0F172A' }}>₹{product.sellingPrice}</td>
                   <td style={{ padding: '10px 14px', color: '#64748B' }}>Standard</td>
                   <td style={{ padding: '10px 14px', textAlign: 'right' }}>
@@ -78,15 +79,15 @@ export default function BulkPricingModal({
                 {/* Tier Slabs */}
                 {product.bulkPricing.map((tier, idx) => {
                   const label = tier.maxQty
-                    ? `${tier.minQty} - ${tier.maxQty} ${product.unit}s`
-                    : `${tier.minQty}+ ${product.unit}s${product.qrBatchVerified ? ' (Direct Plant)' : ''}`;
+                    ? `${tier.minQty} - ${tier.maxQty} ${unitPlural(product.unit)}`
+                    : `${tier.minQty}+ ${unitPlural(product.unit)}${product.qrBatchVerified ? ' (Direct Plant)' : ''}`;
                   const saving = Math.round((product.sellingPrice - tier.pricePerUnit) * 100) / 100;
                   return (
                     <tr key={idx} style={{ borderBottom: '1px solid #F1F5F9', background: 'var(--secondary-mint)' }}>
                       <td style={{ padding: '10px 14px', fontWeight: 700, color: 'var(--secondary-green)' }}>{label}</td>
                       <td style={{ padding: '10px 14px', fontWeight: 900, color: 'var(--primary-orange)' }}>₹{tier.pricePerUnit}</td>
                       <td style={{ padding: '10px 14px', color: 'var(--secondary-green)', fontWeight: 700, fontSize: 12 }}>
-                        Save ₹{saving}/{product.unit}
+                        Save ₹{saving}{perUnit(product.unit)}
                       </td>
                       <td style={{ padding: '10px 14px', textAlign: 'right' }}>
                         <button

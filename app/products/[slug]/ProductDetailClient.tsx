@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Product } from '@/types';
 import { useCart } from '@/context/CartContext';
 import { useLocation } from '@/context/LocationContext';
+import { perUnit, unitPlural } from '@/lib/pricing';
 
 interface Size {
   slug: string;
@@ -207,7 +208,7 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
                   ₹{product.mrp}
                 </span>
                 <span style={{ fontSize: 13, color: '#059669', fontWeight: 800 }}>
-                  Save ₹{Math.round((product.mrp - currentUnitPrice) * 100) / 100}/{product.unit.split(' ')[0]}
+                  Save ₹{Math.round((product.mrp - currentUnitPrice) * 100) / 100}{perUnit(product.unit)}
                 </span>
               </>
             )}
@@ -300,7 +301,7 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
                         }}
                       >
                         <td style={{ padding: '8px 12px' }}>
-                          {tier.maxQty ? `${tier.minQty} - ${tier.maxQty}` : `${tier.minQty}+${product.qrBatchVerified ? ' (Mill Direct)' : ''}`} {product.unit}s
+                          {tier.maxQty ? `${tier.minQty} - ${tier.maxQty}` : `${tier.minQty}+${product.qrBatchVerified ? ' (Mill Direct)' : ''}`} {unitPlural(product.unit)}
                         </td>
                         <td style={{ padding: '8px 12px', color: 'var(--primary-orange)', fontWeight: 800 }}>
                           ₹{tier.pricePerUnit}

@@ -81,7 +81,6 @@ export default function ProductDetailPage({ params }: Props) {
       url: `https://matelioverse.com/products/${product.slug}`,
       priceCurrency: 'INR',
       price: product.sellingPrice,
-      priceValidUntil: '2026-12-31',
       availability: product.inStock ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
       itemCondition: 'https://schema.org/NewCondition',
     },

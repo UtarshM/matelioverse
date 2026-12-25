@@ -4,6 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { useCart } from '@/context/CartContext';
 import { useLocation } from '@/context/LocationContext';
+import { perUnit } from '@/lib/pricing';
 
 export default function CartDrawer() {
   const {
@@ -128,7 +129,7 @@ export default function CartDrawer() {
                         ₹{(unitPrice * quantity).toLocaleString('en-IN')}
                       </div>
                       <div style={{ fontSize: 11, color: '#64748B' }}>
-                        ₹{unitPrice}/{product.unit.split(' ')[0]}
+                        ₹{unitPrice}{perUnit(product.unit)}
                       </div>
                     </div>
 
