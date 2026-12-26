@@ -17,6 +17,7 @@ yarn-error.log*
 # Environment variables
 .env*.local
 .env
+.env.production
 
 # OS files
 .DS_Store
