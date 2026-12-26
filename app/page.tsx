@@ -106,7 +106,7 @@ export default function HomePage() {
 
             {/* Right: Quick Perks */}
             <div style={{ display: 'flex', alignItems: 'center', gap: 16, fontSize: 12, color: '#94A3B8' }}>
-              <span style={{ display: 'flex', alignItems: 'center', gap: 4 }}><span style={{ color: 'var(--primary-orange)' }}>✓</span> Live GPS Tracking</span>
+              <span style={{ display: 'flex', alignItems: 'center', gap: 4 }}><span style={{ color: 'var(--primary-orange)' }}>✓</span> Order updates on WhatsApp</span>
               <span style={{ display: 'flex', alignItems: 'center', gap: 4 }}><span style={{ color: 'var(--primary-orange)' }}>✓</span> Pay on Delivery / UPI</span>
             </div>
           </div>

@@ -39,7 +39,23 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
     try {
       const saved = localStorage.getItem('matelio_cart');
       if (saved) {
-        setItems(JSON.parse(saved));
+        const cart: CartItem[] = JSON.parse(saved);
+        setItems(cart);
+        if (cart.length) {
+          // Prices may have changed since the cart was saved
+          fetch(`/api/products?ids=${encodeURIComponent(cart.map((i) => i.product.id).join(','))}`)
+            .then((res) => (res.ok ? res.json() : null))
+            .then((data) => {
+              const today = new Map<string, Product>((data?.products || []).map((p: Product) => [p.id, p]));
+              setItems((now) =>
+                now.map((i) => {
+                  const product = today.get(i.product.id);
+                  return product ? { ...i, product, unitPrice: priceFor(product, i.quantity) } : i;
+                })
+              );
+            })
+            .catch(() => {}); // offline: the order is still priced by the server
+        }
       }
     } catch {
       // ignore

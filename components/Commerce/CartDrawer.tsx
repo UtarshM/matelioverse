@@ -4,7 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { useCart } from '@/context/CartContext';
 import { useLocation } from '@/context/LocationContext';
-import { perUnit } from '@/lib/pricing';
+import { perUnit, rupees } from '@/lib/pricing';
 
 export default function CartDrawer() {
   const {
@@ -66,7 +66,7 @@ export default function CartDrawer() {
         <div className="free-delivery-meter-box">
           <div className="meter-text-row">
             {amountNeededForFreeDelivery > 0 ? (
-              <span>Add ₹{amountNeededForFreeDelivery.toLocaleString('en-IN')} more for <strong>FREE Site Delivery</strong></span>
+              <span>Add {rupees(amountNeededForFreeDelivery)} more for <strong>FREE Site Delivery</strong></span>
             ) : (
               <span style={{ color: '#047857' }}>🎉 You unlocked <strong>FREE Site Delivery</strong>!</span>
             )}
@@ -126,10 +126,10 @@ export default function CartDrawer() {
                   <div className="cart-item-price-row">
                     <div>
                       <div className="cart-item-price">
-                        ₹{(unitPrice * quantity).toLocaleString('en-IN')}
+                        {rupees(unitPrice * quantity)}
                       </div>
                       <div style={{ fontSize: 11, color: '#64748B' }}>
-                        ₹{unitPrice}{perUnit(product.unit)}
+                        {rupees(unitPrice)}{perUnit(product.unit)}
                       </div>
                     </div>
 
@@ -164,13 +164,13 @@ export default function CartDrawer() {
           <div className="cart-drawer-footer">
             <div className="cart-summary-row">
               <span>Items Subtotal</span>
-              <span style={{ fontWeight: 700, color: '#0F172A' }}>₹{subtotal.toLocaleString('en-IN')}</span>
+              <span style={{ fontWeight: 700, color: '#0F172A' }}>{rupees(subtotal)}</span>
             </div>
 
             {savings > 0 && (
               <div className="cart-summary-row" style={{ color: '#059669', fontWeight: 700 }}>
                 <span>Total Wholesale Savings</span>
-                <span>-₹{savings.toLocaleString('en-IN')}</span>
+                <span>-{rupees(savings)}</span>
               </div>
             )}
 
@@ -186,7 +186,7 @@ export default function CartDrawer() {
 
             <div className="cart-summary-row cart-summary-total">
               <span>Payable Amount</span>
-              <span style={{ color: 'var(--primary-orange)' }}>₹{totalAmount.toLocaleString('en-IN')}</span>
+              <span style={{ color: 'var(--primary-orange)' }}>{rupees(totalAmount)}</span>
             </div>
 
             <button
@@ -195,7 +195,7 @@ export default function CartDrawer() {
               onClick={handleProceedToCheckout}
             >
               <span>PROCEED TO CHECKOUT</span>
-              <span>₹{totalAmount.toLocaleString('en-IN')} →</span>
+              <span>{rupees(totalAmount)} →</span>
             </button>
 
             <div style={{ textAlign: 'center', fontSize: 11, color: '#94A3B8', marginTop: 10 }}>

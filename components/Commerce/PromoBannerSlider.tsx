@@ -34,7 +34,7 @@ const PROMO_BANNERS: PromoBannerItem[] = [
     ctaLink: '/categories?category=dept-paints',
     bgGradient: 'linear-gradient(135deg, #9C3A62 0%, #872E54 50%, #681E3E 100%)',
     cardTheme: 'asianpaints',
-    productImage: '/images/promo/asianpaints-wall.webp',
+    productImage: '/images/photos/D-ap-royale.jpg',
     imageAlt: 'Interior Luxury Emulsion Paint',
   },
   {

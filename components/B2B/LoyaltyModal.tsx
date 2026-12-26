@@ -87,53 +87,8 @@ export default function LoyaltyModal({ isOpen, onClose }: LoyaltyModalProps) {
         <div className="standard-modal-body" style={{ padding: '24px' }}>
           {activeTab === 'tiers' ? (
             <>
-              {/* Active Balance Card */}
-              <div
-                style={{
-                  background: 'linear-gradient(135deg, #0E3128 0%, #1A4D3E 100%)',
-                  color: '#FFFFFF',
-                  borderRadius: 16,
-                  padding: '20px 24px',
-                  marginBottom: 20,
-                  boxShadow: '0 8px 24px rgba(14, 49, 40, 0.25)',
-                }}
-              >
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                  <div style={{ fontSize: 11, fontWeight: 800, textTransform: 'uppercase', color: '#A7F3D0' }}>
-                    Active Wallet Credits
-                  </div>
-                  <span
-                    style={{
-                      background: '#F59E0B',
-                      color: '#FFFFFF',
-                      fontSize: 10.5,
-                      fontWeight: 800,
-                      padding: '2px 8px',
-                      borderRadius: 12,
-                      textTransform: 'uppercase',
-                    }}
-                  >
-                    Gold Member
-                  </span>
-                </div>
-                <div style={{ fontSize: 32, fontWeight: 900, marginTop: 4, marginBottom: 4 }}>
-                  ₹1,250 <span style={{ fontSize: 13, fontWeight: 600, color: '#D1FAE5' }}>Ready to Redeem</span>
-                </div>
-                <div style={{ fontSize: 12, color: 'rgba(255, 255, 255, 0.85)', lineHeight: 1.4 }}>
-                  ✦ 2% assured cashback on every site order + ₹2,500 on-time credit repayment bonus.
-                </div>
-              </div>
-
-              {/* Tier Progress Bar */}
+              {/* Tiers */}
               <div style={{ background: '#F8FAFC', border: '1px solid #E2E8F0', borderRadius: 14, padding: 16, marginBottom: 20 }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12, fontWeight: 800, color: '#334155', marginBottom: 8 }}>
-                  <span>Tier Progress: Gold (₹14.2L / ₹25L)</span>
-                  <span style={{ color: 'var(--primary-orange)' }}>₹10.8L to Platinum</span>
-                </div>
-                <div style={{ height: 8, background: '#E2E8F0', borderRadius: 4, overflow: 'hidden', marginBottom: 14 }}>
-                  <div style={{ width: '57%', height: '100%', background: 'linear-gradient(90deg, #10B981, #F59E0B)' }} />
-                </div>
-
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 10, textAlign: 'center' }}>
                   <div style={{ padding: '8px 6px', background: '#FFFFFF', borderRadius: 8, border: '1px solid #E2E8F0' }}>
                     <div style={{ fontSize: 11, fontWeight: 800, color: '#64748B' }}>SILVER</div>
@@ -141,7 +96,7 @@ export default function LoyaltyModal({ isOpen, onClose }: LoyaltyModalProps) {
                     <div style={{ fontSize: 10, color: '#94A3B8' }}>Up to ₹5L Orders</div>
                   </div>
                   <div style={{ padding: '8px 6px', background: '#FEF3C7', borderRadius: 8, border: '1.5px solid #F59E0B' }}>
-                    <div style={{ fontSize: 11, fontWeight: 800, color: '#B45309' }}>GOLD (Current)</div>
+                    <div style={{ fontSize: 11, fontWeight: 800, color: '#B45309' }}>GOLD</div>
                     <div style={{ fontSize: 12, fontWeight: 900, color: '#B45309', marginTop: 2 }}>3.0% Cash</div>
                     <div style={{ fontSize: 10, color: '#92400E' }}>Priority Offloading</div>
                   </div>

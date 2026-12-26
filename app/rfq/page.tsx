@@ -9,10 +9,8 @@ export default function RFQPage() {
 
   // Wizard Step State
   const [currentStep, setCurrentStep] = useState<number>(1);
-  const [isAiCalculating, setIsAiCalculating] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [quoteId, setQuoteId] = useState('');
-  const [creditApplied, setCreditApplied] = useState(false);
 
   // Form State
   const [uploadedFileName, setUploadedFileName] = useState<string>('');
@@ -45,14 +43,6 @@ export default function RFQPage() {
     if (e.target.files && e.target.files[0]) {
       setUploadedFileName(e.target.files[0].name);
     }
-  };
-
-  const handleCalculateAiQuote = () => {
-    setIsAiCalculating(true);
-    setTimeout(() => {
-      setIsAiCalculating(false);
-      setCurrentStep(4);
-    }, 1200);
   };
 
   const handleFinalSubmit = async () => {
@@ -97,18 +87,18 @@ export default function RFQPage() {
           <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13, color: '#94A3B8', marginBottom: 12 }}>
             <Link href="/" style={{ color: '#94A3B8', textDecoration: 'none' }}>Home</Link>
             <span>›</span>
-            <span style={{ color: 'var(--primary-orange)', fontWeight: 700 }}>Instant BOQ &amp; Magic AI Quote</span>
+            <span style={{ color: 'var(--primary-orange)', fontWeight: 700 }}>Get a Quote</span>
           </div>
 
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, background: 'rgba(249, 121, 56, 0.25)', color: 'var(--primary-orange)', padding: '4px 12px', borderRadius: 20, fontSize: 11.5, fontWeight: 800, textTransform: 'uppercase', marginBottom: 12 }}>
-            <span>⚡</span> Magic AI Quote in 60 Seconds · Direct Plant Commercial Rates
+            <span>📋</span> For bulk and project orders
           </div>
 
           <h1 style={{ fontSize: 34, fontWeight: 900, marginBottom: 8, lineHeight: 1.25 }}>
-            Instant BOQ Pricing Engine &amp; Plant-Direct Freight
+            Get a quote for your material list (BOQ)
           </h1>
           <p style={{ fontSize: 14.5, color: 'rgba(255,255,255,0.85)', maxWidth: 740, lineHeight: 1.55 }}>
-            Upload your Bill of Quantities or blueprint. Our regional AI demand engine calculates spot mill rates, optimizes margins with certified private labels, and schedules consignment offloading with up to ₹25L revolving credit.
+            Tell us what you need and where. Our team works out the price and the delivery cost, then calls you with the quote.
           </p>
         </div>
       </section>
@@ -133,7 +123,7 @@ export default function RFQPage() {
             { step: 1, label: '1. Upload BOQ' },
             { step: 2, label: '2. Project Scope' },
             { step: 3, label: '3. Site Logistics' },
-            { step: 4, label: '4. AI Quote & Credit' },
+            { step: 4, label: '4. Check & Send' },
           ].map((item) => {
             const isActive = currentStep === item.step;
             const isDone = currentStep > item.step;
@@ -210,38 +200,18 @@ export default function RFQPage() {
               ✓
             </div>
             <div style={{ display: 'inline-block', background: '#FEF3C7', color: '#B45309', padding: '4px 12px', borderRadius: 16, fontSize: 12, fontWeight: 800, textTransform: 'uppercase', marginBottom: 12 }}>
-              Spot Mill Rate Locked · Reference #{quoteId}
+              Reference #{quoteId}
             </div>
             <h2 style={{ fontSize: 26, fontWeight: 900, color: '#0F172A', marginBottom: 10 }}>
-              AI Commercial BOQ Quotation Generated!
+              We have your request
             </h2>
             <p style={{ fontSize: 14.5, color: '#64748B', lineHeight: 1.6, maxWidth: 580, margin: '0 auto 24px' }}>
-              We have locked in plant spot prices for <strong>{deliveryCity}</strong>. Your itemized quote PDF and batch BIS mill test certificates have been dispatched to <strong>{mobileNumber || '+91 98249 39888'}</strong>.
+              Our team will call you on <strong>{mobileNumber}</strong> with the price for <strong>{deliveryCity}</strong>. You can also send your list or drawings on WhatsApp.
             </p>
-
-            {creditApplied && (
-              <div
-                style={{
-                  background: '#FFFBEB',
-                  border: '1.5px solid #FCD34D',
-                  borderRadius: 14,
-                  padding: '16px 20px',
-                  marginBottom: 24,
-                  textAlign: 'left',
-                }}
-              >
-                <div style={{ display: 'flex', alignItems: 'center', gap: 8, color: '#92400E', fontWeight: 800, fontSize: 14, marginBottom: 4 }}>
-                  <span>💎</span> Matelio Revolving Credit Line Pre-Approved
-                </div>
-                <div style={{ fontSize: 13, color: '#78350F', lineHeight: 1.5 }}>
-                  This BOQ utilizes <strong>₹15,40,000</strong> of your pre-approved <strong>₹20,00,000</strong> GST credit limit. 0% collateral, 90-day repayment cycle locked in.
-                </div>
-              </div>
-            )}
 
             <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
               <a
-                href={`https://wa.me/919824939888?text=Hello%20Matelioverse,%20I%20have%20locked%20BOQ%20${quoteId}%20for%20plant%20dispatch.`}
+                href={`https://wa.me/919824939888?text=Hello%20Matelioverse,%20my%20quote%20request%20is%20${quoteId}.%20Here%20is%20my%20material%20list.`}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
@@ -257,7 +227,7 @@ export default function RFQPage() {
                   gap: 8,
                 }}
               >
-                <span>💬 Discuss Dispatch with Key Account Mgr</span>
+                <span>💬 Send your list on WhatsApp</span>
               </a>
 
               <button
@@ -292,7 +262,7 @@ export default function RFQPage() {
                     Step 1: Upload BOQ / Requisition Sheet
                   </h3>
                   <p style={{ fontSize: 13.5, color: '#64748B', marginBottom: 20 }}>
-                    Upload handwritten notes, PDF blueprints, or Excel BOQ sheets for instant AI extraction.
+                    Choose your BOQ file if you have one. We only note its name here: send the file itself on WhatsApp after this form.
                   </p>
 
                   {/* Drag and Drop Zone */}
@@ -316,7 +286,7 @@ export default function RFQPage() {
                       📄
                     </div>
                     <div style={{ fontSize: 14.5, fontWeight: 800, color: '#0F172A', marginBottom: 4 }}>
-                      {uploadedFileName ? `Selected: ${uploadedFileName}` : 'Click to Upload or Drag & Drop BOQ'}
+                      {uploadedFileName ? `Selected: ${uploadedFileName}` : 'Click to choose your BOQ file'}
                     </div>
                     <div style={{ fontSize: 12, color: '#64748B' }}>
                       Supports PDF, Excel (.xlsx), CAD/DWG, or Site Photos (Up to 25 MB)
@@ -326,7 +296,7 @@ export default function RFQPage() {
                   {/* Category Fast Selection */}
                   <div style={{ marginBottom: 24 }}>
                     <div style={{ fontSize: 12.5, fontWeight: 700, color: '#334155', marginBottom: 10 }}>
-                      Or select core material categories to auto-populate estimates:
+                      Which materials do you need?
                     </div>
                     <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
                       {[
@@ -580,7 +550,7 @@ export default function RFQPage() {
                     </button>
                     <button
                       type="button"
-                      onClick={handleCalculateAiQuote}
+                      onClick={() => setCurrentStep(4)}
                       style={{
                         flex: 1,
                         height: 48,
@@ -594,127 +564,35 @@ export default function RFQPage() {
                         boxShadow: '0 4px 16px rgba(249, 121, 56, 0.35)',
                       }}
                     >
-                      {isAiCalculating ? 'Optimizing AI Mill Rates...' : '⚡ Generate Magic AI Quote (60s) →'}
+                      Check my request →
                     </button>
                   </div>
                 </div>
               )}
 
-              {/* STEP 4: AI Quote Breakdown & Credit Line */}
+              {/* STEP 4: Check and send */}
               {currentStep === 4 && (
                 <div>
-                  <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, background: '#ECFDF5', color: '#059669', padding: '4px 12px', borderRadius: 20, fontSize: 11.5, fontWeight: 800, textTransform: 'uppercase', marginBottom: 10 }}>
-                    <span>✨</span> AI Demand Prediction &amp; Mill Sourcing Live
-                  </div>
-                  <h3 style={{ fontSize: 22, fontWeight: 900, color: '#0F172A', marginBottom: 6 }}>
-                    Provisional BOQ Quote &amp; Margin Optimizer
-                  </h3>
+                  <h3 style={{ fontSize: 22, fontWeight: 900, color: '#0F172A', marginBottom: 6 }}>Check your request</h3>
                   <p style={{ fontSize: 13.5, color: '#64748B', marginBottom: 18, lineHeight: 1.5 }}>
-                    Your BOQ quote is optimized using regional demand intelligence and live mill prices for <strong>{deliveryCity}</strong>.
+                    Prices depend on quantity and place, so our team calls you with the quote. Sending this does not place an order.
                   </p>
-
-                  {/* Itemized Table */}
-                  <div style={{ border: '1px solid #E2E8F0', borderRadius: 14, overflow: 'hidden', marginBottom: 18 }}>
-                    <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 12.5 }}>
-                      <thead>
-                        <tr style={{ background: '#F8FAFC', borderBottom: '1px solid #E2E8F0', textAlign: 'left', color: '#64748B' }}>
-                          <th style={{ padding: '10px 12px' }}>Material Line Item</th>
-                          <th style={{ padding: '10px 12px' }}>Spec / Brand</th>
-                          <th style={{ padding: '10px 12px' }}>Est. Rate</th>
-                          <th style={{ padding: '10px 12px', textAlign: 'right' }}>Own Brand Saving</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr style={{ borderBottom: '1px solid #F1F5F9' }}>
-                          <td style={{ padding: '10px 12px', fontWeight: 700, color: '#0F172A' }}>TMT Steel 12mm &amp; 16mm (20 MT)</td>
-                          <td style={{ padding: '10px 12px', color: '#B45309' }}>Tuffar Fe550D (BIS 1786)</td>
-                          <td style={{ padding: '10px 12px' }}>₹52,400 / MT</td>
-                          <td style={{ padding: '10px 12px', textAlign: 'right', color: '#059669', fontWeight: 800 }}>-₹56,000</td>
-                        </tr>
-                        <tr style={{ borderBottom: '1px solid #F1F5F9' }}>
-                          <td style={{ padding: '10px 12px', fontWeight: 700, color: '#0F172A' }}>OPC 53 Grade Cement (400 Bags)</td>
-                          <td style={{ padding: '10px 12px', color: '#B45309' }}>CemXtra Plant Direct</td>
-                          <td style={{ padding: '10px 12px' }}>₹348 / Bag</td>
-                          <td style={{ padding: '10px 12px', textAlign: 'right', color: '#059669', fontWeight: 800 }}>-₹11,200</td>
-                        </tr>
-                        <tr style={{ borderBottom: '1px solid #F1F5F9' }}>
-                          <td style={{ padding: '10px 12px', fontWeight: 700, color: '#0F172A' }}>AAC Wall Panels 100mm (250 Panels)</td>
-                          <td style={{ padding: '10px 12px', color: '#B45309' }}>EzyWall Acoustic Interlock</td>
-                          <td style={{ padding: '10px 12px' }}>₹680 / Panel</td>
-                          <td style={{ padding: '10px 12px', textAlign: 'right', color: '#059669', fontWeight: 800 }}>-₹32,000</td>
-                        </tr>
-                        <tr>
-                          <td style={{ padding: '10px 12px', fontWeight: 700, color: '#0F172A' }}>Tile Adhesives &amp; Fasteners (Bulk)</td>
-                          <td style={{ padding: '10px 12px', color: '#B45309' }}>Bondex C2TE High-Grab</td>
-                          <td style={{ padding: '10px 12px' }}>Consolidated</td>
-                          <td style={{ padding: '10px 12px', textAlign: 'right', color: '#059669', fontWeight: 800 }}>-₹14,500</td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-
-                  {/* Summary Totals */}
-                  <div style={{ background: '#F8FAFC', borderRadius: 12, padding: 14, marginBottom: 18 }}>
-                    <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 4 }}>
-                      <span style={{ color: '#64748B', fontSize: 13 }}>Standard Market Estimate:</span>
-                      <span style={{ textDecoration: 'line-through', color: '#94A3B8', fontSize: 13 }}>₹17,05,000</span>
-                    </div>
-                    <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: 4 }}>
-                      <span style={{ fontWeight: 800, color: '#0F172A', fontSize: 15 }}>Matelio Optimized BOQ Value:</span>
-                      <span style={{ fontWeight: 900, color: '#0F172A', fontSize: 18 }}>₹15,40,000</span>
-                    </div>
-                    <div style={{ display: 'flex', justifyContent: 'space-between', color: '#059669', fontWeight: 800, fontSize: 13 }}>
-                      <span>Total Manufacturer Savings:</span>
-                      <span>₹1,65,000 (10.7% Saved)</span>
-                    </div>
-                  </div>
-
-                  {/* Matelio Credit Line Card */}
-                  <div
-                    style={{
-                      background: creditApplied ? '#FEF3C7' : '#FFFFFF',
-                      border: `1.5px solid ${creditApplied ? '#F59E0B' : '#E2E8F0'}`,
-                      borderRadius: 14,
-                      padding: 16,
-                      marginBottom: 20,
-                    }}
-                  >
-                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
-                      <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                        <span style={{ fontSize: 20 }}>💎</span>
-                        <div>
-                          <div style={{ fontSize: 13, fontWeight: 800, color: '#78350F' }}>
-                            Matelio Revolving Credit Line (₹25L Limit)
-                          </div>
-                          <div style={{ fontSize: 11.5, color: '#92400E' }}>
-                            0% Collateral · 90-Day Repayment Cycle · Instant GST Approval
-                          </div>
-                        </div>
+                  <dl style={{ background: '#F8FAFC', border: '1px solid #E2E8F0', borderRadius: 12, padding: '6px 16px', margin: '0 0 20px', fontSize: 13.5 }}>
+                    {[
+                      ['Materials', selectedCategories.join(', ') || 'None chosen'],
+                      ['BOQ file', uploadedFileName ? `${uploadedFileName} (send it on WhatsApp)` : 'None chosen'],
+                      ['Project', projectType],
+                      ['Needed', targetPourDate],
+                      ['Deliver to', `${deliveryCity} ${pincode}`],
+                      ['Company', companyName || 'Not given'],
+                      ['Contact', `${contactName || 'Name missing'}, ${mobileNumber || 'mobile number missing'}`],
+                    ].map(([label, value]) => (
+                      <div key={label} style={{ display: 'flex', gap: 16, padding: '9px 0' }}>
+                        <dt style={{ width: 90, flexShrink: 0, color: '#64748B' }}>{label}</dt>
+                        <dd style={{ margin: 0, fontWeight: 700, color: '#0F172A', overflowWrap: 'anywhere' }}>{value}</dd>
                       </div>
-                      <button
-                        type="button"
-                        onClick={() => setCreditApplied(!creditApplied)}
-                        style={{
-                          background: creditApplied ? '#D97706' : '#FFFFFF',
-                          color: creditApplied ? '#FFFFFF' : '#D97706',
-                          border: '1.5px solid #D97706',
-                          borderRadius: 8,
-                          padding: '6px 14px',
-                          fontSize: 12,
-                          fontWeight: 800,
-                          cursor: 'pointer',
-                        }}
-                      >
-                        {creditApplied ? 'Credit Applied ✓' : 'Apply Credit'}
-                      </button>
-                    </div>
-
-                    {creditApplied && (
-                      <div style={{ fontSize: 12, color: '#92400E', paddingTop: 8, borderTop: '1px dashed #FCD34D' }}>
-                        Your GSTIN qualifies for ₹20,00,000 credit. This BOQ uses <strong>₹15,40,000</strong> (Remaining: ₹4,60,000). Repay in 90 days.
-                      </div>
-                    )}
-                  </div>
+                    ))}
+                  </dl>
 
                   {/* Actions */}
                   <div style={{ display: 'flex', gap: 12 }}>
@@ -741,7 +619,7 @@ export default function RFQPage() {
                         boxShadow: '0 4px 16px rgba(249, 121, 56, 0.35)',
                       }}
                     >
-                      LOCK SPOT RATE &amp; SCHEDULE DISPATCH →
+                      SEND REQUEST →
                     </button>
                   </div>
                 </div>
@@ -752,7 +630,7 @@ export default function RFQPage() {
             <div>
               <div style={{ background: '#FFFFFF', border: '1px solid #E2E8F0', borderRadius: 20, padding: 24, boxShadow: '0 2px 10px rgba(0,0,0,0.03)', marginBottom: 20 }}>
                 <h4 style={{ fontSize: 16, fontWeight: 800, color: '#0F172A', marginBottom: 14 }}>
-                  Why Procure via Matelio Instant BOQ?
+                  How it works
                 </h4>
 
                 <div style={{ display: 'flex', gap: 12, marginBottom: 16 }}>
@@ -760,9 +638,9 @@ export default function RFQPage() {
                     ⚡
                   </div>
                   <div>
-                    <div style={{ fontSize: 13.5, fontWeight: 800, color: '#0F172A' }}>Magic AI Quote in 60 Secs</div>
+                    <div style={{ fontSize: 13.5, fontWeight: 800, color: '#0F172A' }}>We call you with the price</div>
                     <div style={{ fontSize: 12, color: '#64748B', lineHeight: 1.4, marginTop: 2 }}>
-                      No waiting 3 days for distributor callbacks. Regional mill algorithms calculate freight and commercial rates instantly.
+                      A person checks your list, the quantity and the delivery place before giving the price.
                     </div>
                   </div>
                 </div>
@@ -772,9 +650,9 @@ export default function RFQPage() {
                     🔬
                   </div>
                   <div>
-                    <div style={{ fontSize: 13.5, fontWeight: 800, color: '#0F172A' }}>Batch Mill Test Certificates</div>
+                    <div style={{ fontSize: 13.5, fontWeight: 800, color: '#0F172A' }}>Test certificates</div>
                     <div style={{ fontSize: 12, color: '#64748B', lineHeight: 1.4, marginTop: 2 }}>
-                      Every truck consignment arrives with computerized BIS conformance test sheets and certified weighbridge slips.
+                      Ask us for the maker's test certificate for steel and cement.
                     </div>
                   </div>
                 </div>
@@ -784,9 +662,9 @@ export default function RFQPage() {
                     💳
                   </div>
                   <div>
-                    <div style={{ fontSize: 13.5, fontWeight: 800, color: '#0F172A' }}>₹25L Revolving Credit Line</div>
+                    <div style={{ fontSize: 13.5, fontWeight: 800, color: '#0F172A' }}>Buying on credit</div>
                     <div style={{ fontSize: 12, color: '#64748B', lineHeight: 1.4, marginTop: 2 }}>
-                      0% collateral, 90-day repayment cycle. Keep concrete casting and foundation schedules on track without cash delays.
+                      Tell our team if you want to pay later. They explain who can get it and how.
                     </div>
                   </div>
                 </div>

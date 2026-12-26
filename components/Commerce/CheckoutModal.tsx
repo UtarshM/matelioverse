@@ -1,12 +1,15 @@
 'use client';
 
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
+import { rupees } from '@/lib/pricing';
+import { useAuth } from '@/context/AuthContext';
 import { useCart } from '@/context/CartContext';
 import { useLocation } from '@/context/LocationContext';
 
 export default function CheckoutModal() {
   const { isCheckoutOpen, setIsCheckoutOpen, items, totalAmount, clearCart } = useCart();
   const { currentHub, pincode } = useLocation();
+  const { user } = useAuth();
 
   const [formData, setFormData] = useState({
     fullName: '',
@@ -27,6 +30,18 @@ export default function CheckoutModal() {
   const [isSending, setIsSending] = useState(false);
   const [error, setError] = useState('');
   const lastRequest = useRef<{ key: string; id: string } | null>(null);
+
+  // Start with the details saved at login; anything already typed stays
+  useEffect(() => {
+    if (!isCheckoutOpen || !user) return;
+    setFormData((f) => ({
+      ...f,
+      fullName: f.fullName || (user.name.startsWith('+91') ? '' : user.name),
+      phone: f.phone || user.phone,
+      companyName: f.companyName || user.businessName || '',
+      gstin: f.gstin || user.gstin || '',
+    }));
+  }, [isCheckoutOpen, user]);
 
   if (!isCheckoutOpen) return null;
 
@@ -125,7 +140,7 @@ export default function CheckoutModal() {
                   Order Received!
                 </h4>
                 <p style={{ fontSize: 13.5, color: '#64748B', marginBottom: 16, lineHeight: 1.5 }}>
-                  Order <strong>#{orderId}</strong> · Total <strong>₹{orderTotal.toLocaleString('en-IN')}</strong>. Our team will call you on <strong>+91 {formData.phone}</strong> to confirm stock and delivery time.
+                  Order <strong>#{orderId}</strong> · Total <strong>{rupees(orderTotal)}</strong>. Our team will call you on <strong>+91 {formData.phone}</strong> to confirm stock and delivery time.
                 </p>
 
                 <div style={{ background: '#F8FAFC', border: '1px solid #E2E8F0', borderRadius: 12, padding: 14, textAlign: 'left', marginBottom: 20, fontSize: 13 }}>
@@ -455,7 +470,7 @@ export default function CheckoutModal() {
                   }}
                 >
                   <span>{isSending ? 'SENDING ORDER…' : 'PLACE ORDER'}</span>
-                  <span>₹{totalAmount.toLocaleString('en-IN')} →</span>
+                  <span>{rupees(totalAmount)} →</span>
                 </button>
               </form>
             )}

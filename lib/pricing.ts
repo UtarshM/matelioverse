@@ -24,3 +24,7 @@ export const unitPlural = (unit: string) => {
   if (!word) return 'pcs';
   return /ft$/i.test(word) ? word : /x$/i.test(word) ? `${word}es` : `${word}s`;
 };
+
+/** ₹419, ₹17.50, ₹1,00,000 */
+export const rupees = (n: number) =>
+  `₹${n.toLocaleString('en-IN', { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2 })}`;

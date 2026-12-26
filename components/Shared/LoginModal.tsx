@@ -39,8 +39,6 @@ export default function LoginModal(props: LoginModalProps = {}) {
 
   // Login form state
   const [loginPhone, setLoginPhone] = useState('');
-  const [step, setStep] = useState<'form' | 'otp'>('form');
-  const [otp, setOtp] = useState('');
 
   // Sign up form state
   const [signupName, setSignupName] = useState('');
@@ -50,29 +48,21 @@ export default function LoginModal(props: LoginModalProps = {}) {
   const [signupCity, setSignupCity] = useState(HUBS[0]?.name || 'Ahmedabad');
   const [signupGstin, setSignupGstin] = useState('');
 
-  // Pending user to complete login upon OTP verification
-  const [pendingUser, setPendingUser] = useState<UserProfile | null>(null);
-
   if (!mounted || !isModalOpen) return null;
 
-  const handleSendLoginOtp = (e: React.FormEvent) => {
+  // The details stay on this device, to fill in the checkout. Nothing is verified or sent.
+  const handleLogin = (e: React.FormEvent) => {
     e.preventDefault();
     if (loginPhone.length === 10) {
-      setPendingUser({
-        name: `User +91 ${loginPhone.slice(-4)}`,
-        phone: loginPhone,
-        businessName: 'Matelioverse Pro Member',
-        role: 'contractor',
-        city: 'Ahmedabad',
-      });
-      setStep('otp');
+      login({ name: `+91 ${loginPhone}`, phone: loginPhone, role: 'contractor' });
+      setLoginPhone('');
     }
   };
 
-  const handleSendSignupOtp = (e: React.FormEvent) => {
+  const handleSignup = (e: React.FormEvent) => {
     e.preventDefault();
     if (signupPhone.length === 10 && signupName.trim()) {
-      setPendingUser({
+      login({
         name: signupName.trim(),
         phone: signupPhone,
         businessName: signupBusiness.trim() || undefined,
@@ -80,44 +70,8 @@ export default function LoginModal(props: LoginModalProps = {}) {
         city: signupCity,
         gstin: signupGstin.trim().toUpperCase() || undefined,
       });
-      setStep('otp');
     }
   };
-
-  const handleVerifyOtp = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (pendingUser) {
-      login(pendingUser);
-      // Reset
-      setStep('form');
-      setOtp('');
-      setLoginPhone('');
-    }
-  };
-
-  // Demo 1-click accounts for fast testing
-  const handleQuickDemoLogin = (role: 'contractor' | 'dealer') => {
-    const demoUser: UserProfile = role === 'contractor'
-      ? {
-          name: 'Utkarsh Makwana',
-          phone: '9824939888',
-          businessName: 'Makwana Infra Projects LLP',
-          role: 'contractor',
-          city: 'Ahmedabad',
-          gstin: '24AAAAA0000A1Z5',
-        }
-      : {
-          name: 'Sandeep Kakkar',
-          phone: '9825001234',
-          businessName: 'Buildit Smart Franchise Store',
-          role: 'dealer',
-          city: 'Ahmedabad',
-          gstin: '24BBBBB1111B2Z6',
-        };
-    login(demoUser);
-  };
-
-  const currentPhone = modalMode === 'login' ? loginPhone : signupPhone;
 
   return createPortal(
     <div
@@ -143,7 +97,6 @@ export default function LoginModal(props: LoginModalProps = {}) {
       onClick={(e) => {
         if (e.target === e.currentTarget) {
           closeModal();
-          setStep('form');
         }
       }}
     >
@@ -166,10 +119,7 @@ export default function LoginModal(props: LoginModalProps = {}) {
           type="button"
           className="modal-close-btn"
           aria-label="Close modal"
-          onClick={() => {
-            closeModal();
-            setStep('form');
-          }}
+          onClick={closeModal}
           style={{
             position: 'absolute',
             top: 14,
@@ -201,22 +151,15 @@ export default function LoginModal(props: LoginModalProps = {}) {
             style={{ height: 26, width: 'auto', margin: '0 auto 8px auto' }}
           />
           <h3 style={{ fontSize: 18, fontWeight: 900, margin: '4px 0 2px 0', color: '#FFFFFF' }}>
-            {step === 'otp'
-              ? 'Security Verification'
-              : modalMode === 'login'
-              ? 'Log In to Matelioverse'
-              : 'Create Business Account'}
+            {modalMode === 'login' ? 'Log In to Matelioverse' : 'Create Business Account'}
           </h3>
           <p style={{ fontSize: 12, color: '#C2ECCA', margin: 0 }}>
-            {step === 'otp'
-              ? `Enter the 6-digit OTP sent to +91 ${currentPhone}`
-              : 'Wholesale plant pricing, 20-35% own-brand margins & instant dispatch'}
+            Your details are saved on this device, so ordering is faster next time
           </p>
         </div>
 
         {/* Modal Body */}
         <div className="login-modal-content" style={{ padding: '20px 24px 24px 24px' }}>
-          {step === 'form' ? (
             <>
               {/* Tab Selector: Login vs Sign Up */}
               <div
@@ -270,7 +213,7 @@ export default function LoginModal(props: LoginModalProps = {}) {
 
               {/* MODE 1: LOG IN FORM */}
               {modalMode === 'login' ? (
-                <form onSubmit={handleSendLoginOtp}>
+                <form onSubmit={handleLogin}>
                   <div style={{ marginBottom: 16 }}>
                     <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
                       Mobile Number
@@ -310,52 +253,9 @@ export default function LoginModal(props: LoginModalProps = {}) {
                       gap: 8,
                     }}
                   >
-                    <span>Continue with OTP</span>
+                    <span>Continue</span>
                     <span>→</span>
                   </button>
-
-                  {/* 1-Click Fast Demo Login */}
-                  <div style={{ marginTop: 16, paddingTop: 14, borderTop: '1px dashed #E2E8F0', textAlign: 'center' }}>
-                    <span style={{ fontSize: 11, fontWeight: 700, color: '#94A3B8', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
-                      Quick 1-Click Test Login:
-                    </span>
-                    <div style={{ display: 'flex', gap: 8, marginTop: 8 }}>
-                      <button
-                        type="button"
-                        onClick={() => handleQuickDemoLogin('contractor')}
-                        style={{
-                          flex: 1,
-                          padding: '7px 10px',
-                          borderRadius: 8,
-                          fontSize: 11.5,
-                          fontWeight: 700,
-                          border: '1px solid #CBD5E1',
-                          background: '#F8FAFC',
-                          color: '#334155',
-                          cursor: 'pointer',
-                        }}
-                      >
-                        🏗️ Contractor Demo
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => handleQuickDemoLogin('dealer')}
-                        style={{
-                          flex: 1,
-                          padding: '7px 10px',
-                          borderRadius: 8,
-                          fontSize: 11.5,
-                          fontWeight: 700,
-                          border: '1px solid #CBD5E1',
-                          background: '#F8FAFC',
-                          color: '#334155',
-                          cursor: 'pointer',
-                        }}
-                      >
-                        🏪 Franchise Dealer Demo
-                      </button>
-                    </div>
-                  </div>
 
                   <div style={{ textAlign: 'center', marginTop: 14, fontSize: 12.5, color: '#64748B' }}>
                     Don&apos;t have an account?{' '}
@@ -370,7 +270,7 @@ export default function LoginModal(props: LoginModalProps = {}) {
                 </form>
               ) : (
                 /* MODE 2: SIGN UP / REGISTRATION FORM */
-                <form onSubmit={handleSendSignupOtp}>
+                <form onSubmit={handleSignup}>
                   {/* Role Selector */}
                   <div style={{ marginBottom: 12 }}>
                     <label style={{ display: 'block', fontSize: 11.5, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
@@ -413,7 +313,7 @@ export default function LoginModal(props: LoginModalProps = {}) {
                     <input
                       type="text"
                       required
-                      placeholder="e.g. Utkarsh Makwana"
+                      placeholder="Your full name"
                       value={signupName}
                       onChange={(e) => setSignupName(e.target.value)}
                       style={{
@@ -430,7 +330,7 @@ export default function LoginModal(props: LoginModalProps = {}) {
                   {/* Mobile Number */}
                   <div style={{ marginBottom: 10 }}>
                     <label style={{ display: 'block', fontSize: 11.5, fontWeight: 700, color: '#334155', marginBottom: 4 }}>
-                      Mobile Number (OTP Verification) *
+                      Mobile Number *
                     </label>
                     <div style={{ display: 'flex', border: '1.5px solid #CBD5E1', borderRadius: 10, overflow: 'hidden', background: '#F8FAFC' }}>
                       <div style={{ padding: '8px 12px', background: '#EDF2F7', fontSize: 13, fontWeight: 600, color: '#475569', display: 'flex', alignItems: 'center', gap: 4, borderRight: '1px solid #CBD5E1' }}>
@@ -456,7 +356,7 @@ export default function LoginModal(props: LoginModalProps = {}) {
                     <input
                       type="text"
                       required={signupRole !== 'individual'}
-                      placeholder="e.g. Makwana Infra Projects LLP"
+                      placeholder="Your firm's name"
                       value={signupBusiness}
                       onChange={(e) => setSignupBusiness(e.target.value)}
                       style={{
@@ -555,78 +455,6 @@ export default function LoginModal(props: LoginModalProps = {}) {
                 </form>
               )}
             </>
-          ) : (
-            /* STEP 2: OTP VERIFICATION */
-            <form onSubmit={handleVerifyOtp}>
-              <div style={{ marginBottom: 18, textAlign: 'center' }}>
-                <div style={{ fontSize: 13, color: '#475569', marginBottom: 10 }}>
-                  Enter the 6-digit OTP sent to <strong>+91 {currentPhone}</strong>
-                </div>
-                <input
-                  type="text"
-                  required
-                  maxLength={6}
-                  placeholder="• • • • • •"
-                  value={otp}
-                  onChange={(e) => setOtp(e.target.value.replace(/\D/g, '').slice(0, 6))}
-                  autoFocus
-                  style={{
-                    width: '100%',
-                    maxWidth: 240,
-                    margin: '0 auto',
-                    display: 'block',
-                    border: '2px solid var(--primary-orange)',
-                    borderRadius: 12,
-                    padding: '12px',
-                    fontSize: 22,
-                    letterSpacing: '8px',
-                    textAlign: 'center',
-                    outline: 'none',
-                    fontWeight: 800,
-                    background: '#FFF7ED',
-                  }}
-                />
-                <div style={{ fontSize: 11.5, color: '#94A3B8', marginTop: 8 }}>
-                  💡 Test Code: Enter any 6 digits (e.g. 123456)
-                </div>
-              </div>
-
-              <button
-                type="submit"
-                style={{
-                  width: '100%',
-                  height: 46,
-                  background: 'var(--primary-orange)',
-                  color: '#FFFFFF',
-                  fontWeight: 800,
-                  fontSize: 14,
-                  borderRadius: 12,
-                  border: 'none',
-                  cursor: 'pointer',
-                  boxShadow: '0 4px 14px rgba(249, 121, 56, 0.3)',
-                }}
-              >
-                VERIFY &amp; CONTINUE
-              </button>
-
-              <button
-                type="button"
-                onClick={() => setStep('form')}
-                style={{
-                  width: '100%',
-                  marginTop: 10,
-                  fontSize: 12,
-                  color: '#64748B',
-                  background: 'none',
-                  border: 'none',
-                  cursor: 'pointer',
-                  textDecoration: 'underline',
-                }}
-              >
-                ← Change Phone Number / Details
-              </button>
-            </form>
-          )}
 
           <div style={{ textAlign: 'center', fontSize: 11, color: '#94A3B8', marginTop: 16 }}>
             By continuing, you agree to Matelioverse&apos;s Terms of Trade and Privacy Policy.

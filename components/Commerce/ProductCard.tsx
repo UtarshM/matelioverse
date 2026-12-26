@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { Product } from '@/types';
 import { useCart } from '@/context/CartContext';
 import BulkPricingModal from './BulkPricingModal';
-import { perUnit } from '@/lib/pricing';
+import { perUnit, rupees } from '@/lib/pricing';
 
 interface ProductCardProps {
   product: Product;
@@ -187,7 +187,7 @@ export default function ProductCard({ product }: ProductCardProps) {
                   justifyContent: 'center',
                 }}
               >
-                <span>📦 Buy bulk from ₹{lowestBulkPrice}{perUnit(product.unit)}</span>
+                <span>📦 Buy bulk from {rupees(lowestBulkPrice)}{perUnit(product.unit)}</span>
                 <span>▾</span>
               </button>
             )}
@@ -198,17 +198,17 @@ export default function ProductCard({ product }: ProductCardProps) {
             <div>
               <div style={{ display: 'flex', alignItems: 'baseline', gap: 6, flexWrap: 'wrap' }}>
                 <span className="pc-price" style={{ fontSize: 17, fontWeight: 900, color: '#0F172A' }}>
-                  ₹{product.sellingPrice}
+                  {rupees(product.sellingPrice)}
                 </span>
                 {product.mrp > product.sellingPrice && (
                   <span style={{ fontSize: 12, color: '#94A3B8', textDecoration: 'line-through' }}>
-                    ₹{product.mrp}
+                    {rupees(product.mrp)}
                   </span>
                 )}
               </div>
               {product.mrp > product.sellingPrice && (
                 <div style={{ fontSize: 10.5, color: '#059669', fontWeight: 700 }}>
-                  Save ₹{Math.round((product.mrp - product.sellingPrice) * 100) / 100}
+                  Save {rupees(Math.round((product.mrp - product.sellingPrice) * 100) / 100)}
                 </div>
               )}
             </div>

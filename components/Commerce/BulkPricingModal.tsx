@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { Product } from '@/types';
-import { perUnit, unitPlural } from '@/lib/pricing';
+import { perUnit, unitPlural, rupees } from '@/lib/pricing';
 
 interface BulkPricingModalProps {
   product: Product | null;
@@ -60,7 +60,7 @@ export default function BulkPricingModal({
                 {/* Standard Base Rate */}
                 <tr style={{ borderBottom: '1px solid #F1F5F9' }}>
                   <td style={{ padding: '10px 14px', fontWeight: 600, color: '#0F172A' }}>1 - {(product.bulkPricing[0]?.minQty || 10) - 1} {unitPlural(product.unit)}</td>
-                  <td style={{ padding: '10px 14px', fontWeight: 800, color: '#0F172A' }}>₹{product.sellingPrice}</td>
+                  <td style={{ padding: '10px 14px', fontWeight: 800, color: '#0F172A' }}>{rupees(product.sellingPrice)}</td>
                   <td style={{ padding: '10px 14px', color: '#64748B' }}>Standard</td>
                   <td style={{ padding: '10px 14px', textAlign: 'right' }}>
                     <button
@@ -85,9 +85,9 @@ export default function BulkPricingModal({
                   return (
                     <tr key={idx} style={{ borderBottom: '1px solid #F1F5F9', background: 'var(--secondary-mint)' }}>
                       <td style={{ padding: '10px 14px', fontWeight: 700, color: 'var(--secondary-green)' }}>{label}</td>
-                      <td style={{ padding: '10px 14px', fontWeight: 900, color: 'var(--primary-orange)' }}>₹{tier.pricePerUnit}</td>
+                      <td style={{ padding: '10px 14px', fontWeight: 900, color: 'var(--primary-orange)' }}>{rupees(tier.pricePerUnit)}</td>
                       <td style={{ padding: '10px 14px', color: 'var(--secondary-green)', fontWeight: 700, fontSize: 12 }}>
-                        Save ₹{saving}{perUnit(product.unit)}
+                        Save {rupees(saving)}{perUnit(product.unit)}
                       </td>
                       <td style={{ padding: '10px 14px', textAlign: 'right' }}>
                         <button

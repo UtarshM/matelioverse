@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation';
 import { useLocation } from '@/context/LocationContext';
 import { useCart } from '@/context/CartContext';
 import { useAuth } from '@/context/AuthContext';
+import { rupees } from '@/lib/pricing';
 import { useDepartments } from '@/lib/useDepartments';
 import { Product } from '@/types';
 
@@ -213,14 +214,14 @@ export default function TopNav({
             <Link
               href="/rfq"
               className="top-search-ai-btn"
-              aria-label="Search with AI or Instant BOQ Quote"
-              title="Get Magic AI BOQ Quote in 60s"
+              aria-label="Send your material list for a quote"
+              title="Send your material list for a quote"
               style={{ display: 'inline-flex', alignItems: 'center', gap: 4, height: 32, padding: '0 10px', flexShrink: 0, textDecoration: 'none' }}
             >
               <svg viewBox="0 0 24 24" width="16" height="16" style={{ width: 16, height: 16, minWidth: 16, minHeight: 16, flexShrink: 0, fill: '#597EF7' }}>
                 <path d="M12 2a2 2 0 012 2c0 .74-.4 1.39-1 1.73V7h1a7 7 0 017 7h1.27c.34-.6.99-1 1.73-1a2 2 0 010 4c-.74 0-1.39-.4-1.73-1H20a7 7 0 01-7 7v1.27c.6.34 1 .99 1 1.73a2 2 0 01-4 0c0-.74.4-1.39 1-1.73V23a7 7 0 01-7-7H2.73c-.34.6-.99 1-1.73 1a2 2 0 010-4c.74 0 1.39.4 1.73 1H4a7 7 0 017-7V5.73c-.6-.34-1-.99-1-1.73a2 2 0 012-2z" />
               </svg>
-              <span>AI Quote</span>
+              <span>Get Quote</span>
             </Link>
           </form>
 
@@ -289,8 +290,10 @@ export default function TopNav({
                               </div>
                             </div>
                             <div style={{ textAlign: 'right', flexShrink: 0, paddingLeft: 8 }}>
-                              <div style={{ fontSize: 13, fontWeight: 800, color: '#0F172A' }}>₹{p.sellingPrice}</div>
-                              <div style={{ fontSize: 10.5, color: '#16A34A', fontWeight: 700 }}>{p.discountPercent}% OFF</div>
+                              <div style={{ fontSize: 13, fontWeight: 800, color: '#0F172A' }}>{rupees(p.sellingPrice)}</div>
+                              {p.discountPercent > 0 && (
+                                <div style={{ fontSize: 10.5, color: '#16A34A', fontWeight: 700 }}>{p.discountPercent}% OFF</div>
+                              )}
                             </div>
                           </div>
                         ))}
@@ -453,7 +456,8 @@ export default function TopNav({
               cursor: 'pointer',
               transition: 'all 0.15s ease',
             }}
-            title="Track live site delivery & telematics"
+            title="Track Order"
+            aria-label="Track Order"
           >
             <span style={{ fontSize: 14 }}>🚚</span>
             <span>Track Order</span>

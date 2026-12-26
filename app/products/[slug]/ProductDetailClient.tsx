@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { Product } from '@/types';
 import { useCart } from '@/context/CartContext';
 import { useLocation } from '@/context/LocationContext';
-import { perUnit, unitPlural } from '@/lib/pricing';
+import { perUnit, unitPlural, rupees } from '@/lib/pricing';
 
 interface Size {
   slug: string;
@@ -19,8 +19,6 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
   const { currentHub, pincode, openLocationModal } = useLocation();
 
   const [qty, setQty] = useState<number>(1);
-  const [downloadModal, setDownloadModal] = useState(false);
-  const [qrModal, setQrModal] = useState(false);
 
   // Compute tier price for current qty
   let currentUnitPrice = product.sellingPrice;
@@ -114,52 +112,17 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
           )}
         </div>
 
-        {/* Action Buttons: Datasheet & QR Batch. Both promise BIS papers, so only for verified products */}
-        {product.qrBatchVerified && <div className="pdp-action-buttons" style={{ display: 'flex', gap: 12, marginTop: 16 }}>
-          <button
-            type="button"
-            onClick={() => setDownloadModal(true)}
-            style={{
-              flex: 1,
-              background: '#EFF6FF',
-              color: '#2563EB',
-              border: '1px solid #BFDBFE',
-              borderRadius: 10,
-              padding: '10px 14px',
-              fontSize: 12.5,
-              fontWeight: 700,
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              gap: 6,
-              cursor: 'pointer',
-            }}
+        {/* Papers are sent by the team on request */}
+        {product.isPrivateLabel && (
+          <a
+            href={`https://wa.me/919824939888?text=${encodeURIComponent(`Hello Matelioverse, please send me the data sheet and test certificate for ${product.name}.`)}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{ display: 'block', marginTop: 16, background: '#EFF6FF', color: '#1D4ED8', border: '1px solid #BFDBFE', borderRadius: 10, padding: '10px 14px', fontSize: 12.5, fontWeight: 700, textAlign: 'center', textDecoration: 'none' }}
           >
-            <span>📑</span> Download Technical Spec Sheet
-          </button>
-
-          <button
-            type="button"
-            onClick={() => setQrModal(true)}
-            style={{
-              flex: 1,
-              background: '#ECFDF5',
-              color: '#065F46',
-              border: '1px solid #A7F3D0',
-              borderRadius: 10,
-              padding: '10px 14px',
-              fontSize: 12.5,
-              fontWeight: 700,
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              gap: 6,
-              cursor: 'pointer',
-            }}
-          >
-            <span>🔍</span> QR Batch Mill Certificate
-          </button>
-        </div>}
+            📑 Ask for the data sheet or test certificate on WhatsApp
+          </a>
+        )}
       </div>
 
       {/* Right: Pricing, Slabs, Unit, Steppers, Specs */}
@@ -200,15 +163,15 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
         <div style={{ background: '#F8FAFC', border: '1px solid #E2E8F0', borderRadius: 14, padding: '16px 20px', marginBottom: 20 }}>
           <div style={{ display: 'flex', alignItems: 'baseline', gap: 12 }}>
             <span style={{ fontSize: 32, fontWeight: 900, color: '#0F172A' }}>
-              ₹{currentUnitPrice.toLocaleString('en-IN')}
+              {rupees(currentUnitPrice)}
             </span>
             {product.mrp > currentUnitPrice && (
               <>
                 <span style={{ fontSize: 16, color: '#94A3B8', textDecoration: 'line-through' }}>
-                  ₹{product.mrp}
+                  {rupees(product.mrp)}
                 </span>
                 <span style={{ fontSize: 13, color: '#059669', fontWeight: 800 }}>
-                  Save ₹{Math.round((product.mrp - currentUnitPrice) * 100) / 100}{perUnit(product.unit)}
+                  Save {rupees(Math.round((product.mrp - currentUnitPrice) * 100) / 100)}{perUnit(product.unit)}
                 </span>
               </>
             )}
@@ -264,7 +227,7 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
                   >
                     {s.label}
                     <span style={{ display: 'block', fontSize: 12, fontWeight: 500, color: '#475569' }}>
-                      {s.inStock ? `₹${s.price.toLocaleString('en-IN')}` : 'Out of stock'}
+                      {s.inStock ? rupees(s.price) : 'Out of stock'}
                     </span>
                   </Link>
                 );
@@ -304,7 +267,7 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
                           {tier.maxQty ? `${tier.minQty} - ${tier.maxQty}` : `${tier.minQty}+${product.qrBatchVerified ? ' (Mill Direct)' : ''}`} {unitPlural(product.unit)}
                         </td>
                         <td style={{ padding: '8px 12px', color: 'var(--primary-orange)', fontWeight: 800 }}>
-                          ₹{tier.pricePerUnit}
+                          {rupees(tier.pricePerUnit)}
                         </td>
                         <td style={{ padding: '8px 12px', color: '#64748B' }}>
                           {tier.discountNote || 'Bulk volume tier'}
@@ -363,7 +326,7 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
             }}
           >
             <span>ADD TO SITE CART</span>
-            <span>· ₹{(currentUnitPrice * qty).toLocaleString('en-IN')}</span>
+            <span>· {rupees(currentUnitPrice * qty)}</span>
           </button>
         </div>
 
@@ -409,59 +372,6 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
           </div>
         </div>
       </div>
-
-      {/* Datasheet Mock Modal */}
-      {downloadModal && (
-        <div className="standard-modal-overlay active" onClick={() => setDownloadModal(false)}>
-          <div className="standard-modal-card" style={{ maxWidth: 440 }} onClick={(e) => e.stopPropagation()}>
-            <div className="standard-modal-header">
-              <h3 style={{ fontSize: 16, fontWeight: 800, margin: 0 }}>Download Technical Spec Sheet</h3>
-              <button type="button" className="cart-drawer-close" onClick={() => setDownloadModal(false)}>✕</button>
-            </div>
-            <div className="standard-modal-body" style={{ textAlign: 'center', padding: '24px 16px' }}>
-              <span style={{ fontSize: 44, display: 'block', marginBottom: 12 }}>📑</span>
-              <h4 style={{ fontSize: 16, fontWeight: 800, marginBottom: 6 }}>{product.name} Datasheet</h4>
-              <p style={{ fontSize: 13, color: '#64748B', marginBottom: 20 }}>
-                Includes compressive strength curves, chemical composition, BIS certification number, and storage guidelines.
-              </p>
-              <button
-                type="button"
-                onClick={() => {
-                  alert(`Downloading official technical datasheet for ${product.name} (PDF).`);
-                  setDownloadModal(false);
-                }}
-                style={{ background: 'var(--primary-orange)', color: '#fff', padding: '12px 24px', borderRadius: 10, fontWeight: 700, border: 'none', cursor: 'pointer' }}
-              >
-                Download PDF Specification (2.4 MB)
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
-
-      {/* QR Batch Certificate Modal */}
-      {qrModal && (
-        <div className="standard-modal-overlay active" onClick={() => setQrModal(false)}>
-          <div className="standard-modal-card" style={{ maxWidth: 440 }} onClick={(e) => e.stopPropagation()}>
-            <div className="standard-modal-header">
-              <h3 style={{ fontSize: 16, fontWeight: 800, margin: 0 }}>QR Batch Verification Certificate</h3>
-              <button type="button" className="cart-drawer-close" onClick={() => setQrModal(false)}>✕</button>
-            </div>
-            <div className="standard-modal-body" style={{ textAlign: 'center', padding: '24px 16px' }}>
-              <div style={{ width: 120, height: 120, background: '#0F172A', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0 auto 16px auto', borderRadius: 12, fontSize: 48 }}>
-                📱
-              </div>
-              <h4 style={{ fontSize: 16, fontWeight: 800, marginBottom: 6 }}>Batch ID: #MTV-2026-B{Math.abs(product.id.split('').reduce((acc, c) => acc + c.charCodeAt(0), 1000)) % 9000 + 1000}</h4>
-              <p style={{ fontSize: 13, color: '#64748B', marginBottom: 16 }}>
-                Certified Genuine Material from <strong>{product.brand} Plant</strong>. 100% compliant with Bureau of Indian Standards (BIS).
-              </p>
-              <div style={{ background: '#ECFDF5', border: '1px solid #A7F3D0', borderRadius: 8, padding: 10, fontSize: 12, color: '#047857', fontWeight: 700 }}>
-                ✓ Lab Ultrasonic &amp; Tensile Tested · 0% Defect Tolerance
-              </div>
-            </div>
-          </div>
-        </div>
-      )}
     </div>
   );
 }

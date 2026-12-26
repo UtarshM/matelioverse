@@ -4185,3 +4185,28 @@ img {
   /* Paired form fields and depot cards: one per row on phones */
   .two-col-stack { grid-template-columns: minmax(0, 1fr) !important; }
 }
+
+/* Narrow laptops and tablets: the header has no room for the rewards button */
+@media (min-width: 769px) and (max-width: 1240px) {
+  .referral-pill-btn {
+    display: none;
+  }
+
+  .track-order-top-btn {
+    font-size: 0 !important;
+    gap: 0 !important;
+  }
+
+  .nav-left-group {
+    gap: 12px;
+  }
+}
+
+/* Phones: a logged-in header still has to fit the cart button */
+@media (max-width: 480px) {
+  .track-order-top-btn {
+    font-size: 0 !important;
+    gap: 0 !important;
+    padding: 6px 10px !important;
+  }
+}

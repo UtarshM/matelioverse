@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { APP_LIST, collapseVariants, variantsOf } from '@/lib/appCatalogue';
 import { departmentOf } from '@/lib/departments';
 import { appQuery, buildVocabulary, correctQuery, hasText, normaliseSizes } from '@/lib/search';
+import { searchRank } from '@/lib/searchRank';
 import type { Product } from '@/types';
 
 const APP_VOCABULARY = buildVocabulary(APP_LIST);
@@ -48,19 +49,37 @@ function findApp(f: Filters): { list: Product[]; correctedQuery: string | null }
   if (!found.length) found = matchingAllWords(query); // "cement ultratech"
   if (!found.length) found = matching(normaliseSizes(f.typed)); // "tap adaptor": a local word that is really in the name
   if (!found.length) {
+    const short = query.replace(/\b(bags?|price|rate|buy|online|best)\b/g, ' ').replace(/\s+/g, ' ').trim(); // "cement bag"
+    if (short && short !== query) {
+      found = matchingAllWords(short);
+      if (found.length) correctedQuery = short;
+    }
+  }
+  if (!found.length) {
     const fixed = correctQuery(query, APP_VOCABULARY); // "cemnt"
     if (fixed) {
       found = matchingAllWords(fixed);
       if (found.length) correctedQuery = fixed;
     }
   }
-  // "lock": door locks before blockboard. Sorting keeps the order within each group.
-  const words = (correctedQuery || query).split(/\s+/).filter(Boolean);
-  const wholeWords = (p: Product) => {
+  // What it is first: cement bags before "Cement Base Tile Adhesive". Sorting keeps the order of equal ones.
+  const searched = correctedQuery || query;
+  const words = searched.split(/\s+/).filter(Boolean);
+  const isTap = /\b(nal|nalka|taps?)\b/.test(f.typed); // taps are called "Bib Cock", hand showers "Faucet"
+  const tapRank = (name: string) => (/\b(bib|pillar|sink) cock\b/i.test(name) ? 30 : /\bcock\b/i.test(name) ? 20 : 0);
+  const rank = (p: Product) => {
     const inName = normaliseSizes(p.name).split(/[^a-z0-9./]+/).flatMap((w) => [w, ...w.split('/')]);
-    return words.every((w) => inName.includes(w) || inName.includes(`${w}s`));
+    const hasAll = words.every((w) => inName.includes(w) || inName.includes(`${w}s`)); // sizes too
+    // Our own brands are all in one category: their own sub-category says what they are ("Primary Steel")
+    const kind = p.isPrivateLabel ? p.subCategory : departmentOf(p.id)?.sub || p.subCategory;
+    return (
+      searchRank(searched, p.name, kind) + (hasAll ? 1 : 0) + (isTap ? tapRank(p.name) : 0)
+    );
   };
-  found = [...found.filter(wholeWords), ...found.filter((p) => !wholeWords(p))];
+  found = found
+    .map((p) => ({ p, rank: rank(p) }))
+    .sort((a, b) => b.rank - a.rank)
+    .map((x) => x.p);
   return { list: collapseVariants(found), correctedQuery };
 }
 
@@ -73,6 +92,13 @@ export async function GET(request: NextRequest) {
   if (group) {
     const products = variantsOf(group);
     return NextResponse.json({ products, total: products.length, totalPages: 1, page: 1, limit: products.length });
+  }
+
+  // The cart asks for today's prices of what is in it
+  const ids = searchParams.get('ids');
+  if (ids) {
+    const wanted = new Set(ids.split(',').slice(0, 60));
+    return NextResponse.json({ products: APP_LIST.filter((p) => wanted.has(p.id)) });
   }
 
   const filters: Filters = {
