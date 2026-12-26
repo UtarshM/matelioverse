@@ -1,0 +1,6 @@
+# Response headers for AWS Amplify. Without this, product pictures are only kept for 5 seconds.
+customHeaders:
+  - pattern: '/images/**'
+    headers:
+      - key: 'Cache-Control'
+        value: 'public, max-age=86400, stale-while-revalidate=604800'
