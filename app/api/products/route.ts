@@ -6,6 +6,7 @@ import { searchRank } from '@/lib/searchRank';
 import type { Product } from '@/types';
 
 const APP_VOCABULARY = buildVocabulary(APP_LIST);
+const BRAND_WORDS = new Set(APP_LIST.flatMap((p) => normaliseSizes(p.brand).split(' ')).filter((w) => w.length > 2));
 const APP_TEXT = new Map(
   APP_LIST.map((p) => [
     p.id,
@@ -50,7 +51,8 @@ function findApp(f: Filters): { list: Product[]; correctedQuery: string | null }
     return filtered.filter((p) => ws.every((w) => hasText(APP_TEXT.get(p.id) || '', w)));
   };
   let correctedQuery: string | null = null;
-  let found = matching(query);
+  // "franke sink" means every sink of that brand, not only the "Franke Sink Tray"
+  let found = query.split(' ').some((w) => BRAND_WORDS.has(w)) ? matchingAllWords(query) : matching(query);
   if (!found.length) found = matchingAllWords(query); // "cement ultratech"
   if (!found.length) found = matching(normaliseSizes(f.typed)); // "tap adaptor": a local word that is really in the name
   if (!found.length) {
