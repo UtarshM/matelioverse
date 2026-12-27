@@ -17,6 +17,8 @@ interface Size {
 export default function ProductDetailClient({ product, sizes = [] }: { product: Product; sizes?: Size[] }) {
   const { addToCart, setIsCartOpen } = useCart();
   const { currentHub, pincode, openLocationModal } = useLocation();
+  // Brand catalogue items: nothing is promised before the sales team has checked
+  const onCall = product.deliverySla === 'Confirmed on call';
 
   const [qty, setQty] = useState<number>(1);
 
@@ -152,7 +154,9 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
               <span style={{ color: '#CBD5E1' }}>•</span>
             </>
           )}
-          {product.inStock ? (
+          {product.inStock && onCall ? (
+            <span style={{ fontSize: 12.5, color: '#047857', fontWeight: 700 }}>✓ Available to order</span>
+          ) : product.inStock ? (
             <span style={{ fontSize: 12.5, color: '#047857', fontWeight: 700 }}>✓ In Stock ({currentHub.name} Hub)</span>
           ) : (
             <span style={{ fontSize: 12.5, color: '#B91C1C', fontWeight: 700 }}>Out of stock</span>
@@ -185,10 +189,10 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
         <div style={{ background: '#ECFDF5', border: '1px solid #A7F3D0', borderRadius: 12, padding: '12px 16px', marginBottom: 24, display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
           <div>
             <div style={{ fontSize: 11, fontWeight: 800, color: '#065F46', textTransform: 'uppercase' }}>
-              ⚡ Delivery Promise to {pincode}
+              {onCall ? '🚚 Delivery' : '⚡ Delivery Promise'} to {pincode}
             </div>
             <div style={{ fontSize: 14, fontWeight: 800, color: '#0F172A', marginTop: 2 }}>
-              {product.slaType === 'instant' ? `Matelio Fast: Delivery in ${product.deliverySla}` : `Freight Dispatch: ${product.deliverySla}`}
+              {onCall ? 'We call you to confirm stock and delivery time' : product.slaType === 'instant' ? `Matelio Fast: Delivery in ${product.deliverySla}` : `Freight Dispatch: ${product.deliverySla}`}
             </div>
           </div>
           <button
@@ -332,12 +336,16 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
 
         {/* Description & Technical Specifications Table */}
         <div>
-          <h3 style={{ fontSize: 16, fontWeight: 800, color: '#0F172A', marginBottom: 8 }}>
-            Material Overview
-          </h3>
-          <p style={{ fontSize: 13.5, color: '#475569', lineHeight: 1.6, marginBottom: 18 }}>
-            {product.description}
-          </p>
+          {product.description && (
+            <>
+              <h3 style={{ fontSize: 16, fontWeight: 800, color: '#0F172A', marginBottom: 8 }}>
+                Material Overview
+              </h3>
+              <p style={{ fontSize: 13.5, color: '#475569', lineHeight: 1.6, marginBottom: 18 }}>
+                {product.description}
+              </p>
+            </>
+          )}
 
           <h4 style={{ fontSize: 14, fontWeight: 800, color: '#0F172A', marginBottom: 8 }}>
             Technical Compliance &amp; Specs

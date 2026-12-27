@@ -58,6 +58,7 @@ export function buildVocabulary(products: Product[]): Map<string, number> {
 const LOCAL_WORDS: Record<string, string> = {
   sariya: 'tmt rebar', saria: 'tmt rebar', sariyo: 'tmt rebar',
   nal: 'faucet', nalka: 'faucet', tap: 'faucet', taps: 'faucet',
+  commode: 'toilet', commod: 'toilet', kamod: 'toilet', sandas: 'toilet', washbasin: 'wash basin', besin: 'basin',
   tala: 'lock', taala: 'lock', talu: 'lock',
   kabja: 'hinge', kabza: 'hinge',
   taar: 'wire', rang: 'paint',
@@ -66,6 +67,10 @@ const LOCAL_WORDS: Record<string, string> = {
   tasla: 'ghamela', tagaru: 'ghamela', balti: 'bucket',
   keel: 'nail', khili: 'nail', pech: 'screw', rassi: 'rope',
 };
+
+/** Taps are called cocks, mixers and spouts: these kinds are found with "tap" and "faucet" too. */
+const TAPS = new Set(['Basin Taps & Mixers', 'Bib & Angle Cocks', 'Wall Mixers & Bath Spouts', 'Kitchen Faucets']);
+export const isTapKind = (sub: string) => TAPS.has(sub);
 
 const FRACTIONS: Record<string, string> = { '\u00bc': '1/4', '\u00bd': '1/2', '\u00be': '3/4' };
 

@@ -51,11 +51,13 @@ export default function ProductDetailPage({ params }: Props) {
     notFound();
   }
 
-  // Other sizes of a product count as one
+  // Other sizes of a product count as one. The same kind first: sinks with a sink, not taps
+  const sub = departmentOf(product.id)?.sub;
+  const isSameKind = (p: Product) => Number(departmentOf(p.id)?.sub === sub);
   const relatedProducts = collapseVariants(
     PRODUCTS.filter(
       (p) => p.categorySlug === product.categorySlug && p.id !== product.id && (!p.variantGroup || p.variantGroup !== product.variantGroup)
-    )
+    ).sort((a, b) => isSameKind(b) - isSameKind(a))
   ).slice(0, 4);
   const categoryHref = `/categories?category=${departmentOf(product.id)?.dept}`;
   const sizes = (product.variantGroup ? variantsOf(product.variantGroup) : []).map((p) => ({

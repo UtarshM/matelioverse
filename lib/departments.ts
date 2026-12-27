@@ -2,12 +2,16 @@ import { APP_LIST, collapseVariants, variantsOf } from '@/lib/appCatalogue';
 import type { Product } from '@/types';
 
 /**
- * Shopping categories for the app: 14 categories and our own brands, each with ordered sub-category rules.
+ * Shopping categories: ours and our own brands, each with ordered sub-category rules.
  * The first rule that matches a product's name wins; anything else goes to "Other".
+ * A product that names its sub-category goes there. `cover` is the sub-category whose picture stands for the category
+ * (without it: the biggest one).
  */
 type Rule = [name: string, match: RegExp];
 
-const DEPARTMENTS: { slug: string; name: string; rules: Rule[] }[] = [
+interface Department { slug: string; name: string; rules: Rule[]; cover?: string }
+
+const DEPARTMENTS = [
   { slug: 'cement', name: 'Cement & Plaster', rules: [
     ['Gypsum Screws', /screw/i], ['Gypsum Sheets', /gypsum.*(board|sheet)|gyproc|ceiling/i], ['Punning Plaster', /plaster|punning|\bpop\b|gypsum/i], ['White Cement', /white cement/i], ['Sand (Reti)', /\bsand\b|reti/i], ['Cement', /cement|\b(opc|ppc|psc)\b/i]] },
   { slug: 'tiling', name: 'Tiling & Grouts', rules: [
@@ -22,6 +26,9 @@ const DEPARTMENTS: { slug: string; name: string; rules: Rule[] }[] = [
     ['MCB & RCCB', /\b(mcb|rccb|rcbo|mccb|isolator)s?\b|distribution board/i], ['Exhaust Fan', /exhaust|ventilat/i], ['Regulator', /regulator|dimmer/i], ['Extension Board', /extension|spike|combined unit|5 in 1/i], ['Alarm & Door Bell', /bell|alarm|buzzer/i], ['Holder', /holder/i], ['Junction & Fan Boxes', /(junction|fan|concealed|metal|surface|modular|gang).*box/i], ['Cable Tie, Clip & Grip', /(cable|wire).*(tie|clip|grip|gland)|rawl|wall plug/i], ['Conduit Pipe & Fittings', /conduit|casing|\bbend\b|coupler|elbow|flexible pipe/i], ['LED Lights', /led|light|bulb|batten|lamp|downlight/i], ['Sockets & Plugs', /socket|plug|\bpin top\b/i], ['Wires & Cables', /wire|cable|cat ?6/i], ['Switches & Frames', /switch|plate|frame|module/i]] },
   { slug: 'bath', name: 'Bath Fittings & Sanitaryware', rules: [
     ['Toilet Seats & Covers', /seat|toilet|commode|\bewc\b|closet|urinal/i], ['Towel Rack', /towel/i], ['Coat Hook', /hook/i], ['Connection Pipe', /connection|braided|hose/i], ['Waste Coupling', /waste|coupling|bottle trap|trap|jali/i], ['Shower', /shower/i], ['Kitchen Sink', /\bsink\b(?!.*(cock|tap|mixer))/i], ['Faucets', /faucet|cock|tap|mixer|diverter/i], ['Bathroom Accessories', /soap|shelf|tumbler|holder|mirror|brush|accessor|basin/i]] },
+  { slug: 'toilets', name: 'Toilets & Basins', rules: [], cover: 'Toilets' },
+  { slug: 'taps', name: 'Taps & Showers', rules: [], cover: 'Basin Taps & Mixers' },
+  { slug: 'kitchen', name: 'Kitchen Sinks & Taps', rules: [], cover: 'Kitchen Sinks' },
   { slug: 'furniture', name: 'Furniture Fittings & Accessories', rules: [
     ['Hinges', /hinge/i], ['Tandem Box', /tandem|drawer (system|box)/i], ['Channel & Runner', /channel|runner|slide/i], ['Rolling Shutter', /shutter/i], ['Aluminium Profiles', /profile|gola/i], ['SS Wire Baskets', /basket/i], ['Storage Unit', /pantry|larder|storage|tall unit|magic corner|carousel/i], ['Hydraulic Pump', /hydraulic|gas|lift|pump/i], ['Wardrobe Tube & Accessories', /wardrobe|hanger/i], ['Kitchen Accessories', /kitchen|cutlery|bin|dish|plate/i], ['Knob & Handles', /knob|handle|pull/i], ['Nails', /\bnails?\b|\bpin\b/i], ['Furniture Accessories', /shelf|caster|castor|wheel|leg|bracket|bush|connector|screw|support|magnet|catch|stud|minifix|clip/i]] },
   { slug: 'locks', name: 'Locks & Handles', rules: [
@@ -36,7 +43,7 @@ const DEPARTMENTS: { slug: string; name: string; rules: Rule[] }[] = [
     ['Welding Safety', /weld|face shield/i], ['Safety Shoes & Gumboots', /shoe|gum ?boot/i], ['Umbrellas & Raincoats', /umbrella|rain ?coat|rain suit/i], ['Barricade Tapes', /barricad|caution|ribbon/i], ['Safety Belts & PP Rope', /harness|belt(?!.*jacket)|\brope\b/i], ['Safety Jackets', /jacket/i], ['Safety Masks', /mask|respirator/i], ['Ear Protectors', /\bear\b/i], ['Safety Goggles', /goggle|glasses/i], ['Safety Helmets', /helmet|strap/i], ['Safety Gloves', /glove/i]] },
   { slug: 'sand', name: 'Sand & Aggregates', rules: [['Sand (Reti)', /sand|reti/i], ['Kapchi & Grit Stone', /kapchi|grit|aggregate/i]] },
   { slug: 'own-brands', name: 'Matelio Own Brands', rules: [] },
-].map((d) => ({ ...d, slug: `dept-${d.slug}` })) as { slug: string; name: string; rules: Rule[] }[];
+].map((d) => ({ ...d, slug: `dept-${d.slug}` })) as Department[];
 
 const bySlug = new Map(DEPARTMENTS.map((d) => [d.slug, d]));
 
@@ -52,26 +59,29 @@ const PRODUCTS = collapseVariants(APP_LIST);
 const CLASSIFIED = new Map(APP_LIST.map((p) => [p.id, classify(p.variantGroup ? variantsOf(p.variantGroup)[0] : p)]));
 export const departmentOf = (id: string) => CLASSIFIED.get(id);
 
+const isDrawing = (image: string) => /^\/images\/(art|placeholders)\//.test(image);
+
 function build() {
-  const all = [...DEPARTMENTS.map((d) => ({ slug: d.slug, name: d.name })), { slug: 'dept-other', name: 'Other' }];
+  const all: Omit<Department, 'rules'>[] = [...DEPARTMENTS, { slug: 'dept-other', name: 'Other' }];
   return all
-    .map(({ slug, name }) => {
+    .map(({ slug, name, cover }) => {
       const items = PRODUCTS.filter((p) => CLASSIFIED.get(p.id)!.dept === slug);
       const subs = new Map<string, { name: string; count: number; image: string }>();
       for (const p of items) {
         const sub = CLASSIFIED.get(p.id)!.sub;
         const s = subs.get(sub) || { name: sub, count: 0, image: p.image };
-        if (s.image.startsWith('/images/art/') && p.image.startsWith('/images/photos/')) s.image = p.image; // a real photo before a drawing
+        if (isDrawing(s.image) && !isDrawing(p.image)) s.image = p.image; // a real photo before a drawing
         s.count++;
         subs.set(sub, s);
       }
       // "Other" goes last; it stays visible so every product can be reached
       const subcategories = Array.from(subs.values()).sort((a, b) => Number(a.name === 'Other') - Number(b.name === 'Other') || b.count - a.count);
-      // The picture comes from the biggest sub-category, so it shows what is mostly inside
+      // The picture comes from the biggest sub-category, so it shows what is mostly inside, unless `cover` names another
       const perBrand = new Map<string, number>();
       items.forEach((p) => p.brand && p.brand !== 'Generic' && perBrand.set(p.brand, (perBrand.get(p.brand) || 0) + 1));
       const brands = Array.from(perBrand).sort((a, b) => b[1] - a[1]).map(([b]) => b);
-      return { slug, name, count: items.length, image: (subcategories.find((x) => !x.image.startsWith('/images/art/')) || subcategories[0])?.image || '', subcategories, brands };
+      const picture = subcategories.find((x) => x.name === cover) || subcategories.find((x) => !isDrawing(x.image)) || subcategories[0];
+      return { slug, name, count: items.length, image: picture?.image || '', subcategories, brands };
     })
     .filter((d) => d.count > 0);
 }

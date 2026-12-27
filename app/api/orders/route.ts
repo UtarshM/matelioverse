@@ -86,14 +86,6 @@ export async function POST(request: Request) {
     const handlingFee = isWeb ? 0 : 9;
     const total = money(subtotal + deliveryFee + handlingFee);
 
-    if (!mailConfig().ready) {
-      console.error('Order received but email is not configured (SMTP_PASS).');
-      return NextResponse.json(
-        { success: false, message: 'Online ordering is temporarily unavailable. Please call +91 98249 39888 to order.' },
-        { status: 503 }
-      );
-    }
-
     // The app sends the same requestId when a customer retries after a lost reply, so the
     // repeat carries the same order number and the sales desk can see it is one order.
     const requestId = cleanText(body?.requestId, 60);
@@ -112,6 +104,36 @@ export async function POST(request: Request) {
     const rowsText = lines.map((l) => `- ${l.p.name} (${l.p.id}) x ${l.qty} ${l.p.unit} @ ${rupee(l.price)} = ${rupee(l.lineTotal)}`).join('\n');
     const summaryText = `Subtotal ${rupee(subtotal)} | Delivery ${rupee(deliveryFee)} | Handling ${rupee(handlingFee)} | Total ${rupee(total)} (incl. GST)`;
 
+    // Without working email the order is not lost: the customer sends the same order on WhatsApp
+    const viaWhatsApp = () =>
+      NextResponse.json(
+        {
+          success: false,
+          message: 'Please send this order on WhatsApp to +91 98249 39888, or call us on the same number.',
+          orderId,
+          total,
+          whatsappText: [
+            `New order ${orderId}`,
+            `${name}, +91 ${phone}`,
+            [businessName, gstin && `GSTIN ${gstin}`].filter(Boolean).join(', '),
+            `Address: ${address}`,
+            `Payment: ${PAYMENT_LABELS[payment]}`,
+            notes && `Notes: ${notes}`,
+            '',
+            ...lines.map((l) => `- ${l.p.name} x ${l.qty} ${l.p.unit} = ${rupee(l.lineTotal)}`),
+            '',
+            `Total ${rupee(total)} (incl. GST, delivery ${rupee(deliveryFee)})`,
+          ]
+            .filter((t, i, all) => t || (i > 5 && all[i - 1]))
+            .join('\n'),
+        },
+        { status: 503 }
+      );
+    if (!mailConfig().ready) {
+      console.error('Order received but email is not configured (SMTP_PASS).');
+      return viaWhatsApp();
+    }
+
     const html = `
       <h2>New order ${orderId}</h2>
       <p><b>${escapeHtml(name)}</b> · +91 ${escapeHtml(phone)}${email ? ` · ${escapeHtml(email)}` : ''}<br>
@@ -126,13 +148,20 @@ export async function POST(request: Request) {
       <p>Placed from the Matelio app/website. Call the customer to confirm stock and delivery time.</p>`;
 
     const { salesTo } = mailConfig();
-    await sendMail({
+    const reachedSales = await sendMail({
       to: salesTo,
       replyTo: email || undefined,
       subject: `New order ${orderId} – ${name} – ${rupee(total)}`,
       html,
       text: `New order ${orderId}\n${name} +91 ${phone} ${email}\n${businessName} ${gstin}\nHub: ${hub}\nPayment: ${PAYMENT_LABELS[payment]}\nAddress: ${address}\n${notes ? `Notes: ${notes}\n` : ''}\n${rowsText}\n\n${summaryText}`,
-    });
+    }).then(
+      () => true,
+      (e) => {
+        console.error('Order email failed:', e);
+        return false;
+      }
+    );
+    if (!reachedSales) return viaWhatsApp();
 
     if (email) {
       await sendMail({

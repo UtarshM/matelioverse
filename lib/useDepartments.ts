@@ -6,6 +6,7 @@ export interface Department {
   count: number;
   image: string;
   brands: string[];
+  subcategories: { name: string; count: number; image: string }[];
 }
 
 /** The shopping categories, the same ones as in the mobile app. Empty until they are loaded. */

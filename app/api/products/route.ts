@@ -1,13 +1,18 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { APP_LIST, collapseVariants, variantsOf } from '@/lib/appCatalogue';
 import { departmentOf } from '@/lib/departments';
-import { appQuery, buildVocabulary, correctQuery, hasText, normaliseSizes } from '@/lib/search';
+import { appQuery, buildVocabulary, correctQuery, hasText, isTapKind, normaliseSizes } from '@/lib/search';
 import { searchRank } from '@/lib/searchRank';
 import type { Product } from '@/types';
 
 const APP_VOCABULARY = buildVocabulary(APP_LIST);
 const APP_TEXT = new Map(
-  APP_LIST.map((p) => [p.id, [p.name, p.brand, p.category, p.subCategory || '', p.description].map(normaliseSizes).join('\n')])
+  APP_LIST.map((p) => [
+    p.id,
+    [p.name, p.brand, p.category, p.subCategory || '', p.description, p.specs['Model No.'] || '', isTapKind(p.subCategory) ? 'faucet' : '']
+      .map(normaliseSizes)
+      .join('\n'),
+  ])
 );
 
 interface Filters {
@@ -66,14 +71,18 @@ function findApp(f: Filters): { list: Product[]; correctedQuery: string | null }
   const searched = correctedQuery || query;
   const words = searched.split(/\s+/).filter(Boolean);
   const isTap = /\b(nal|nalka|taps?)\b/.test(f.typed); // taps are called "Bib Cock", hand showers "Faucet"
-  const tapRank = (name: string) => (/\b(bib|pillar|sink) cock\b/i.test(name) ? 30 : /\bcock\b/i.test(name) ? 20 : 0);
+  const tapRank = (name: string, kind: string) =>
+    /\b(bib|pillar|sink) cock\b/i.test(name) ? 30 : /\bcock\b/i.test(name) ? 20 : isTapKind(kind) ? 15 : 0;
   const rank = (p: Product) => {
     const inName = normaliseSizes(p.name).split(/[^a-z0-9./]+/).flatMap((w) => [w, ...w.split('/')]);
     const hasAll = words.every((w) => inName.includes(w) || inName.includes(`${w}s`)); // sizes too
     // Our own brands are all in one category: their own sub-category says what they are ("Primary Steel")
     const kind = p.isPrivateLabel ? p.subCategory : departmentOf(p.id)?.sub || p.subCategory;
+    // "franke sink" is a sink: the brand does not say what it is
+    const brandWords = p.brand.toLowerCase().split(/\s+/);
+    const what = words.filter((w) => !brandWords.includes(w)).join(' ');
     return (
-      searchRank(searched, p.name, kind) + (hasAll ? 1 : 0) + (isTap ? tapRank(p.name) : 0)
+      searchRank(what || searched, p.name, kind) + (hasAll ? 1 : 0) + (isTap ? tapRank(p.name, kind) : 0)
     );
   };
   found = found

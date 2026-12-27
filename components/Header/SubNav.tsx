@@ -62,7 +62,7 @@ export default function SubNav() {
             </Link>
 
             <div className="categories-dropdown-menu">
-              {/* Left Sidebar: 15 Core Categories */}
+              {/* Left Sidebar: all categories */}
               <div className="cat-dropdown-sidebar">
                 {departments.map((cat) => {
                   const isActive = activeCat?.slug === cat.slug;

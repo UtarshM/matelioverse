@@ -102,7 +102,7 @@ export default function ProductCard({ product }: ProductCardProps) {
           >
             {product.slaType === 'instant' ? (
               <span className="sla-badge-instant">⚡ {product.deliverySla}</span>
-            ) : (
+            ) : product.deliverySla === 'Confirmed on call' ? null : (
               <span className="sla-badge-scheduled">🚚 {product.deliverySla}</span>
             )}
           </span>
@@ -222,7 +222,7 @@ export default function ProductCard({ product }: ProductCardProps) {
                   style={{ textDecoration: 'none' }}
                   aria-label={`Choose a size of ${product.name}`}
                 >
-                  {product.variantCount} sizes
+                  {product.variantCount} options
                 </Link>
               ) : quantity === 0 ? (
                 <button

@@ -27,6 +27,9 @@ export default function CheckoutModal() {
   const [isSuccess, setIsSuccess] = useState(false);
   const [orderId, setOrderId] = useState('');
   const [orderTotal, setOrderTotal] = useState(0);
+  // Set when the order has to be sent by the customer on WhatsApp
+  const [whatsappText, setWhatsappText] = useState('');
+  const [whatsappOpened, setWhatsappOpened] = useState(false);
   const [isSending, setIsSending] = useState(false);
   const [error, setError] = useState('');
   const lastRequest = useRef<{ key: string; id: string } | null>(null);
@@ -80,6 +83,13 @@ export default function CheckoutModal() {
         body: JSON.stringify({ ...order, requestId: lastRequest.current.id }),
       });
       const data = await res.json().catch(() => null);
+      if (data?.whatsappText && data?.orderId) {
+        setOrderId(data.orderId);
+        setOrderTotal(Number(data.total) || 0);
+        setWhatsappOpened(false);
+        setWhatsappText(data.whatsappText);
+        return;
+      }
       if (!res.ok || !data?.orderId) {
         setError(data?.message || 'Could not place the order. Please try again.');
         return;
@@ -99,6 +109,8 @@ export default function CheckoutModal() {
   const handleClose = () => {
     setIsCheckoutOpen(false);
     setIsSuccess(false);
+    setWhatsappText('');
+    setWhatsappOpened(false);
     setError('');
   };
 
@@ -118,7 +130,7 @@ export default function CheckoutModal() {
               <span style={{ fontSize: 22 }}>⚡</span>
               <div>
                 <h3 style={{ fontSize: 16, fontWeight: 800, color: '#0F172A', margin: 0 }}>
-                  {isSuccess ? 'Order Received' : 'Site Delivery & Checkout'}
+                  {isSuccess ? 'Order Received' : whatsappText ? 'Send Your Order' : 'Site Delivery & Checkout'}
                 </h3>
                 <p style={{ fontSize: 12, color: '#64748B', margin: '2px 0 0 0' }}>
                   Delivered from {currentHub.name} Hub ({pincode})
@@ -212,6 +224,39 @@ export default function CheckoutModal() {
                     Done
                   </button>
                 </div>
+              </div>
+            ) : whatsappText ? (
+              <div style={{ textAlign: 'center', padding: '24px 8px' }}>
+                <h4 style={{ fontSize: 20, fontWeight: 800, color: '#0F172A', marginBottom: 8 }}>One last step</h4>
+                <p style={{ fontSize: 14, color: '#475569', marginBottom: 16, lineHeight: 1.5 }}>
+                  Order <strong>#{orderId}</strong> · Total <strong>{rupees(orderTotal)}</strong>.{' '}
+                  {whatsappOpened
+                    ? 'Press Send in WhatsApp. Our team then confirms stock and delivery time with you.'
+                    : 'Send it to our sales team on WhatsApp. The message is already written for you.'}
+                </p>
+                <a
+                  href={`https://wa.me/919824939888?text=${encodeURIComponent(whatsappText)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => {
+                    setWhatsappOpened(true);
+                    lastRequest.current = null;
+                    clearCart();
+                  }}
+                  style={{ display: 'block', background: '#128C4A', color: '#FFFFFF', fontWeight: 800, fontSize: 15, padding: '14px 16px', borderRadius: 12, textDecoration: 'none', marginBottom: 10 }}
+                >
+                  {whatsappOpened ? 'Open WhatsApp again' : 'Send order on WhatsApp'}
+                </a>
+                <button
+                  type="button"
+                  onClick={() => (whatsappOpened ? handleClose() : setWhatsappText(''))}
+                  style={{ width: '100%', padding: '12px 16px', background: '#F1F5F9', color: '#0F172A', fontWeight: 700, fontSize: 14, borderRadius: 12, border: 'none', cursor: 'pointer' }}
+                >
+                  {whatsappOpened ? 'Done' : 'Back to my details'}
+                </button>
+                <p style={{ fontSize: 12.5, color: '#475569', marginTop: 12 }}>
+                  No WhatsApp? Call <a href="tel:+919824939888">+91 98249 39888</a>
+                </p>
               </div>
             ) : (
               <form onSubmit={handleSubmit}>

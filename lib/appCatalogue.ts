@@ -1,9 +1,10 @@
 import type { Product } from '@/types';
 import { PRODUCTS } from '@/data/products';
 import data from '@/data/appCatalogue.json';
+import brandData from '@/data/brandCatalogue.json';
 
-/** Products sold in the mobile app. Separate from the website's catalogue in data/products.ts. */
-export const APP_PRODUCTS: Product[] = data as unknown as Product[];
+/** Everything we sell except our own brands (those are in data/products.ts). brandCatalogue.json has the kitchen and bathroom brands. */
+export const APP_PRODUCTS: Product[] = [...data, ...brandData] as unknown as Product[];
 
 /** Our private-label products stay in the app, in their own category. Price, id and page are the website's. */
 export const OWN_BRANDS: Product[] = PRODUCTS.filter((p) => p.isPrivateLabel).map((p) => ({

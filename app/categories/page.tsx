@@ -46,6 +46,7 @@ function UrlWatcher({ onChange }: { onChange: (params: URLSearchParams) => void 
 
 export default function CategoriesPage() {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
+  const [selectedSub, setSelectedSub] = useState<string>(''); // only within a category
   const [selectedBrand, setSelectedBrand] = useState<string>('all');
   const [selectedSla, setSelectedSla] = useState<'all' | 'instant' | 'scheduled'>('all');
   const [onlyPrivateLabels, setOnlyPrivateLabels] = useState(false);
@@ -56,6 +57,7 @@ export default function CategoriesPage() {
 
   const handleSelectCategory = (slug: string) => {
     setSelectedCategory(slug);
+    setSelectedSub('');
     setSelectedBrand('all');
   };
 
@@ -68,6 +70,7 @@ export default function CategoriesPage() {
     const isOldLink = !target.startsWith('dept-');
     // Old links put our own brands in other categories: there the brand alone finds them
     setSelectedCategory((isOldLink ? brand === 'all' && !ownBrand && OLD_CATEGORIES[target] : target) || 'all');
+    setSelectedSub(isOldLink ? '' : params.get('sub') || '');
     setSelectedBrand(ownBrand || brand);
     setSearchQuery(params.get('q') || params.get('search') || '');
     setSelectedSla('all');
@@ -80,13 +83,15 @@ export default function CategoriesPage() {
     return Array.from(new Set([0, 1].flatMap((i) => departments.flatMap((d) => d.brands[i] || [])))).slice(0, 20);
   }, [selectedCategory, departments]);
 
+  const subcategories = departments.find((d) => d.slug === selectedCategory)?.subcategories || [];
+
   const PAGE_SIZE = 36;
   const [currentPage, setCurrentPage] = useState(1);
 
   // Reset to page 1 on filter changes
   useEffect(() => {
     setCurrentPage(1);
-  }, [selectedCategory, selectedBrand, selectedSla, onlyPrivateLabels, searchQuery]);
+  }, [selectedCategory, selectedSub, selectedBrand, selectedSla, onlyPrivateLabels, searchQuery]);
 
 
   const [products, setProducts] = useState<Product[]>(OWN_BRANDS);
@@ -103,6 +108,7 @@ export default function CategoriesPage() {
         params.set('page', currentPage.toString());
         params.set('limit', PAGE_SIZE.toString());
         if (selectedCategory !== 'all') params.set('category', selectedCategory);
+        if (selectedSub) params.set('sub', selectedSub);
         if (selectedBrand !== 'all') params.set('brand', selectedBrand);
         if (selectedSla !== 'all') params.set('sla', selectedSla);
         if (onlyPrivateLabels) params.set('pvt', 'true');
@@ -128,7 +134,7 @@ export default function CategoriesPage() {
     return () => {
       isCancelled = true;
     };
-  }, [currentPage, selectedCategory, selectedBrand, selectedSla, onlyPrivateLabels, searchQuery]);
+  }, [currentPage, selectedCategory, selectedSub, selectedBrand, selectedSla, onlyPrivateLabels, searchQuery]);
 
   return (
     <div style={{ background: '#F8FAFC', minHeight: '80vh', padding: '24px 0 60px 0' }}>
@@ -148,7 +154,7 @@ export default function CategoriesPage() {
             Building Materials Catalog
           </h1>
           <p style={{ fontSize: 14, color: '#64748B' }}>
-            Verified proprietary brands &amp; essential construction supplies across 15 core categories with direct-from-plant wholesale pricing
+            Verified proprietary brands &amp; essential construction supplies across {departments.length > 0 && `${departments.length} `}core categories with direct-from-plant wholesale pricing
           </p>
         </div>
 
@@ -306,10 +312,7 @@ export default function CategoriesPage() {
           <div style={{ display: 'flex', gap: 8, overflowX: 'auto', paddingBottom: 4 }}>
             <button
               type="button"
-              onClick={() => {
-                setSelectedCategory('all');
-                setSelectedBrand('all');
-              }}
+              onClick={() => handleSelectCategory('all')}
               style={{
                 padding: '6px 14px',
                 borderRadius: 20,
@@ -350,6 +353,36 @@ export default function CategoriesPage() {
               );
             })}
           </div>
+
+          {/* Sub-categories of the chosen category */}
+          {subcategories.length > 1 && (
+            <div style={{ display: 'flex', gap: 8, overflowX: 'auto', paddingBottom: 4 }}>
+              {[{ name: '', count: 0 }, ...subcategories].map((s) => {
+                const isSelected = selectedSub === s.name;
+                return (
+                  <button
+                    key={s.name}
+                    type="button"
+                    aria-pressed={isSelected}
+                    onClick={() => setSelectedSub(s.name)}
+                    style={{
+                      padding: '5px 12px',
+                      borderRadius: 14,
+                      fontSize: 12,
+                      fontWeight: isSelected ? 700 : 500,
+                      whiteSpace: 'nowrap',
+                      border: `1px solid ${isSelected ? 'var(--primary-orange)' : '#CBD5E1'}`,
+                      background: isSelected ? 'var(--primary-orange-light)' : '#FFFFFF',
+                      color: isSelected ? 'var(--primary-orange-active)' : '#475569',
+                      cursor: 'pointer',
+                    }}
+                  >
+                    {s.name ? `${s.name} (${s.count})` : 'All types'}
+                  </button>
+                );
+              })}
+            </div>
+          )}
 
           {/* Associated Brands Filter Chips */}
           {activeBrands.length > 0 && (
@@ -423,7 +456,7 @@ export default function CategoriesPage() {
           <div style={{ fontSize: 14, color: '#64748B' }}>
             Showing <strong>{totalProducts > 0 ? (currentPage - 1) * PAGE_SIZE + 1 : 0}–{Math.min(currentPage * PAGE_SIZE, totalProducts)}</strong> of <strong>{totalProducts.toLocaleString()}</strong> verified materials
             {selectedCategory !== 'all' && (
-              <span> in <em>{departments.find((c) => c.slug === selectedCategory)?.name}</em></span>
+              <span> in <em>{selectedSub || departments.find((c) => c.slug === selectedCategory)?.name}</em></span>
             )}
             {selectedBrand !== 'all' && (
               <span> by <strong>{selectedBrand}</strong></span>
@@ -456,8 +489,7 @@ export default function CategoriesPage() {
             <button
               type="button"
               onClick={() => {
-                setSelectedCategory('all');
-                setSelectedBrand('all');
+                handleSelectCategory('all');
                 setSelectedSla('all');
                 setOnlyPrivateLabels(false);
                 setSearchQuery('');
