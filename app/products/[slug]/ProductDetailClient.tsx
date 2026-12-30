@@ -114,6 +114,16 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
           )}
         </div>
 
+        {product.drawing && (
+          <div style={{ marginTop: 16, border: '1px solid #E2E8F0', borderRadius: 16, padding: 16 }}>
+            <h2 style={{ fontSize: 15, fontWeight: 800, color: '#0F172A', margin: '0 0 10px' }}>Dimensions</h2>
+            <a href={product.drawing} target="_blank" rel="noopener noreferrer" aria-label="Open the dimension drawing full size">
+              <img src={product.drawing} alt={`Dimensions of ${product.name}`} loading="lazy" style={{ width: '100%', maxHeight: 420, objectFit: 'contain', display: 'block' }} />
+              <span style={{ display: 'block', marginTop: 8, fontSize: 12.5, fontWeight: 700, color: 'var(--primary-orange)' }}>Open full size</span>
+            </a>
+          </div>
+        )}
+
         {/* Papers are sent by the team on request */}
         {product.isPrivateLabel && (
           <a

@@ -32,6 +32,8 @@ export interface Product {
   image: string;
   gallery?: string[];
   specs: Record<string, string>;
+  /** The maker's drawing with the measurements */
+  drawing?: string;
   datasheetUrl?: string;
   tags?: string[];
   minOrderQty?: number;

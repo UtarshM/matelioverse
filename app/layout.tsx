@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     url: 'https://matelioverse.com',
     siteName: 'Matelioverse',
     title: 'Matelioverse — India’s Smartest Building Materials & Quick-Commerce Platform',
-    description: 'Fast delivery on construction materials with verified private labels: CemXtra, Tuffar TMT, EzyWall AAC, and TileTrendz. Up to ₹25 Lakhs B2B credit line.',
+    description: 'Fast delivery on construction materials with verified private labels: CemXtra, Tuffar TMT, EzyWall AAC, and TileTrendz.',
     images: [
       {
         url: 'https://qk.matelioverse.com/logo.png',

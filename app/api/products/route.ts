@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { APP_LIST, collapseVariants, variantsOf } from '@/lib/appCatalogue';
 import { departmentOf } from '@/lib/departments';
-import { appQuery, buildVocabulary, correctQuery, hasText, isTapKind, normaliseSizes } from '@/lib/search';
+import { alsoCalled, appQuery, buildVocabulary, correctQuery, hasText, isTapKind, normaliseSizes } from '@/lib/search';
 import { searchRank } from '@/lib/searchRank';
 import type { Product } from '@/types';
 
@@ -10,7 +10,7 @@ const BRAND_WORDS = new Set(APP_LIST.flatMap((p) => normaliseSizes(p.brand).spli
 const APP_TEXT = new Map(
   APP_LIST.map((p) => [
     p.id,
-    [p.name, p.brand, p.category, p.subCategory || '', p.description, p.specs['Model No.'] || '', isTapKind(p.subCategory) ? 'faucet' : '']
+    [p.name, p.brand, p.category, p.subCategory || '', p.description, p.specs['Model No.'] || '', alsoCalled(p.subCategory || '')]
       .map(normaliseSizes)
       .join('\n'),
   ])

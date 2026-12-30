@@ -72,14 +72,27 @@ const LOCAL_WORDS: Record<string, string> = {
 const TAPS = new Set(['Basin Taps & Mixers', 'Bib & Angle Cocks', 'Wall Mixers & Bath Spouts', 'Kitchen Faucets']);
 export const isTapKind = (sub: string) => TAPS.has(sub);
 
+/** Everyday names for kinds of products whose names use another word. */
+const ALSO_CALLED: Record<string, string> = {
+  'Water Heaters': 'geyser gyser geezer gizer',
+  Chimneys: 'chimni',
+  'Gas Cooktops': 'gas stove chulha burner',
+  'Built-in Hobs': 'gas stove cooktop',
+  'Induction Cooktops': 'induction stove chulha',
+  'Room Heaters': 'blower',
+  Toilets: 'commode wc',
+};
+export const alsoCalled = (sub: string) => [isTapKind(sub) ? 'faucet' : '', ALSO_CALLED[sub] || ''].join(' ').trim();
+
 const FRACTIONS: Record<string, string> = { '\u00bc': '1/4', '\u00bd': '1/2', '\u00be': '3/4' };
 
-/** One way of writing sizes for search: 1", 1 inch and 1inch are the same, so are 18 mm and 18mm. */
+/** One way of writing sizes for search: 1", 1 inch and 1inch are the same, so are 18 mm and 18mm, 2 x 4 and 2x4. */
 export function normaliseSizes(s: string): string {
   return s
     .toLowerCase()
     .replace(/(\d?)([\u00bc\u00bd\u00be])/g, (_, d, f) => (d ? `${d} ` : '') + FRACTIONS[f])
     .replace(/(\d)\s*(?:["\u201d]|inch(?:es)?\b)/g, '$1inch ')
+    .replace(/(\d)\s*x\s*(?=\d)/g, '$1x')
     .replace(/(\d)\s+(mm|cm|kg|gm|g|ml|ltr|meter|sqmm|sq mm|amp|watt|w)\b/g, '$1$2')
     .replace(/\s+/g, ' ')
     .trim();

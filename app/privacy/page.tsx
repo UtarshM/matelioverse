@@ -54,8 +54,8 @@ const sections: { title: string; body: React.ReactNode }[] = [
       <ul>
         <li>Our delivery staff and hubs, only what they need to deliver (name, phone, site address).</li>
         <li>
-          Service providers that run our systems on our behalf: Vercel (website hosting), Google (email delivery) and
-          Supabase (login).
+          Service providers that run our systems on our behalf: Amazon Web Services (website hosting), Google (email
+          delivery), Supabase (login) and Expo (app updates). If you choose to send an order on WhatsApp, WhatsApp carries it.
         </li>
         <li>We never sell your personal information.</li>
       </ul>
@@ -70,7 +70,7 @@ const sections: { title: string; body: React.ReactNode }[] = [
     body: (
       <p>
         We keep your information while your account is active and as long as tax law requires for invoices. You can delete
-        your account at any time in the app (Profile → Delete account), on our{' '}
+        your account at any time in the app (Account → Delete account), on our{' '}
         <Link href="/delete-account">account deletion page</Link>, or by emailing hello@matelioverse.com. We delete your data
         within 30 days, except invoice records we must keep by law.
       </p>

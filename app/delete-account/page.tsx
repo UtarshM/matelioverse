@@ -44,7 +44,7 @@ export default function DeleteAccountPage() {
         <p style={{ color: '#475569', fontSize: 15, lineHeight: 1.6, marginBottom: 20 }}>
           Enter the email or mobile number you use with the Matelio app or this website. We will delete your account, orders
           and quote requests within 30 days, except invoice records we must keep by law, and email you when it is done. You can
-          also delete your account inside the app: <b>Profile → Delete account</b>.
+          also delete your account inside the app: <b>Account → Delete account</b>.
         </p>
 
         <div style={{ background: '#FFFFFF', border: '1px solid #E2E8F0', borderRadius: 16, padding: 22 }}>
