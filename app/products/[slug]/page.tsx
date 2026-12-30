@@ -4,6 +4,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { APP_LIST as PRODUCTS, collapseVariants, variantsOf } from '@/lib/appCatalogue';
 import { departmentOf } from '@/lib/departments';
+import { withOverrides } from '@/lib/panel/overrides';
 import type { Product } from '@/types';
 import ProductCard from '@/components/Commerce/ProductCard';
 import ProductDetailClient from './ProductDetailClient';
@@ -15,6 +16,7 @@ interface Props {
 }
 
 export const dynamicParams = true;
+export const revalidate = 300; // prices changed in the Admin panel
 
 export function generateStaticParams() {
   // Pre-render the top 50 featured products at build time; all others render on demand
@@ -23,8 +25,8 @@ export function generateStaticParams() {
   }));
 }
 
-export function generateMetadata({ params }: Props): Metadata {
-  const product = PRODUCTS.find((p) => p.slug === params.slug);
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const [product] = await withOverrides(PRODUCTS.filter((p) => p.slug === params.slug));
   if (!product) return {};
 
   return {
@@ -45,8 +47,8 @@ export function generateMetadata({ params }: Props): Metadata {
   };
 }
 
-export default function ProductDetailPage({ params }: Props) {
-  const product = PRODUCTS.find((p) => p.slug === params.slug);
+export default async function ProductDetailPage({ params }: Props) {
+  const [product] = await withOverrides(PRODUCTS.filter((p) => p.slug === params.slug));
   if (!product) {
     notFound();
   }
@@ -55,12 +57,12 @@ export default function ProductDetailPage({ params }: Props) {
   const sub = departmentOf(product.id)?.sub;
   const isSameKind = (p: Product) => Number(departmentOf(p.id)?.sub === sub);
   const relatedProducts = collapseVariants(
-    PRODUCTS.filter(
+    (await withOverrides(PRODUCTS)).filter(
       (p) => p.categorySlug === product.categorySlug && p.id !== product.id && (!p.variantGroup || p.variantGroup !== product.variantGroup)
     ).sort((a, b) => isSameKind(b) - isSameKind(a))
   ).slice(0, 4);
   const categoryHref = `/categories?category=${departmentOf(product.id)?.dept}`;
-  const sizes = (product.variantGroup ? variantsOf(product.variantGroup) : []).map((p) => ({
+  const sizes = (await withOverrides(product.variantGroup ? variantsOf(product.variantGroup) : [])).map((p) => ({
     slug: p.slug,
     label: p.variantLabel || p.unit,
     price: p.sellingPrice,

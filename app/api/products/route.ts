@@ -3,6 +3,8 @@ import { APP_LIST, collapseVariants, variantsOf } from '@/lib/appCatalogue';
 import { departmentOf } from '@/lib/departments';
 import { appQuery, buildVocabulary, correctQuery, hasText, isTapKind, normaliseSizes } from '@/lib/search';
 import { searchRank } from '@/lib/searchRank';
+import { withOverrides } from '@/lib/panel/overrides';
+import { isDbReady } from '@/lib/panel/db';
 import type { Product } from '@/types';
 
 const APP_VOCABULARY = buildVocabulary(APP_LIST);
@@ -30,9 +32,9 @@ function commonFilters(list: Product[], { sla, pvtOnly }: Filters) {
 }
 
 /** One card per product, words in any order, sizes and local words understood, typos corrected. */
-function findApp(f: Filters): { list: Product[]; correctedQuery: string | null } {
+function findApp(f: Filters, all: Product[]): { list: Product[]; correctedQuery: string | null } {
   const { category, sub, brand } = f;
-  const filtered = commonFilters(APP_LIST, f).filter((p) => {
+  const filtered = commonFilters(all, f).filter((p) => {
     if (category !== 'all') {
       const inCategory = category.startsWith('dept-')
         ? departmentOf(p.id)?.dept === category && (!sub || departmentOf(p.id)?.sub === sub)
@@ -101,7 +103,7 @@ export async function GET(request: NextRequest) {
   const limit = parseInt(searchParams.get('limit') || '36', 10);
   const group = searchParams.get('group');
   if (group) {
-    const products = variantsOf(group);
+    const products = await withOverrides(variantsOf(group));
     return NextResponse.json({ products, total: products.length, totalPages: 1, page: 1, limit: products.length });
   }
 
@@ -109,7 +111,7 @@ export async function GET(request: NextRequest) {
   const ids = searchParams.get('ids');
   if (ids) {
     const wanted = new Set(ids.split(',').slice(0, 60));
-    return NextResponse.json({ products: APP_LIST.filter((p) => wanted.has(p.id)) });
+    return NextResponse.json({ products: await withOverrides(APP_LIST.filter((p) => wanted.has(p.id))) });
   }
 
   const filters: Filters = {
@@ -121,7 +123,7 @@ export async function GET(request: NextRequest) {
     typed: (searchParams.get('q') || '').trim().toLowerCase(),
   };
 
-  const { list: filtered, correctedQuery } = findApp(filters);
+  const { list: filtered, correctedQuery } = findApp(filters, await withOverrides(APP_LIST));
 
   const total = filtered.length;
   const totalPages = Math.ceil(total / limit) || 1;
@@ -140,7 +142,7 @@ export async function GET(request: NextRequest) {
     },
     {
       headers: {
-        'Cache-Control': 'public, s-maxage=3600, stale-while-revalidate=86400',
+        'Cache-Control': isDbReady() ? 'public, s-maxage=60' : 'public, s-maxage=3600, stale-while-revalidate=86400',
       },
     }
   );

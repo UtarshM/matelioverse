@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import { usePathname } from 'next/navigation';
 import TopNav from '@/components/Header/TopNav';
 import SubNav from '@/components/Header/SubNav';
 import LocationModal from '@/components/Header/LocationModal';
@@ -19,6 +20,10 @@ export default function ClientShell({ children }: { children: React.ReactNode })
   const [isLoyaltyModalOpen, setIsLoyaltyModalOpen] = useState(false);
   const [isTrackingModalOpen, setIsTrackingModalOpen] = useState(false);
   const { isLoginModalOpen, openLoginModal, closeLoginModal } = useAuth();
+  const pathname = usePathname() || '';
+
+  // Staff panels (/admin, /hub) have their own layout, without the shop header and footer.
+  if (/^\/(admin|hub)(\/|$)/.test(pathname)) return <>{children}</>;
 
   return (
     <>

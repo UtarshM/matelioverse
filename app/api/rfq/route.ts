@@ -1,8 +1,10 @@
 import { NextResponse } from 'next/server';
 import { randomInt } from 'crypto';
 import { cleanText, escapeHtml, isEmail, isPhone, mailConfig, sendMail } from '../_lib/mailer';
+import { insert, isDbReady } from '@/lib/panel/db';
+import { sheetQuote } from '@/lib/panel/sheets';
 
-/** BOQ / bulk quote request from the app or website. Emailed to the sales desk. */
+/** BOQ / bulk quote request from the app or website. Saved for Admin → Quotes, copied to the sheet and emailed to the sales desk. */
 export async function POST(request: Request) {
   try {
     const body = await request.json();
@@ -29,7 +31,7 @@ export async function POST(request: Request) {
         { status: 400 }
       );
     }
-    if (!mailConfig().ready) {
+    if (!mailConfig().ready && !isDbReady()) {
       return NextResponse.json(
         { success: false, message: 'Quote requests are temporarily unavailable. Please call +91 98249 39888.' },
         { status: 503 }
@@ -37,12 +39,39 @@ export async function POST(request: Request) {
     }
 
     const quoteId = `RFQ-${new Date().toISOString().slice(2, 10).replace(/-/g, '')}-${randomInt(1000, 10000)}`;
+    const quote = {
+      id: quoteId,
+      created_at: new Date().toISOString(),
+      status: 'new',
+      name,
+      phone,
+      email: email || null,
+      company: company || null,
+      city: city || null,
+      project: projectName || null,
+      items,
+      notes: notes || null,
+      quoted_total: null,
+      staff_note: null,
+      order_id: null,
+    };
+    let saved = false;
+    if (isDbReady()) {
+      try {
+        await insert('quotes', quote);
+        saved = true;
+        sheetQuote(quote);
+      } catch (e) {
+        console.error('Could not save quote:', e);
+        if (!mailConfig().ready) throw e;
+      }
+    }
     const rowsHtml = items
       .map((i: any) => `<tr><td>${escapeHtml(i.material)}</td><td>${escapeHtml(i.quantity)} ${escapeHtml(i.unit)}</td></tr>`)
       .join('');
     const rowsText = items.map((i: any) => `- ${i.material}: ${i.quantity} ${i.unit}`).join('\n');
 
-    await sendMail({
+    const salesMail = !mailConfig().ready ? null : sendMail({
       to: mailConfig().salesTo,
       replyTo: email || undefined,
       subject: `BOQ quote request ${quoteId} – ${projectName || company || name}`,
@@ -53,6 +82,9 @@ export async function POST(request: Request) {
         ${notes ? `<p><b>Notes:</b><br>${escapeHtml(notes).replace(/\n/g, '<br>')}</p>` : ''}`,
       text: `Quote request ${quoteId}\n${name} +91 ${phone} ${email}\n${company} ${city}\nProject: ${projectName}\n\n${rowsText}\n\nNotes: ${notes}`,
     });
+    // Once the quote is saved, a failed email must not fail the request.
+    if (salesMail && saved) await salesMail.catch((e) => console.error('Quote email failed:', e));
+    else if (salesMail) await salesMail;
 
     return NextResponse.json({ success: true, quoteId });
   } catch (error) {

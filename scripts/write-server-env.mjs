@@ -2,7 +2,9 @@
 // This runs before each build there and saves the ones the server needs. Values are never printed.
 import { writeFileSync } from 'fs';
 
-const NAMES = ['SMTP_USER', 'SMTP_PASS', 'GMAIL_APP_PASSWORD', 'SALES_EMAIL', 'OTP_SECRET', 'REVIEW_EMAIL', 'REVIEW_OTP'];
+const NAMES = ['SMTP_USER', 'SMTP_PASS', 'GMAIL_APP_PASSWORD', 'SALES_EMAIL', 'OTP_SECRET', 'REVIEW_EMAIL', 'REVIEW_OTP',
+  // Admin and Hub panels
+  'SUPABASE_URL', 'SUPABASE_SERVICE_ROLE_KEY', 'PANEL_ADMIN_EMAIL', 'PANEL_HUB_EMAIL', 'PANEL_HUB_ID', 'SHEETS_WEBHOOK_URL', 'SHEETS_WEBHOOK_SECRET'];
 
 if (process.env.AWS_APP_ID) {
   const set = NAMES.filter((n) => process.env[n]?.trim());
