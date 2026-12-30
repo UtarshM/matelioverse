@@ -29,9 +29,9 @@ const DEPARTMENTS = [
   { slug: 'toilets', name: 'Toilets & Basins', rules: [], cover: 'Toilets' },
   { slug: 'taps', name: 'Taps & Showers', rules: [], cover: 'Basin Taps & Mixers' },
   { slug: 'kitchen', name: 'Kitchen Sinks & Taps', rules: [], cover: 'Kitchen Sinks' },
-  { slug: 'appliances', name: 'Kitchen & Home Appliances', rules: [], cover: 'Chimneys' },
+  { slug: 'appliances', name: 'Home Appliances', rules: [], cover: 'Chimneys' },
   { slug: 'tiles', name: 'Floor & Wall Tiles', rules: [], cover: 'Floor Tiles 2 x 4 ft' },
-  { slug: 'furniture', name: 'Furniture Fittings & Accessories', rules: [
+  { slug: 'furniture', name: 'Furniture Fittings', rules: [
     ['Hinges', /hinge/i], ['Tandem Box', /tandem|drawer (system|box)/i], ['Channel & Runner', /channel|runner|slide/i], ['Rolling Shutter', /shutter/i], ['Aluminium Profiles', /profile|gola/i], ['SS Wire Baskets', /basket/i], ['Storage Unit', /pantry|larder|storage|tall unit|magic corner|carousel/i], ['Hydraulic Pump', /hydraulic|gas|lift|pump/i], ['Wardrobe Tube & Accessories', /wardrobe|hanger/i], ['Kitchen Accessories', /kitchen|cutlery|bin|dish|plate/i], ['Knob & Handles', /knob|handle|pull/i], ['Nails', /\bnails?\b|\bpin\b/i], ['Furniture Accessories', /shelf|caster|castor|wheel|leg|bracket|bush|connector|screw|support|magnet|catch|stud|minifix|clip/i]] },
   { slug: 'locks', name: 'Locks & Handles', rules: [
     ['Door Closer', /closer/i], ['Pad Lock', /pad ?lock/i], ['Smart Door Locks', /smart|digital|biometric|fingerprint/i], ['Hinges & Stopper', /hinge|stopper|tower bolt|aldrop|latch/i], ['Drawer Lock', /drawer|cupboard|cabinet|multi ?purpose|push lock|cam lock/i], ['Internal Door Locks', /cylindrical|mortise|interior|bathroom|knob|lever|handle/i], ['Main Door Lock', /main door|jemmy|rim|dead ?bolt|night latch|door lock|\block\b/i]] },
