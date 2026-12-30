@@ -83,8 +83,11 @@ function findApp(f: Filters): { list: Product[]; correctedQuery: string | null }
     // "franke sink" is a sink: the brand does not say what it is
     const brandWords = p.brand.toLowerCase().split(/\s+/);
     const what = words.filter((w) => !brandWords.includes(w)).join(' ');
+    // "geyser" is a water heater before it is a "Geyser Connection Pipe"
+    const nicknames = alsoCalled(p.subCategory || '').split(' ');
+    const isCalled = !!what && what.split(' ').every((w) => nicknames.includes(w));
     return (
-      searchRank(what || searched, p.name, kind) + (hasAll ? 1 : 0) + (isTap ? tapRank(p.name, kind) : 0)
+      searchRank(what || searched, p.name, kind) + (hasAll ? 1 : 0) + (isTap ? tapRank(p.name, kind) : isCalled ? 10 : 0)
     );
   };
   found = found
