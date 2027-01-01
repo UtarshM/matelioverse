@@ -686,7 +686,7 @@
  {
   "id": "hm-boss-door-closer-with-normal-arm-80-kg-dcp80",
   "slug": "hm-boss-door-closer-with-normal-arm-80-kg-dcp80",
-  "name": "BOSS Door Closer with Normal Arm (80 kg) [DCP80]",
+  "name": "BOSS Door Closer (80 kg) [DCP80]",
   "brand": "BOSS",
   "category": "Locks & Handles",
   "categorySlug": "locks",
@@ -708,7 +708,10 @@
   "specs": {
    "Brand": "BOSS",
    "Door Weight Capacity": "80 kg",
-   "Product code": "DCP80"
+   "Product code": "DCP80",
+   "Maximum door width": "1100 mm",
+   "Closing force": "EN 2/3",
+   "Hold open": "At any angle"
   },
   "variantGroup": "hm-group-boss-door-closer-with-normal-arm-45-kg-dcn45",
   "variantLabel": "80 kg DCP80"
@@ -801,7 +804,8 @@
   "specs": {
    "Brand": "Astral",
    "Length": "3 meter",
-   "Size": "½\""
+   "Size": "½\"",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-pipe-schedule-40-3-meter-1-2-inch",
   "variantLabel": "½\""
@@ -831,7 +835,8 @@
   "specs": {
    "Brand": "Astral",
    "Length": "3 meter",
-   "Size": "¾\""
+   "Size": "¾\"",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-pipe-schedule-40-3-meter-1-2-inch",
   "variantLabel": "¾\""
@@ -861,7 +866,8 @@
   "specs": {
    "Brand": "Astral",
    "Length": "3 meter",
-   "Size": "1\""
+   "Size": "1\"",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-pipe-schedule-40-3-meter-1-2-inch",
   "variantLabel": "1\""
@@ -891,7 +897,8 @@
   "specs": {
    "Brand": "Astral",
    "Length": "3 meter",
-   "Size": "1¼\""
+   "Size": "1¼\"",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-pipe-schedule-40-3-meter-1-2-inch",
   "variantLabel": "1¼\""
@@ -1124,7 +1131,9 @@
   "specs": {
    "Brand": "Philips",
    "Length": "50 meter",
-   "Light Source": "LED"
+   "Light Source": "LED",
+   "IP Rating": "IP65",
+   "LEDs per metre": "120"
   }
  },
  {
@@ -1646,7 +1655,11 @@
   "image": "/images/photos/D-bondtite-hydra.jpg",
   "specs": {
    "Brand": "Astral",
-   "Capacity": "5 kg"
+   "Capacity": "5 kg",
+   "Shelf life": "18 months",
+   "Base": "PVA emulsion",
+   "Standard": "EN 204 D3",
+   "Colour": "White"
   },
   "variantGroup": "hm-group-astral-bondtite-hydra-fast-setting-waterproof-wood-adhesive-10-kg",
   "variantLabel": "5 kg"
@@ -1676,7 +1689,11 @@
   "specs": {
    "Brand": "Astral",
    "Capacity": "10 kg",
-   "Pack sizes": "1, 2, 5, 10, 20, 50, 60 kg"
+   "Pack sizes": "1, 2, 5, 10, 20, 50, 60 kg",
+   "Shelf life": "18 months",
+   "Base": "PVA emulsion",
+   "Standard": "EN 204 D3",
+   "Colour": "White"
   },
   "variantGroup": "hm-group-astral-bondtite-hydra-fast-setting-waterproof-wood-adhesive-10-kg",
   "variantLabel": "10 kg"
@@ -1705,7 +1722,11 @@
   "image": "/images/photos/D-bondtite-hydra.jpg",
   "specs": {
    "Brand": "Astral",
-   "Capacity": "20 kg"
+   "Capacity": "20 kg",
+   "Shelf life": "18 months",
+   "Base": "PVA emulsion",
+   "Standard": "EN 204 D3",
+   "Colour": "White"
   },
   "variantGroup": "hm-group-astral-bondtite-hydra-fast-setting-waterproof-wood-adhesive-10-kg",
   "variantLabel": "20 kg"
@@ -2108,7 +2129,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Thread": "Plastic",
-   "Type": "Female Adapter"
+   "Type": "Female Adapter",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   }
  },
  {
@@ -2831,7 +2855,7 @@
    "Weight": "35 kg",
    "Pack contents": "10 kg Part A, 25 kg Part B",
    "Coverage": "about 1.5-2.0 kg per sq m in 2 coats",
-   "Pot life": "about 45 minutes at 27 degrees C",
+   "Pot life": "about 45 minutes at 27°C",
    "Shelf life": "12 months",
    "Certification": "CFTRI"
   }
@@ -3115,7 +3139,8 @@
   "bisCertified": false,
   "image": "/images/photos/G-79d36a6c26.jpg",
   "specs": {
-   "Size": "3 inch"
+   "Size": "3 inch",
+   "Material": "Stainless steel"
   },
   "variantGroup": "hm-group-ss-sink-waste-coupling-med-3-inch",
   "variantLabel": "3 inch"
@@ -3144,7 +3169,8 @@
   "image": "/images/photos/G-79d36a6c26.jpg",
   "specs": {
    "Size": "4 inch",
-   "Product code": "2413a"
+   "Product code": "2413a",
+   "Material": "Stainless steel"
   },
   "variantGroup": "hm-group-ss-sink-waste-coupling-med-3-inch",
   "variantLabel": "4 inch 2413a"
@@ -3177,7 +3203,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Thread": "Plastic",
-   "Type": "Male Adapter"
+   "Type": "Male Adapter",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-male-adapter-plastic-threaded-mapt-schedule-40",
   "variantLabel": "½\""
@@ -3210,7 +3239,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Thread": "Plastic",
-   "Type": "Male Adapter"
+   "Type": "Male Adapter",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-male-adapter-plastic-threaded-mapt-schedule-40",
   "variantLabel": "¾\""
@@ -3243,7 +3275,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Thread": "Plastic",
-   "Type": "Male Adapter"
+   "Type": "Male Adapter",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-male-adapter-plastic-threaded-mapt-schedule-40",
   "variantLabel": "1\""
@@ -3276,7 +3311,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Thread": "Plastic",
-   "Type": "Male Adapter"
+   "Type": "Male Adapter",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-male-adapter-plastic-threaded-mapt-schedule-40",
   "variantLabel": "1¼\""
@@ -3309,7 +3347,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Thread": "Plastic",
-   "Type": "Male Adapter"
+   "Type": "Male Adapter",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-male-adapter-plastic-threaded-mapt-schedule-40",
   "variantLabel": "1½\""
@@ -3342,7 +3383,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Thread": "Plastic",
-   "Type": "Male Adapter"
+   "Type": "Male Adapter",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-male-adapter-plastic-threaded-mapt-schedule-40",
   "variantLabel": "2\""
@@ -3951,7 +3995,8 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
    "Thread": "Brass",
-   "Type": "Male Adapter"
+   "Type": "Male Adapter",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-male-adapter-brass-threaded-mabt-schedule-80",
   "variantLabel": "½\""
@@ -3984,7 +4029,8 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
    "Thread": "Brass",
-   "Type": "Male Adapter"
+   "Type": "Male Adapter",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-male-adapter-brass-threaded-mabt-schedule-80",
   "variantLabel": "¾\""
@@ -4017,7 +4063,8 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
    "Thread": "Brass",
-   "Type": "Male Adapter"
+   "Type": "Male Adapter",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-male-adapter-brass-threaded-mabt-schedule-80",
   "variantLabel": "1\""
@@ -4050,7 +4097,8 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
    "Thread": "Brass",
-   "Type": "Male Adapter"
+   "Type": "Male Adapter",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-male-adapter-brass-threaded-mabt-schedule-80",
   "variantLabel": "1¼\""
@@ -4083,7 +4131,8 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
    "Thread": "Brass",
-   "Type": "Male Adapter"
+   "Type": "Male Adapter",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-male-adapter-brass-threaded-mabt-schedule-80",
   "variantLabel": "1½\""
@@ -4116,7 +4165,8 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
    "Thread": "Brass",
-   "Type": "Male Adapter"
+   "Type": "Male Adapter",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-male-adapter-brass-threaded-mabt-schedule-80",
   "variantLabel": "2\""
@@ -4462,7 +4512,9 @@
   "specs": {
    "Brand": "Saint Gobain",
    "Weight": "20 kg",
-   "Setting Time": "10 to 15 minutes"
+   "Setting Time": "10 to 15 minutes",
+   "Shelf life": "3 months",
+   "Coverage": "22 sq ft per 25 kg at 13 mm thick"
   }
  },
  {
@@ -5142,7 +5194,10 @@
    "Size": "¾\" x ½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Tee"
+   "Type": "Reducer Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-tee-schedule-40-1-1-4-inch-x",
   "variantLabel": "¾\" x ½\""
@@ -5174,7 +5229,10 @@
    "Size": "1\" x ¾\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Tee"
+   "Type": "Reducer Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-tee-schedule-40-1-1-4-inch-x",
   "variantLabel": "1\" x ¾\""
@@ -5206,7 +5264,10 @@
    "Size": "1¼\" x ½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Tee"
+   "Type": "Reducer Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-tee-schedule-40-1-1-4-inch-x",
   "variantLabel": "1¼\" x ½\""
@@ -5238,7 +5299,10 @@
    "Size": "1¼\" x ¾\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Tee"
+   "Type": "Reducer Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-tee-schedule-40-1-1-4-inch-x",
   "variantLabel": "1¼\" x ¾\""
@@ -5270,7 +5334,10 @@
    "Size": "1¼\" x 1\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Tee"
+   "Type": "Reducer Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-tee-schedule-40-1-1-4-inch-x",
   "variantLabel": "1¼\" x 1\""
@@ -5302,7 +5369,10 @@
    "Size": "1½\" x ½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Tee"
+   "Type": "Reducer Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-tee-schedule-40-1-1-4-inch-x",
   "variantLabel": "1½\" x ½\""
@@ -5334,7 +5404,10 @@
    "Size": "1½\" x ¾\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Tee"
+   "Type": "Reducer Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-tee-schedule-40-1-1-4-inch-x",
   "variantLabel": "1½\" x ¾\""
@@ -5366,7 +5439,10 @@
    "Size": "1½\" x 1\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Tee"
+   "Type": "Reducer Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-tee-schedule-40-1-1-4-inch-x",
   "variantLabel": "1½\" x 1\""
@@ -5398,7 +5474,10 @@
    "Size": "1½\" x 1¼\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Tee"
+   "Type": "Reducer Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-tee-schedule-40-1-1-4-inch-x",
   "variantLabel": "1½\" x 1¼\""
@@ -5430,7 +5509,10 @@
    "Size": "2\" x ¾\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Tee"
+   "Type": "Reducer Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-tee-schedule-40-1-1-4-inch-x",
   "variantLabel": "2\" x ¾\""
@@ -5462,7 +5544,10 @@
    "Size": "2\" x ½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Tee"
+   "Type": "Reducer Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-tee-schedule-40-1-1-4-inch-x",
   "variantLabel": "2\" x ½\""
@@ -5494,7 +5579,10 @@
    "Size": "2\" x 1\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Tee"
+   "Type": "Reducer Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-tee-schedule-40-1-1-4-inch-x",
   "variantLabel": "2\" x 1\""
@@ -5526,7 +5614,10 @@
    "Size": "2\" x 1¼\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Tee"
+   "Type": "Reducer Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-tee-schedule-40-1-1-4-inch-x",
   "variantLabel": "2\" x 1¼\""
@@ -5558,7 +5649,10 @@
    "Size": "2\" x 1½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Tee"
+   "Type": "Reducer Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-tee-schedule-40-1-1-4-inch-x",
   "variantLabel": "2\" x 1½\""
@@ -5922,7 +6016,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/grout-pouch-brown.jpg",
+  "image": "/images/photos/N-836b474ed4.webp",
   "specs": {
    "Brand": "MYK Laticrete",
    "Weight": "1 kg",
@@ -5953,7 +6047,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/grout-pouch-ivory.jpg",
+  "image": "/images/photos/N-836b474ed4.webp",
   "specs": {
    "Brand": "MYK Laticrete",
    "Weight": "1 kg",
@@ -5984,7 +6078,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/grout-pouch-lightgrey.jpg",
+  "image": "/images/photos/N-836b474ed4.webp",
   "specs": {
    "Brand": "MYK Laticrete",
    "Weight": "1 kg",
@@ -6015,7 +6109,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/grout-pouch-grey.jpg",
+  "image": "/images/photos/N-836b474ed4.webp",
   "specs": {
    "Brand": "MYK Laticrete",
    "Weight": "1 kg",
@@ -6210,7 +6304,9 @@
    "Chemical Weight": "200 gm",
    "Type": "SBR latex polymer additive and bonding agent",
    "Bonds To": "Concrete, masonry, stone, plaster, steel",
-   "Bond Coat Mix": "Super Latex : Water : Cement = 1 : 4 : 7"
+   "Bond Coat Mix": "Super Latex : Water : Cement = 1 : 4 : 7",
+   "Coverage": "70-80 sq ft per kg in 2 coats",
+   "Mixing ratio": "1 Super Latex : 4 water : 7 cement"
   },
   "variantGroup": "hm-group-dr-fixit-302-super-latex-bonding-agent-5-kg",
   "variantLabel": "200 gm"
@@ -6242,7 +6338,9 @@
    "Chemical Weight": "500 gm",
    "Type": "SBR latex polymer additive and bonding agent",
    "Bonds To": "Concrete, masonry, stone, plaster, steel",
-   "Bond Coat Mix": "Super Latex : Water : Cement = 1 : 4 : 7"
+   "Bond Coat Mix": "Super Latex : Water : Cement = 1 : 4 : 7",
+   "Coverage": "70-80 sq ft per kg in 2 coats",
+   "Mixing ratio": "1 Super Latex : 4 water : 7 cement"
   },
   "variantGroup": "hm-group-dr-fixit-302-super-latex-bonding-agent-5-kg",
   "variantLabel": "500 gm"
@@ -6272,7 +6370,9 @@
   "specs": {
    "Brand": "Dr. Fixit",
    "Chemical Weight": "1 kg",
-   "Weight": "1kg"
+   "Weight": "1kg",
+   "Coverage": "70-80 sq ft per kg in 2 coats",
+   "Mixing ratio": "1 Super Latex : 4 water : 7 cement"
   },
   "variantGroup": "hm-group-dr-fixit-302-super-latex-bonding-agent-5-kg",
   "variantLabel": "1 kg"
@@ -6304,7 +6404,8 @@
    "Chemical Weight": "5 kg",
    "Coverage": "70-80 sq ft per kg in 2 coats",
    "Mix ratio": "1 : 4 : 7 latex : water : cement",
-   "Time between coats": "4-6 hours"
+   "Time between coats": "4-6 hours",
+   "Mixing ratio": "1 Super Latex : 4 water : 7 cement"
   },
   "variantGroup": "hm-group-dr-fixit-302-super-latex-bonding-agent-5-kg",
   "variantLabel": "5 kg"
@@ -6337,7 +6438,9 @@
    "Type": "SBR latex polymer additive and bonding agent",
    "Bonds To": "Concrete, masonry, stone, plaster, steel",
    "Bond Coat Mix": "Super Latex : Water : Cement = 1 : 4 : 7",
-   "Coverage (two coats)": "About 1,400 to 1,600 sq ft"
+   "Coverage (two coats)": "About 1,400 to 1,600 sq ft",
+   "Coverage": "70-80 sq ft per kg in 2 coats",
+   "Mixing ratio": "1 Super Latex : 4 water : 7 cement"
   },
   "variantGroup": "hm-group-dr-fixit-302-super-latex-bonding-agent-5-kg",
   "variantLabel": "20 kg"
@@ -6463,7 +6566,8 @@
    "Size": "½\" x ½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
-   "Type": "Brass Tee"
+   "Type": "Brass Tee",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-brass-tee-schedule-80-1-inch-x",
   "variantLabel": "½\" x ½\""
@@ -6495,7 +6599,8 @@
    "Size": "¾\" x ½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
-   "Type": "Brass Tee"
+   "Type": "Brass Tee",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-brass-tee-schedule-80-1-inch-x",
   "variantLabel": "¾\" x ½\""
@@ -6527,7 +6632,8 @@
    "Size": "¾\" x ¾\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
-   "Type": "Brass Tee"
+   "Type": "Brass Tee",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-brass-tee-schedule-80-1-inch-x",
   "variantLabel": "¾\" x ¾\""
@@ -6559,7 +6665,8 @@
    "Size": "1\" x ½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
-   "Type": "Brass Tee"
+   "Type": "Brass Tee",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-brass-tee-schedule-80-1-inch-x",
   "variantLabel": "1\" x ½\""
@@ -6591,7 +6698,8 @@
    "Size": "1\" x ¾\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
-   "Type": "Brass Tee"
+   "Type": "Brass Tee",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-brass-tee-schedule-80-1-inch-x",
   "variantLabel": "1\" x ¾\""
@@ -6623,7 +6731,8 @@
    "Size": "1\" x 1\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
-   "Type": "Brass Tee"
+   "Type": "Brass Tee",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-brass-tee-schedule-80-1-inch-x",
   "variantLabel": "1\" x 1\""
@@ -7230,14 +7339,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-fast-tack.jpg",
+  "image": "/images/photos/N-fa843b456c.webp",
   "specs": {
    "Brand": "Fevicol",
    "Capacity": "8 Ltr",
    "Base": "Synthetic rubber"
   },
   "variantGroup": "hm-group-fevicol-fast-tack-sprayable-synthetic-rubber-adhesive-8-ltr",
-  "variantLabel": "8 ltr"
+  "variantLabel": "8 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-fast-tack-sprayable-synthetic-rubber-adhesive-15-ltr",
@@ -7260,14 +7370,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-fast-tack.jpg",
+  "image": "/images/photos/N-fa843b456c.webp",
   "specs": {
    "Brand": "Fevicol",
    "Capacity": "15 Ltr",
    "Base": "Synthetic rubber"
   },
   "variantGroup": "hm-group-fevicol-fast-tack-sprayable-synthetic-rubber-adhesive-8-ltr",
-  "variantLabel": "15 ltr"
+  "variantLabel": "15 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-fast-tack-sprayable-synthetic-rubber-adhesive-25-ltr",
@@ -7290,7 +7401,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-fast-tack.jpg",
+  "image": "/images/photos/N-7fa65ed788.webp",
   "specs": {
    "Brand": "Fevicol",
    "Capacity": "25 Ltr",
@@ -7669,7 +7780,8 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Long Radius Bend",
-   "Angle": "90°"
+   "Angle": "90°",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-long-radius-bend-90-schedule",
   "variantLabel": "¾\""
@@ -7702,7 +7814,8 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Long Radius Bend",
-   "Angle": "90°"
+   "Angle": "90°",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-long-radius-bend-90-schedule",
   "variantLabel": "1\""
@@ -7735,7 +7848,8 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Long Radius Bend",
-   "Angle": "90°"
+   "Angle": "90°",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-long-radius-bend-90-schedule",
   "variantLabel": "1¼\""
@@ -7768,7 +7882,8 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Long Radius Bend",
-   "Angle": "90°"
+   "Angle": "90°",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-long-radius-bend-90-schedule",
   "variantLabel": "1½\""
@@ -7801,7 +7916,8 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Long Radius Bend",
-   "Angle": "90°"
+   "Angle": "90°",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-long-radius-bend-90-schedule",
   "variantLabel": "2\""
@@ -8731,7 +8847,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Elbow",
-   "Angle": "90°"
+   "Angle": "90°",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-elbow-90-schedule-40-1-2-inch",
   "variantLabel": "½\""
@@ -8764,7 +8883,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Elbow",
-   "Angle": "90°"
+   "Angle": "90°",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-elbow-90-schedule-40-1-2-inch",
   "variantLabel": "¾\""
@@ -8797,7 +8919,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Elbow",
-   "Angle": "90°"
+   "Angle": "90°",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-elbow-90-schedule-40-1-2-inch",
   "variantLabel": "1\""
@@ -8830,7 +8955,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Elbow",
-   "Angle": "90°"
+   "Angle": "90°",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-elbow-90-schedule-40-1-2-inch",
   "variantLabel": "1¼\""
@@ -8863,7 +8991,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Elbow",
-   "Angle": "90°"
+   "Angle": "90°",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-elbow-90-schedule-40-1-2-inch",
   "variantLabel": "1½\""
@@ -8896,7 +9027,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Elbow",
-   "Angle": "90°"
+   "Angle": "90°",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-elbow-90-schedule-40-1-2-inch",
   "variantLabel": "2\""
@@ -9358,7 +9492,7 @@
    "Chemical Weight": "30 kg",
    "Weight": "30 kg",
    "Compressive strength 28 days": "about 55 N per sq mm",
-   "Pot life": "about 30 minutes at 20 degrees C",
+   "Pot life": "about 30 minutes at 20°C",
    "Layer thickness": "up to 40 mm",
    "Shelf life": "6 months"
   }
@@ -9483,7 +9617,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Elbow",
-   "Angle": "45°"
+   "Angle": "45°",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-elbow-45-schedule-40",
   "variantLabel": "½\""
@@ -9516,7 +9653,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Elbow",
-   "Angle": "45°"
+   "Angle": "45°",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-elbow-45-schedule-40",
   "variantLabel": "¾\""
@@ -9549,7 +9689,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Elbow",
-   "Angle": "45°"
+   "Angle": "45°",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-elbow-45-schedule-40",
   "variantLabel": "1\""
@@ -9582,7 +9725,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Elbow",
-   "Angle": "45°"
+   "Angle": "45°",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-elbow-45-schedule-40",
   "variantLabel": "1¼\""
@@ -9615,7 +9761,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Elbow",
-   "Angle": "45°"
+   "Angle": "45°",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-elbow-45-schedule-40",
   "variantLabel": "1½\""
@@ -9648,7 +9797,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Elbow",
-   "Angle": "45°"
+   "Angle": "45°",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-elbow-45-schedule-40",
   "variantLabel": "2\""
@@ -10616,7 +10768,8 @@
    "Size": "¾\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
-   "Type": "Union"
+   "Type": "Union",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-union-schedule-80-3-4-inch",
   "variantLabel": "¾\""
@@ -10648,7 +10801,8 @@
    "Size": "1\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
-   "Type": "Union"
+   "Type": "Union",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-union-schedule-80-3-4-inch",
   "variantLabel": "1\""
@@ -10680,7 +10834,8 @@
    "Size": "1¼\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
-   "Type": "Union"
+   "Type": "Union",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-union-schedule-80-3-4-inch",
   "variantLabel": "1¼\""
@@ -10712,7 +10867,8 @@
    "Size": "1½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
-   "Type": "Union"
+   "Type": "Union",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-union-schedule-80-3-4-inch",
   "variantLabel": "1½\""
@@ -10744,7 +10900,8 @@
    "Size": "2\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
-   "Type": "Union"
+   "Type": "Union",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-union-schedule-80-3-4-inch",
   "variantLabel": "2\""
@@ -10942,7 +11099,9 @@
   "image": "/images/photos/B-ut-ov-wplus.jpg",
   "specs": {
    "Brand": "UltraTech",
-   "Weight": "50 kg"
+   "Weight": "50 kg",
+   "Type": "Water-repellent cement",
+   "Use": "Foundation, walls and roof"
   }
  },
  {
@@ -10996,12 +11155,14 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-apcolite-emulsion.jpg",
+  "image": "/images/photos/N-b7c9b3c3e0.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "1 Ltr",
    "Warranty": "5 years performance",
-   "Pack sizes": "1, 4, 10, 20 L"
+   "Pack sizes": "1, 4, 10, 20 L",
+   "Coverage": "130-150 sq ft per litre in 2 coats",
+   "Surface Dry Time": "30 minutes"
   },
   "variantGroup": "hm-group-asian-paints-apcolite-premium-emulsion-interior-wall-paints-plastic-paint-1-ltr",
   "variantLabel": "1 ltr"
@@ -11027,13 +11188,16 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-apcolite-emulsion.jpg",
+  "image": "/images/photos/N-b7c9b3c3e0.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "4 Ltr",
    "Base": "Water-based super-acrylic emulsion",
    "Finish": "Rich matt",
-   "Use": "Interior walls"
+   "Use": "Interior walls",
+   "Coverage": "130-150 sq ft per litre in 2 coats",
+   "Warranty": "5 years performance",
+   "Surface Dry Time": "30 minutes"
   },
   "variantGroup": "hm-group-asian-paints-apcolite-premium-emulsion-interior-wall-paints-plastic-paint-1-ltr",
   "variantLabel": "4 ltr"
@@ -11071,7 +11235,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-apcolite-emulsion.jpg",
+  "image": "/images/photos/N-33984cbf60.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "10 Ltr",
@@ -11079,7 +11243,10 @@
    "Finish": "Rich matt",
    "Coverage (2 coats)": "130 to 150 sq ft per litre",
    "Shades": "1,700+ (Asian Paints Colour Spectra)",
-   "Use": "Interior walls"
+   "Use": "Interior walls",
+   "Coverage": "130-150 sq ft per litre in 2 coats",
+   "Warranty": "5 years performance",
+   "Surface Dry Time": "30 minutes"
   },
   "variantGroup": "hm-group-asian-paints-apcolite-premium-emulsion-interior-wall-paints-plastic-paint-1-ltr",
   "variantLabel": "10 ltr"
@@ -11117,7 +11284,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-apcolite-emulsion.jpg",
+  "image": "/images/photos/N-33984cbf60.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "20 Ltr",
@@ -11125,7 +11292,10 @@
    "Finish": "Rich matt",
    "Coverage (2 coats)": "130 to 150 sq ft per litre",
    "Shades": "1,700+ (Asian Paints Colour Spectra)",
-   "Use": "Interior walls"
+   "Use": "Interior walls",
+   "Coverage": "130-150 sq ft per litre in 2 coats",
+   "Warranty": "5 years performance",
+   "Surface Dry Time": "30 minutes"
   },
   "variantGroup": "hm-group-asian-paints-apcolite-premium-emulsion-interior-wall-paints-plastic-paint-1-ltr",
   "variantLabel": "20 ltr"
@@ -11183,7 +11353,9 @@
   "image": "/images/photos/D-bondtite-deluxe.jpg",
   "specs": {
    "Brand": "Astral",
-   "Capacity": "2 kg"
+   "Capacity": "2 kg",
+   "Shelf life": "18 months",
+   "Base": "PVA emulsion"
   },
   "variantGroup": "hm-group-astral-bondtite-deluxe-water-resistant-adhesive-2-kg",
   "variantLabel": "2 kg"
@@ -11212,7 +11384,9 @@
   "image": "/images/photos/D-bondtite-deluxe.jpg",
   "specs": {
    "Brand": "Astral",
-   "Capacity": "5 kg"
+   "Capacity": "5 kg",
+   "Shelf life": "18 months",
+   "Base": "PVA emulsion"
   },
   "variantGroup": "hm-group-astral-bondtite-deluxe-water-resistant-adhesive-2-kg",
   "variantLabel": "5 kg"
@@ -11241,7 +11415,9 @@
   "image": "/images/photos/D-bondtite-deluxe.jpg",
   "specs": {
    "Brand": "Astral",
-   "Capacity": "10 kg"
+   "Capacity": "10 kg",
+   "Shelf life": "18 months",
+   "Base": "PVA emulsion"
   },
   "variantGroup": "hm-group-astral-bondtite-deluxe-water-resistant-adhesive-2-kg",
   "variantLabel": "10 kg"
@@ -11545,7 +11721,10 @@
    "Size": "½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Tee"
+   "Type": "Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-tee-schedule",
   "variantLabel": "½\"",
@@ -11578,7 +11757,10 @@
    "Size": "1\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Tee"
+   "Type": "Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-tee-schedule",
   "variantLabel": "1\"",
@@ -11611,7 +11793,10 @@
    "Size": "1¼\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Tee"
+   "Type": "Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-tee-schedule",
   "variantLabel": "1¼\"",
@@ -11644,7 +11829,10 @@
    "Size": "1½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Tee"
+   "Type": "Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-tee-schedule",
   "variantLabel": "1½\"",
@@ -11671,17 +11859,19 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/upvc-tee.jpg",
+  "image": "/images/photos/N-17f47d56a5.webp",
   "specs": {
    "Brand": "Astral",
    "Size": "2\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Tee"
+   "Type": "Tee",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-tee-schedule",
-  "variantLabel": "2\"",
-  "imageIsIllustration": true
+  "variantLabel": "2\""
  },
  {
   "id": "hm-dongcheng-dsm03-100a-corded-angle-grinder",
@@ -12176,7 +12366,8 @@
    "Capacity": "1 Ltr",
    "Coverage": "270-310 sq ft per litre first coat, 140-160 second coat",
    "Warranty": "8 years performance",
-   "Pack sizes": "0.5, 1, 4, 10, 20 L"
+   "Pack sizes": "0.5, 1, 4, 10, 20 L",
+   "Surface Dry Time": "30 minutes"
   },
   "variantGroup": "hm-group-asian-paints-royale-luxury-emulsion-interior-wall-paints-1-ltr",
   "variantLabel": "1 ltr"
@@ -12209,7 +12400,9 @@
    "Base": "Water-based",
    "Finish": "Smooth, low sheen",
    "Recoat Time": "3 to 4 hours",
-   "Use": "Interior walls"
+   "Use": "Interior walls",
+   "Warranty": "8 years performance",
+   "Surface Dry Time": "30 minutes"
   },
   "variantGroup": "hm-group-asian-paints-royale-luxury-emulsion-interior-wall-paints-1-ltr",
   "variantLabel": "4 ltr"
@@ -12256,7 +12449,9 @@
    "Coverage (2 coats)": "140 to 160 sq ft per litre",
    "Recoat Time": "3 to 4 hours",
    "Shades": "1,750+ (Colour Spectra)",
-   "Use": "Interior walls"
+   "Use": "Interior walls",
+   "Warranty": "8 years performance",
+   "Surface Dry Time": "30 minutes"
   },
   "variantGroup": "hm-group-asian-paints-royale-luxury-emulsion-interior-wall-paints-1-ltr",
   "variantLabel": "10 ltr"
@@ -12303,7 +12498,9 @@
    "Coverage (2 coats)": "140 to 160 sq ft per litre",
    "Recoat Time": "3 to 4 hours",
    "Shades": "1,750+ (Colour Spectra)",
-   "Use": "Interior walls"
+   "Use": "Interior walls",
+   "Warranty": "8 years performance",
+   "Surface Dry Time": "30 minutes"
   },
   "variantGroup": "hm-group-asian-paints-royale-luxury-emulsion-interior-wall-paints-1-ltr",
   "variantLabel": "20 ltr"
@@ -12634,7 +12831,8 @@
   "specs": {
    "Brand": "BOSS",
    "Finish": "Stainless Steel",
-   "Product code": "LHS913SS"
+   "Product code": "LHS913SS",
+   "Keys": "3 dimple keys"
   },
   "variantGroup": "hm-group-boss-lever-handle-lock-with-3-dimple-keys-jet-black-lhs913jb",
   "variantLabel": "Stainless Steel"
@@ -12841,7 +13039,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
    "Thread": "Plastic",
-   "Type": "Female Adapter"
+   "Type": "Female Adapter",
+   "Standard": "ASTM D2467",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-female-adapter-plastic-threaded-fapt-schedule-80-i-i",
   "variantLabel": "½\""
@@ -12874,7 +13075,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
    "Thread": "Plastic",
-   "Type": "Female Adapter"
+   "Type": "Female Adapter",
+   "Standard": "ASTM D2467",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-female-adapter-plastic-threaded-fapt-schedule-80-i-i",
   "variantLabel": "¾\""
@@ -12907,7 +13111,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
    "Thread": "Plastic",
-   "Type": "Female Adapter"
+   "Type": "Female Adapter",
+   "Standard": "ASTM D2467",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-female-adapter-plastic-threaded-fapt-schedule-80-i-i",
   "variantLabel": "1\""
@@ -12940,7 +13147,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
    "Thread": "Plastic",
-   "Type": "Female Adapter"
+   "Type": "Female Adapter",
+   "Standard": "ASTM D2467",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-female-adapter-plastic-threaded-fapt-schedule-80-i-i",
   "variantLabel": "1½\""
@@ -12973,7 +13183,10 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 80",
    "Thread": "Plastic",
-   "Type": "Female Adapter"
+   "Type": "Female Adapter",
+   "Standard": "ASTM D2467",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-female-adapter-plastic-threaded-fapt-schedule-80-i-i",
   "variantLabel": "2\""
@@ -13061,7 +13274,11 @@
    "Brand": "Ebco",
    "Model Type": "HSMS1A",
    "Fixing": "Clip-on",
-   "Mounting Plate": "4 hole"
+   "Mounting Plate": "4 hole",
+   "Opening Angle": "105°",
+   "Maximum shutter size": "850 x 550 mm",
+   "Shutter thickness": "16-19 mm",
+   "Hinge cup": "35 mm diameter, 12 mm deep"
   },
   "variantGroup": "hm-group-ebco-slow-motion-hinge-s-click-on-with-4-hole-mounting-plate-hsms1a",
   "variantLabel": "HSMS1A"
@@ -13092,7 +13309,11 @@
    "Brand": "Ebco",
    "Model Type": "HSMS2A",
    "Fixing": "Clip-on",
-   "Mounting Plate": "4 hole"
+   "Mounting Plate": "4 hole",
+   "Opening Angle": "105°",
+   "Maximum shutter size": "850 x 550 mm",
+   "Shutter thickness": "16-19 mm",
+   "Hinge cup": "35 mm diameter, 12 mm deep"
   },
   "variantGroup": "hm-group-ebco-slow-motion-hinge-s-click-on-with-4-hole-mounting-plate-hsms1a",
   "variantLabel": "HSMS2A"
@@ -13123,7 +13344,11 @@
    "Brand": "Ebco",
    "Model Type": "HSMS3A",
    "Fixing": "Clip-on",
-   "Mounting Plate": "4 hole"
+   "Mounting Plate": "4 hole",
+   "Opening Angle": "105°",
+   "Maximum shutter size": "850 x 550 mm",
+   "Shutter thickness": "16-19 mm",
+   "Hinge cup": "35 mm diameter, 12 mm deep"
   },
   "variantGroup": "hm-group-ebco-slow-motion-hinge-s-click-on-with-4-hole-mounting-plate-hsms1a",
   "variantLabel": "HSMS3A"
@@ -13523,11 +13748,14 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-tractor-shyne.jpg",
+  "image": "/images/photos/N-18c4a29080.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "4 Ltr",
-   "Pack sizes": "1, 4, 10, 20 L"
+   "Pack sizes": "1, 4, 10, 20 L",
+   "Coverage": "250-270 sq ft per litre first coat, 130-150 second coat",
+   "Warranty": "4 years performance",
+   "Surface Dry Time": "30 minutes"
   },
   "variantGroup": "hm-group-asian-paints-tractor-emulsion-shyne-interior-wall-paints-4-ltr",
   "variantLabel": "4 ltr"
@@ -13565,7 +13793,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-tractor-shyne.jpg",
+  "image": "/images/photos/N-e3b10cb71e.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "10 Ltr",
@@ -13574,7 +13802,9 @@
    "Thinning": "Water: 30–35% (1st coat), 40–45% (2nd coat), brush/roller",
    "Recoat Time": "4 hours",
    "Shades": "1000+",
-   "Use": "Interior walls"
+   "Use": "Interior walls",
+   "Warranty": "4 years performance",
+   "Surface Dry Time": "30 minutes"
   },
   "variantGroup": "hm-group-asian-paints-tractor-emulsion-shyne-interior-wall-paints-4-ltr",
   "variantLabel": "10 ltr"
@@ -13612,7 +13842,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-tractor-shyne.jpg",
+  "image": "/images/photos/N-e3b10cb71e.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "20 Ltr",
@@ -13621,7 +13851,9 @@
    "Thinning": "Water: 30–35% (1st coat), 40–45% (2nd coat), brush/roller",
    "Recoat Time": "4 hours",
    "Shades": "1000+",
-   "Use": "Interior walls"
+   "Use": "Interior walls",
+   "Warranty": "4 years performance",
+   "Surface Dry Time": "30 minutes"
   },
   "variantGroup": "hm-group-asian-paints-tractor-emulsion-shyne-interior-wall-paints-4-ltr",
   "variantLabel": "20 ltr"
@@ -13832,7 +14064,7 @@
    "Colour": "White",
    "IS number": "IS 2925:1984",
    "Adjustment": "Ratchet, 4-point cradle",
-   "Working temperature": "-10 to +50 degrees C",
+   "Working temperature": "-10 to +50°C",
    "Warranty": "1 year"
   }
  },
@@ -13927,7 +14159,8 @@
   "image": "/images/photos/F-qera-pvc-connection-pipe.jpg",
   "specs": {
    "Brand": "Qera",
-   "Size": "18 Inch"
+   "Size": "18 Inch",
+   "Material": "PVC"
   },
   "variantGroup": "hm-group-eg-qera-pvc-connection-pipe-18-inch",
   "variantLabel": "18 Inch"
@@ -13956,7 +14189,8 @@
   "image": "/images/photos/F-qera-pvc-connection-pipe.jpg",
   "specs": {
    "Brand": "Qera",
-   "Size": "24 Inch"
+   "Size": "24 Inch",
+   "Material": "PVC"
   },
   "variantGroup": "hm-group-eg-qera-pvc-connection-pipe-18-inch",
   "variantLabel": "24 Inch"
@@ -13989,7 +14223,8 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Ball Valve",
-   "Handle": "Long"
+   "Handle": "Long",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-ball-valve-long-handle-schedule-40-i",
   "variantLabel": "½\""
@@ -14022,7 +14257,8 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Ball Valve",
-   "Handle": "Long"
+   "Handle": "Long",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-ball-valve-long-handle-schedule-40-i",
   "variantLabel": "¾\""
@@ -14055,7 +14291,8 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Ball Valve",
-   "Handle": "Long"
+   "Handle": "Long",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-ball-valve-long-handle-schedule-40-i",
   "variantLabel": "1\""
@@ -14088,7 +14325,8 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Ball Valve",
-   "Handle": "Long"
+   "Handle": "Long",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-ball-valve-long-handle-schedule-40-i",
   "variantLabel": "1¼\""
@@ -14121,7 +14359,8 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Ball Valve",
-   "Handle": "Long"
+   "Handle": "Long",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-ball-valve-long-handle-schedule-40-i",
   "variantLabel": "1½\""
@@ -14154,7 +14393,8 @@
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
    "Type": "Ball Valve",
-   "Handle": "Long"
+   "Handle": "Long",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-ball-valve-long-handle-schedule-40-i",
   "variantLabel": "2\""
@@ -14180,7 +14420,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/screws-truss-self-drilling.jpg",
+  "image": "/images/photos/N-d8e2acdeb6.webp",
   "specs": {
    "Head Type": "Truss",
    "Drive Type": "Philips",
@@ -14217,7 +14457,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/screws-truss-self-drilling.jpg",
+  "image": "/images/photos/N-d8e2acdeb6.webp",
   "specs": {
    "Head Type": "Truss",
    "Drive Type": "Philips",
@@ -14262,7 +14502,7 @@
  {
   "id": "hm-ozone-invisio-adjustable-3d-concealed-door-hinge-bm-03dh-60",
   "slug": "hm-ozone-invisio-adjustable-3d-concealed-door-hinge-bm-03dh-60",
-  "name": "Ozone Invisio Adjustable 3D Concealed Door Hinge (BM, 03DH-60)",
+  "name": "Ozone Invisio Adjustable 3D Concealed Door Hinge (Black Matt, O3DH-60)",
   "brand": "Ozone",
   "category": "Furniture Fittings & Accessories",
   "categorySlug": "furniture",
@@ -14283,8 +14523,9 @@
   "image": "/images/art/concealed-door-hinge-black.jpg",
   "specs": {
    "Brand": "Ozone",
-   "Finish": "BM",
-   "Code": "03DH-60"
+   "Finish": "Black matt",
+   "Code": "O3DH-60",
+   "Maximum door weight": "60 kg"
   },
   "imageIsIllustration": true
  },
@@ -14370,7 +14611,8 @@
    "Capacity": "1 Ltr",
    "Coverage": "250-270 sq ft per litre first coat, 130-150 second coat",
    "Warranty": "4 years performance",
-   "Pack sizes": "1, 4, 10, 20 L"
+   "Pack sizes": "1, 4, 10, 20 L",
+   "Surface Dry Time": "30 minutes"
   },
   "variantGroup": "hm-group-asian-paints-tractor-emulsion-interior-wall-paint-1-ltr",
   "variantLabel": "1 ltr"
@@ -14404,7 +14646,9 @@
    "Finish": "Smooth matt",
    "Recoat Time": "About 4 hours",
    "Surface Dry Time": "About 30 minutes",
-   "Use": "Interior walls"
+   "Use": "Interior walls",
+   "Coverage": "250-270 sq ft per litre first coat, 130-150 second coat",
+   "Warranty": "4 years performance"
   },
   "variantGroup": "hm-group-asian-paints-tractor-emulsion-interior-wall-paint-1-ltr",
   "variantLabel": "4 ltr"
@@ -14451,7 +14695,9 @@
    "Coverage (2 coats)": "130 to 150 sq ft per litre",
    "Recoat Time": "About 4 hours",
    "Surface Dry Time": "About 30 minutes",
-   "Use": "Interior walls"
+   "Use": "Interior walls",
+   "Coverage": "250-270 sq ft per litre first coat, 130-150 second coat",
+   "Warranty": "4 years performance"
   },
   "variantGroup": "hm-group-asian-paints-tractor-emulsion-interior-wall-paint-1-ltr",
   "variantLabel": "10 ltr"
@@ -14498,7 +14744,9 @@
    "Coverage (2 coats)": "130 to 150 sq ft per litre",
    "Recoat Time": "About 4 hours",
    "Surface Dry Time": "About 30 minutes",
-   "Use": "Interior walls"
+   "Use": "Interior walls",
+   "Coverage": "250-270 sq ft per litre first coat, 130-150 second coat",
+   "Warranty": "4 years performance"
   },
   "variantGroup": "hm-group-asian-paints-tractor-emulsion-interior-wall-paint-1-ltr",
   "variantLabel": "20 ltr"
@@ -14740,7 +14988,9 @@
    "Chemical Weight": "500 gm",
    "Crack width": "up to 5 mm",
    "Coverage": "25-30 running metres per kg at 5 x 5 mm",
-   "Setting time": "2 hours before the next coat"
+   "Setting time": "2 hours before the next coat",
+   "Shelf life": "12 months",
+   "Drying time": "8 hours before painting"
   },
   "variantGroup": "hm-group-dr-fixit-201-crack-x-paste-500-gm",
   "variantLabel": "500 gm"
@@ -14770,7 +15020,9 @@
   "specs": {
    "Brand": "Dr. Fixit",
    "Chemical Weight": "1 kg",
-   "Type": "Acrylic polymer flexible crack-filling putty with micro fibres"
+   "Type": "Acrylic polymer flexible crack-filling putty with micro fibres",
+   "Shelf life": "12 months",
+   "Drying time": "8 hours before painting"
   },
   "variantGroup": "hm-group-dr-fixit-201-crack-x-paste-500-gm",
   "variantLabel": "1 kg"
@@ -14802,7 +15054,9 @@
    "Chemical Weight": "5 kg",
    "Type": "Acrylic polymer flexible crack-filling putty with micro fibres",
    "Max Crack Width": "5 mm",
-   "Coverage": "About 125–150 running m (5 mm x 5 mm crack)"
+   "Coverage": "About 125–150 running m (5 mm x 5 mm crack)",
+   "Shelf life": "12 months",
+   "Drying time": "8 hours before painting"
   },
   "variantGroup": "hm-group-dr-fixit-201-crack-x-paste-500-gm",
   "variantLabel": "5 kg"
@@ -14947,7 +15201,10 @@
    "Size": "½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Coupler"
+   "Type": "Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-coupler-schedule-40",
   "variantLabel": "½\""
@@ -14979,7 +15236,10 @@
    "Size": "¾\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Coupler"
+   "Type": "Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-coupler-schedule-40",
   "variantLabel": "¾\""
@@ -15011,7 +15271,10 @@
    "Size": "1\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Coupler"
+   "Type": "Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-coupler-schedule-40",
   "variantLabel": "1\""
@@ -15043,7 +15306,10 @@
    "Size": "1¼\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Coupler"
+   "Type": "Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-coupler-schedule-40",
   "variantLabel": "1¼\""
@@ -15075,7 +15341,10 @@
    "Size": "1½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Coupler"
+   "Type": "Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-coupler-schedule-40",
   "variantLabel": "1½\""
@@ -15107,7 +15376,10 @@
    "Size": "2\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Coupler"
+   "Type": "Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-coupler-schedule-40",
   "variantLabel": "2\""
@@ -15467,7 +15739,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/concrete-mix-bag.jpg",
+  "image": "/images/photos/N-e386c3e91e.webp",
   "specs": {
    "Brand": "UltraTech",
    "Capacity": "40 kg",
@@ -15541,7 +15813,11 @@
    "Brand": "Asian Paints",
    "Capacity": "10 Ltr",
    "Warranty": "3 years waterproofing with the recommended system",
-   "Pack sizes": "1, 4, 10, 20 L"
+   "Pack sizes": "1, 4, 10, 20 L",
+   "Coverage": "100 sq ft per litre, undiluted",
+   "Surface Dry Time": "60 minutes",
+   "Shelf life": "60 months",
+   "Colour": "White"
   },
   "variantGroup": "hm-group-asian-paints-smartcare-damp-sheath-interior-advanced-waterproofing-primer-10-ltr",
   "variantLabel": "10 ltr"
@@ -15575,7 +15851,9 @@
    "Coverage": "About 2000 sq ft (1 coat)",
    "Thinning": "Do not dilute",
    "Recoat Time": "4–6 hours",
-   "Use": "Interior walls"
+   "Use": "Interior walls",
+   "Surface Dry Time": "60 minutes",
+   "Shelf life": "60 months"
   },
   "variantGroup": "hm-group-asian-paints-smartcare-damp-sheath-interior-advanced-waterproofing-primer-10-ltr",
   "variantLabel": "20 ltr"
@@ -16185,7 +16463,10 @@
    "Size": "¾\" x ½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Coupler"
+   "Type": "Reducer Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-coupler-schedule",
   "variantLabel": "¾\" x ½\""
@@ -16217,7 +16498,10 @@
    "Size": "1\" x ½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Coupler"
+   "Type": "Reducer Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-coupler-schedule",
   "variantLabel": "1\" x ½\""
@@ -16249,7 +16533,10 @@
    "Size": "1\" x ¾\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Coupler"
+   "Type": "Reducer Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-coupler-schedule",
   "variantLabel": "1\" x ¾\""
@@ -16281,7 +16568,10 @@
    "Size": "1¼\" x ½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Coupler"
+   "Type": "Reducer Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-coupler-schedule",
   "variantLabel": "1¼\" x ½\""
@@ -16313,7 +16603,10 @@
    "Size": "1¼\" x ¾\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Coupler"
+   "Type": "Reducer Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-coupler-schedule",
   "variantLabel": "1¼\" x ¾\""
@@ -16345,7 +16638,10 @@
    "Size": "1¼\" x 1\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Coupler"
+   "Type": "Reducer Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-coupler-schedule",
   "variantLabel": "1¼\" x 1\""
@@ -16377,7 +16673,10 @@
    "Size": "1½\" x 1\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Coupler"
+   "Type": "Reducer Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-coupler-schedule",
   "variantLabel": "1½\" x 1\""
@@ -16409,7 +16708,10 @@
    "Size": "1½\" x ½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Coupler"
+   "Type": "Reducer Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-coupler-schedule",
   "variantLabel": "1½\" x ½\""
@@ -16441,7 +16743,10 @@
    "Size": "1½\" x ¾\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Coupler"
+   "Type": "Reducer Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-coupler-schedule",
   "variantLabel": "1½\" x ¾\""
@@ -16473,7 +16778,10 @@
    "Size": "1½\" x 1¼\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Coupler"
+   "Type": "Reducer Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-coupler-schedule",
   "variantLabel": "1½\" x 1¼\""
@@ -16505,7 +16813,10 @@
    "Size": "2\" x 1\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Coupler"
+   "Type": "Reducer Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-coupler-schedule",
   "variantLabel": "2\" x 1\""
@@ -16537,7 +16848,10 @@
    "Size": "2\" x ½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Coupler"
+   "Type": "Reducer Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-coupler-schedule",
   "variantLabel": "2\" x ½\""
@@ -16569,7 +16883,10 @@
    "Size": "2\" x ¾\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Coupler"
+   "Type": "Reducer Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-coupler-schedule",
   "variantLabel": "2\" x ¾\""
@@ -16601,7 +16918,10 @@
    "Size": "2\" x 1¼\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Coupler"
+   "Type": "Reducer Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-coupler-schedule",
   "variantLabel": "2\" x 1¼\""
@@ -16633,7 +16953,10 @@
    "Size": "2\" x 1½\"",
    "Material": "UPVC",
    "Pressure Class": "Schedule 40",
-   "Type": "Reducer Coupler"
+   "Type": "Reducer Coupler",
+   "Standard": "ASTM D2466",
+   "Maximum temperature": "60°C",
+   "Use": "Cold water plumbing"
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-reducer-coupler-schedule",
   "variantLabel": "2\" x 1½\""
@@ -16860,7 +17183,8 @@
   "image": "/images/art/wall-louver-panel.jpg",
   "specs": {
    "Brand": "Feel Touch",
-   "Dimensions": "8 feet x 5 inch"
+   "Dimensions": "8 feet x 5 inch",
+   "Material": "PVC"
   },
   "imageIsIllustration": true
  },
@@ -16944,7 +17268,9 @@
   "image": "/images/photos/G-051042caa0.jpg",
   "specs": {
    "Brand": "Bluecoat",
-   "Pack of": "5 kg"
+   "Pack of": "5 kg",
+   "Grade": "D3",
+   "Type": "Cross-linking wood adhesive"
   },
   "variantGroup": "hm-group-bluecoat-d3-max-cross-linking-wood-adhesive-5-kg",
   "variantLabel": "5 kg"
@@ -16973,7 +17299,9 @@
   "image": "/images/photos/G-fc891a6a79.jpg",
   "specs": {
    "Brand": "Bluecoat",
-   "Pack of": "10 kg"
+   "Pack of": "10 kg",
+   "Grade": "D3",
+   "Type": "Cross-linking wood adhesive"
   },
   "variantGroup": "hm-group-bluecoat-d3-max-cross-linking-wood-adhesive-5-kg",
   "variantLabel": "10 kg"
@@ -17002,7 +17330,9 @@
   "image": "/images/photos/G-64ae91ee31.jpg",
   "specs": {
    "Brand": "Bluecoat",
-   "Pack of": "25 kg"
+   "Pack of": "25 kg",
+   "Grade": "D3",
+   "Type": "Cross-linking wood adhesive"
   },
   "variantGroup": "hm-group-bluecoat-d3-max-cross-linking-wood-adhesive-5-kg",
   "variantLabel": "25 kg"
@@ -17031,7 +17361,9 @@
   "image": "/images/photos/G-49afd9a3f9.jpg",
   "specs": {
    "Brand": "Bluecoat",
-   "Pack of": "60 kg"
+   "Pack of": "60 kg",
+   "Grade": "D3",
+   "Type": "Cross-linking wood adhesive"
   },
   "variantGroup": "hm-group-bluecoat-d3-max-cross-linking-wood-adhesive-5-kg",
   "variantLabel": "60 kg"
@@ -17750,7 +18082,8 @@
   "specs": {
    "Brand": "Asmaka",
    "Capacity": "1 Ltr",
-   "Pack sizes": "1, 5, 10, 20 L"
+   "Pack sizes": "1, 5, 10, 20 L",
+   "Type": "Penetrating water repellent"
   },
   "variantGroup": "hm-group-asmaka-aquashield-repellent-rtu-premium-penetrating-water-repellent-1-ltr",
   "variantLabel": "1 ltr"
@@ -17779,7 +18112,8 @@
   "image": "/images/photos/G-6cb97a7e3f.jpg",
   "specs": {
    "Brand": "Asmaka",
-   "Capacity": "5 Ltr"
+   "Capacity": "5 Ltr",
+   "Type": "Penetrating water repellent"
   },
   "variantGroup": "hm-group-asmaka-aquashield-repellent-rtu-premium-penetrating-water-repellent-1-ltr",
   "variantLabel": "5 ltr"
@@ -17808,7 +18142,8 @@
   "image": "/images/photos/G-6cb97a7e3f.jpg",
   "specs": {
    "Brand": "Asmaka",
-   "Capacity": "10 Ltr"
+   "Capacity": "10 Ltr",
+   "Type": "Penetrating water repellent"
   },
   "variantGroup": "hm-group-asmaka-aquashield-repellent-rtu-premium-penetrating-water-repellent-1-ltr",
   "variantLabel": "10 ltr"
@@ -17837,7 +18172,8 @@
   "image": "/images/photos/G-6cb97a7e3f.jpg",
   "specs": {
    "Brand": "Asmaka",
-   "Capacity": "20 Ltr"
+   "Capacity": "20 Ltr",
+   "Type": "Penetrating water repellent"
   },
   "variantGroup": "hm-group-asmaka-aquashield-repellent-rtu-premium-penetrating-water-repellent-1-ltr",
   "variantLabel": "20 Ltr"
@@ -17950,7 +18286,8 @@
   "bisCertified": false,
   "image": "/images/photos/G-ec850ff7fd.jpg",
   "specs": {
-   "Finish": "Chrome Finish"
+   "Finish": "Chrome Finish",
+   "Use": "Wash basins"
   }
  },
  {
@@ -18157,7 +18494,11 @@
    "Model Type": "HBC1",
    "Closing": "Soft close",
    "Use": "Blind corner cabinets",
-   "Adjustment": "3D"
+   "Adjustment": "3D",
+   "Opening Angle": "90°",
+   "Maximum shutter size": "850 x 550 mm",
+   "Shutter thickness": "16-19 mm",
+   "Finish": "Nickel Plated"
   }
  },
  {
@@ -18367,7 +18708,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/tile-adhesive-bag-grey.jpg",
+  "image": "/images/photos/N-f5908ec509.webp",
   "specs": {
    "Brand": "MYK Laticrete",
    "Type": "Cement-based tile adhesive",
@@ -18381,8 +18722,7 @@
    "EN 12004 class": "C2TES1"
   },
   "variantGroup": "hm-group-myk-laticrete-335-super-flex-tile-adhesive-20-kg-grey",
-  "variantLabel": "Grey",
-  "imageIsIllustration": true
+  "variantLabel": "Grey"
  },
  {
   "id": "hm-fevicol-sr-505-synthetic-rubber-adhesive-100-ml",
@@ -18405,7 +18745,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-sr505.jpg",
+  "image": "/images/photos/N-15031eb148.webp",
   "specs": {
    "Brand": "Fevicol",
    "Capacity": "100 ml",
@@ -18415,7 +18755,8 @@
    "Flammability": "Highly flammable"
   },
   "variantGroup": "hm-group-fevicol-sr-505-synthetic-rubber-adhesive-1-ltr",
-  "variantLabel": "100 ml"
+  "variantLabel": "100 ml",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-sr-505-synthetic-rubber-adhesive-200-ml",
@@ -18438,7 +18779,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-sr505.jpg",
+  "image": "/images/photos/N-15031eb148.webp",
   "specs": {
    "Brand": "Fevicol",
    "Capacity": "200 ml",
@@ -18448,7 +18789,8 @@
    "Flammability": "Highly flammable"
   },
   "variantGroup": "hm-group-fevicol-sr-505-synthetic-rubber-adhesive-1-ltr",
-  "variantLabel": "200 ml"
+  "variantLabel": "200 ml",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-sr-505-synthetic-rubber-adhesive-500-ml",
@@ -18471,7 +18813,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-sr505.jpg",
+  "image": "/images/photos/N-15031eb148.webp",
   "specs": {
    "Brand": "Fevicol",
    "Capacity": "500 ml",
@@ -18481,7 +18823,8 @@
    "Flammability": "Highly flammable"
   },
   "variantGroup": "hm-group-fevicol-sr-505-synthetic-rubber-adhesive-1-ltr",
-  "variantLabel": "500 ml"
+  "variantLabel": "500 ml",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-sr-505-synthetic-rubber-adhesive-1-ltr",
@@ -18504,7 +18847,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-sr505.jpg",
+  "image": "/images/photos/N-15031eb148.webp",
   "specs": {
    "Brand": "Fevicol",
    "Capacity": "1 Ltr",
@@ -18514,7 +18857,8 @@
    "Flammability": "Highly flammable"
   },
   "variantGroup": "hm-group-fevicol-sr-505-synthetic-rubber-adhesive-1-ltr",
-  "variantLabel": "1 ltr"
+  "variantLabel": "1 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-sr-505-synthetic-rubber-adhesive-2-ltr",
@@ -18537,7 +18881,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-sr505.jpg",
+  "image": "/images/photos/N-15031eb148.webp",
   "specs": {
    "Brand": "Fevicol",
    "Capacity": "2 Ltr",
@@ -18547,7 +18891,8 @@
    "Flammability": "Highly flammable"
   },
   "variantGroup": "hm-group-fevicol-sr-505-synthetic-rubber-adhesive-1-ltr",
-  "variantLabel": "2 ltr"
+  "variantLabel": "2 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-sr-505-synthetic-rubber-adhesive-5-ltr",
@@ -18570,7 +18915,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-sr505.jpg",
+  "image": "/images/photos/N-15031eb148.webp",
   "specs": {
    "Brand": "Fevicol",
    "Capacity": "5 Ltr",
@@ -18580,7 +18925,8 @@
    "Flammability": "Highly flammable"
   },
   "variantGroup": "hm-group-fevicol-sr-505-synthetic-rubber-adhesive-1-ltr",
-  "variantLabel": "5 ltr"
+  "variantLabel": "5 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-sr-505-synthetic-rubber-adhesive-25-ltr",
@@ -18603,7 +18949,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-sr505.jpg",
+  "image": "/images/photos/N-15031eb148.webp",
   "specs": {
    "Brand": "Fevicol",
    "Capacity": "25 Ltr",
@@ -18614,7 +18960,8 @@
    "Flammability": "Highly flammable"
   },
   "variantGroup": "hm-group-fevicol-sr-505-synthetic-rubber-adhesive-1-ltr",
-  "variantLabel": "25 ltr"
+  "variantLabel": "25 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-astral-bondtite-aqua-waterproof-wood-adhesive-10-kg",
@@ -18640,7 +18987,10 @@
   "image": "/images/photos/D-bondtite-aqua.jpg",
   "specs": {
    "Brand": "Astral",
-   "Capacity": "10 kg"
+   "Capacity": "10 kg",
+   "Shelf life": "18 months",
+   "Base": "PVA emulsion",
+   "Colour": "White"
   }
  },
  {
@@ -18919,7 +19269,8 @@
    "Brand": "Ebco",
    "Model Type": "HTD1",
    "Closing": "Soft close",
-   "Use": "Thick doors"
+   "Use": "Thick doors",
+   "Opening Angle": "95°"
   },
   "variantGroup": "hm-group-ebco-soft-close-thick-door-hinges-htd2",
   "variantLabel": "HTD1"
@@ -18950,7 +19301,8 @@
    "Brand": "Ebco",
    "Model Type": "HTD2",
    "Closing": "Soft close",
-   "Use": "Thick doors"
+   "Use": "Thick doors",
+   "Opening Angle": "95°"
   },
   "variantGroup": "hm-group-ebco-soft-close-thick-door-hinges-htd2",
   "variantLabel": "HTD2"
@@ -18981,7 +19333,8 @@
    "Brand": "Ebco",
    "Model Type": "HTD3",
    "Closing": "Soft close",
-   "Use": "Thick doors"
+   "Use": "Thick doors",
+   "Opening Angle": "95°"
   },
   "variantGroup": "hm-group-ebco-soft-close-thick-door-hinges-htd2",
   "variantLabel": "HTD3"
@@ -19041,7 +19394,10 @@
    "Weight": "4 kg",
    "Type": "PU-epoxy hybrid, resin and hardener",
    "Pack size": "4 kg",
-   "Colour": "White"
+   "Colour": "White",
+   "EN 12004 class": "R2T",
+   "Pot life": "at least 60 minutes",
+   "Shelf life": "24 months"
   },
   "variantGroup": "hm-group-roff-t29-masterfix-pu-hybrid-epoxy-tile-adhesive-4-kg",
   "variantLabel": "4 kg"
@@ -19075,7 +19431,10 @@
    "Mix Ratio": "Part A : Part B = 100 : 10 by weight (pre-measured pack)",
    "Open Time and Pot Life": "Min. 60 minutes",
    "Application Temperature": "10 to 40°C",
-   "Coverage": "About 16 to 20 sq ft at 3 mm"
+   "Coverage": "About 16 to 20 sq ft at 3 mm",
+   "EN 12004 class": "R2T",
+   "Pot life": "at least 60 minutes",
+   "Shelf life": "24 months"
   },
   "variantGroup": "hm-group-roff-t29-masterfix-pu-hybrid-epoxy-tile-adhesive-4-kg",
   "variantLabel": "8 kg"
@@ -19333,7 +19692,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/switch-white.jpg",
+  "image": "/images/photos/N-4b9b62425f.webp",
   "specs": {
    "Brand": "Anchor",
    "Colour": "White",
@@ -19351,8 +19710,7 @@
    "Marking": "ISI",
    "Model Code": "38025",
    "Standard Packing": "20"
-  },
-  "imageIsIllustration": true
+  }
  },
  {
   "id": "hm-ebco-folding-door-hinges-135-hfd1",
@@ -19380,7 +19738,11 @@
    "Brand": "Ebco",
    "Model Type": "HFD1",
    "Opening Angle": "135°",
-   "Use": "Folding doors"
+   "Use": "Folding doors",
+   "Shutter thickness": "15-23 mm",
+   "Finish": "Nickel Plated",
+   "Adjustment": "3D",
+   "Works with": "Ebco 180° hinge"
   }
  },
  {
@@ -20235,7 +20597,9 @@
   "image": "/images/photos/B-ut-wp200b.jpg",
   "specs": {
    "Brand": "UltraTech",
-   "Capacity": "200 ml"
+   "Capacity": "200 ml",
+   "Dosage": "200 ml per 50 kg bag of cement",
+   "Use": "Concrete, plaster and mortar"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-wp-200-integral-waterproofing-liquid-5-ltr",
   "variantLabel": "200 ml"
@@ -20264,7 +20628,9 @@
   "image": "/images/photos/B-ut-wp200b.jpg",
   "specs": {
    "Brand": "UltraTech",
-   "Capacity": "1 Ltr"
+   "Capacity": "1 Ltr",
+   "Dosage": "200 ml per 50 kg bag of cement",
+   "Use": "Concrete, plaster and mortar"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-wp-200-integral-waterproofing-liquid-5-ltr",
   "variantLabel": "1 ltr"
@@ -20293,7 +20659,9 @@
   "image": "/images/photos/B-ut-wp200b.jpg",
   "specs": {
    "Brand": "UltraTech",
-   "Capacity": "5 Ltr"
+   "Capacity": "5 Ltr",
+   "Dosage": "200 ml per 50 kg bag of cement",
+   "Use": "Concrete, plaster and mortar"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-wp-200-integral-waterproofing-liquid-5-ltr",
   "variantLabel": "5 ltr"
@@ -20322,7 +20690,9 @@
   "image": "/images/photos/B-ut-wp200b.jpg",
   "specs": {
    "Brand": "UltraTech",
-   "Capacity": "10 Ltr"
+   "Capacity": "10 Ltr",
+   "Dosage": "200 ml per 50 kg bag of cement",
+   "Use": "Concrete, plaster and mortar"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-wp-200-integral-waterproofing-liquid-5-ltr",
   "variantLabel": "10 ltr"
@@ -20351,7 +20721,9 @@
   "image": "/images/photos/B-ut-wp200b.jpg",
   "specs": {
    "Brand": "UltraTech",
-   "Capacity": "20 Ltr"
+   "Capacity": "20 Ltr",
+   "Dosage": "200 ml per 50 kg bag of cement",
+   "Use": "Concrete, plaster and mortar"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-wp-200-integral-waterproofing-liquid-5-ltr",
   "variantLabel": "20 Ltr"
@@ -20380,7 +20752,9 @@
   "image": "/images/photos/B-ut-wp200b.jpg",
   "specs": {
    "Brand": "UltraTech",
-   "Capacity": "50 Ltr"
+   "Capacity": "50 Ltr",
+   "Dosage": "200 ml per 50 kg bag of cement",
+   "Use": "Concrete, plaster and mortar"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-wp-200-integral-waterproofing-liquid-5-ltr",
   "variantLabel": "50 ltr"
@@ -20716,7 +21090,9 @@
   "specs": {
    "Brand": "Dr. Fixit",
    "Capacity": "5 kg",
-   "Base": "Bitumen"
+   "Base": "Bitumen",
+   "Coverage": "4 sq m per litre per coat",
+   "Shelf life": "12 months"
   },
   "variantGroup": "hm-group-dr-fixit-196-bitufix-waterproofing-bitumen-coating-5-kg",
   "variantLabel": "5 kg"
@@ -20746,7 +21122,9 @@
   "specs": {
    "Brand": "Dr. Fixit",
    "Capacity": "20 kg",
-   "Base": "Bitumen"
+   "Base": "Bitumen",
+   "Coverage": "4 sq m per litre per coat",
+   "Shelf life": "12 months"
   },
   "variantGroup": "hm-group-dr-fixit-196-bitufix-waterproofing-bitumen-coating-5-kg",
   "variantLabel": "20 kg"
@@ -20805,7 +21183,7 @@
    "Brand": "Fevicol",
    "Pack of": "500 ml",
    "Bonding time": "10-15 minutes",
-   "Heat resistance": "up to 170 degrees C",
+   "Heat resistance": "up to 170°C",
    "Coverage": "2 sheets per litre"
   },
   "variantGroup": "hm-group-fevicol-heatx-heatproof-adhesive-500-ml",
@@ -20836,7 +21214,10 @@
   "specs": {
    "Brand": "Fevicol",
    "Pack of": "1 Ltr",
-   "Type": "Synthetic rubber contact adhesive (solvent-based)"
+   "Type": "Synthetic rubber contact adhesive (solvent-based)",
+   "Heat resistance": "up to 170°C",
+   "Setting Time": "10-15 minutes",
+   "Coverage": "2 sheets per litre"
   },
   "variantGroup": "hm-group-fevicol-heatx-heatproof-adhesive-500-ml",
   "variantLabel": "1 ltr"
@@ -20866,7 +21247,10 @@
   "specs": {
    "Brand": "Fevicol",
    "Pack of": "2 Ltr",
-   "Type": "Synthetic rubber contact adhesive (solvent-based)"
+   "Type": "Synthetic rubber contact adhesive (solvent-based)",
+   "Heat resistance": "up to 170°C",
+   "Setting Time": "10-15 minutes",
+   "Coverage": "2 sheets per litre"
   },
   "variantGroup": "hm-group-fevicol-heatx-heatproof-adhesive-500-ml",
   "variantLabel": "2 ltr"
@@ -20899,7 +21283,9 @@
    "Type": "Synthetic rubber contact adhesive (solvent-based)",
    "Heat Resistance": "Up to 170 °C",
    "Colour": "Greenish yellow liquid",
-   "Volume": "5 litre"
+   "Volume": "5 litre",
+   "Setting Time": "10-15 minutes",
+   "Coverage": "2 sheets per litre"
   },
   "variantGroup": "hm-group-fevicol-heatx-heatproof-adhesive-500-ml",
   "variantLabel": "5 ltr"
@@ -21133,7 +21519,9 @@
   "bisCertified": false,
   "image": "/images/photos/G-0a9d2d1ae4.jpg",
   "specs": {
-   "Size": "22 mm"
+   "Size": "22 mm",
+   "Operation": "Push to open",
+   "Use": "Cabinets and furniture"
   },
   "variantGroup": "hm-group-push-lock-cabinet-furniture-push-to-open-lock-22-mm",
   "variantLabel": "22 mm"
@@ -21161,7 +21549,9 @@
   "bisCertified": false,
   "image": "/images/photos/G-0a9d2d1ae4.jpg",
   "specs": {
-   "Size": "32 mm"
+   "Size": "32 mm",
+   "Operation": "Push to open",
+   "Use": "Cabinets and furniture"
   },
   "variantGroup": "hm-group-push-lock-cabinet-furniture-push-to-open-lock-22-mm",
   "variantLabel": "32 mm"
@@ -21217,7 +21607,8 @@
   "bisCertified": false,
   "image": "/images/photos/G-0c0040266c.jpg",
   "specs": {
-   "Size": "3 inch"
+   "Size": "3 inch",
+   "Abrasive": "Diamond"
   },
   "variantGroup": "hm-group-diamond-cup-grinding-wheel-3-inch",
   "variantLabel": "3 inch"
@@ -21245,7 +21636,8 @@
   "bisCertified": false,
   "image": "/images/photos/G-510ce4adb5.jpg",
   "specs": {
-   "Size": "4 inch"
+   "Size": "4 inch",
+   "Abrasive": "Diamond"
   },
   "variantGroup": "hm-group-diamond-cup-grinding-wheel-3-inch",
   "variantLabel": "4 inch"
@@ -21359,7 +21751,11 @@
    "Opening Angle": "155°",
    "Material": "Steel",
    "Closing": "Soft close",
-   "Use": "Kitchen and wardrobe cabinets"
+   "Use": "Kitchen and wardrobe cabinets",
+   "Shutter thickness": "14-24 mm",
+   "Cabinet side thickness": "17-21 mm",
+   "Hinge cup": "35 mm diameter, 11.5 mm deep",
+   "Finish": "Nickel Plated"
   }
  },
  {
@@ -21387,7 +21783,10 @@
   "specs": {
    "Brand": "Fosroc",
    "Capacity": "1 Ltr",
-   "Product code": "EP 10"
+   "Product code": "EP 10",
+   "Base": "Epoxy",
+   "Gap filled": "0.25-10 mm",
+   "Standard": "BS EN 1504-3 Class R4, BS EN 1504-6"
   },
   "variantGroup": "hm-group-fosroc-conbextra-epoxy-resin-grout-1-ltr-ep-10",
   "variantLabel": "1 ltr"
@@ -21417,7 +21816,9 @@
   "specs": {
    "Brand": "Fosroc",
    "Capacity": "4.5 Ltr",
-   "Product code": "EP 10M"
+   "Product code": "EP 10M",
+   "Base": "Epoxy, two parts",
+   "Gap filled": "0.25-9 mm"
   },
   "variantGroup": "hm-group-fosroc-conbextra-epoxy-resin-grout-1-ltr-ep-10",
   "variantLabel": "4.5 ltr"
@@ -21622,7 +22023,10 @@
   "image": "/images/photos/G-282f893d32.jpg",
   "specs": {
    "Brand": "UltraTech",
-   "Capacity": "3 kg"
+   "Capacity": "3 kg",
+   "Coverage": "12-14 sq ft per kg of mix",
+   "Mixing ratio": "1 part liquid : 2 parts powder",
+   "Time between coats": "8 hours minimum"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-flex-waterproof-coating-3-kg",
   "variantLabel": "3 kg"
@@ -21651,7 +22055,10 @@
   "image": "/images/photos/G-e1c6ec7514.jpg",
   "specs": {
    "Brand": "UltraTech",
-   "Capacity": "15 kg"
+   "Capacity": "15 kg",
+   "Coverage": "12-14 sq ft per kg of mix",
+   "Mixing ratio": "1 part liquid : 2 parts powder",
+   "Time between coats": "8 hours minimum"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-flex-waterproof-coating-3-kg",
   "variantLabel": "15 kg"
@@ -21680,7 +22087,10 @@
   "image": "/images/photos/G-9c73c93248.jpg",
   "specs": {
    "Brand": "UltraTech",
-   "Capacity": "30 kg"
+   "Capacity": "30 kg",
+   "Coverage": "12-14 sq ft per kg of mix",
+   "Mixing ratio": "1 part liquid : 2 parts powder",
+   "Time between coats": "8 hours minimum"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-flex-waterproof-coating-3-kg",
   "variantLabel": "30 kg"
@@ -21895,7 +22305,8 @@
   "image": "/images/photos/G-cadec31d26.jpg",
   "specs": {
    "Brand": "Bosch",
-   "Size": "4 inch"
+   "Size": "4 inch",
+   "Use": "Metal"
   }
  },
  {
@@ -22215,7 +22626,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/tile-adhesive-bag-grey.jpg",
+  "image": "/images/photos/N-620641d222.webp",
   "specs": {
    "Brand": "MYK Laticrete",
    "Colour": "Grey",
@@ -22403,7 +22814,10 @@
   "image": "/images/photos/G-afca37edc6.jpg",
   "specs": {
    "Brand": "UltraTech",
-   "Capacity": "12 kg"
+   "Capacity": "12 kg",
+   "Coverage": "14-15 sq ft per kg of mix",
+   "Mixing ratio": "1 part liquid : 1.4 parts powder",
+   "Time between coats": "8 hours minimum"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-hi-flex-waterproof-coating-12-kg",
   "variantLabel": "12 kg"
@@ -22432,7 +22846,10 @@
   "image": "/images/photos/G-cb76f49378.jpg",
   "specs": {
    "Brand": "UltraTech",
-   "Capacity": "24 kg"
+   "Capacity": "24 kg",
+   "Coverage": "14-15 sq ft per kg of mix",
+   "Mixing ratio": "1 part liquid : 1.4 parts powder",
+   "Time between coats": "8 hours minimum"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-hi-flex-waterproof-coating-12-kg",
   "variantLabel": "24 kg"
@@ -22702,7 +23119,8 @@
   "image": "/images/photos/G-2ccbd9b6d5.jpg",
   "specs": {
    "Brand": "Bosch",
-   "Size": "4 inch"
+   "Size": "4 inch",
+   "Use": "Metal"
   },
   "variantGroup": "hm-group-bosch-metal-cutting-wheel-4-inch",
   "variantLabel": "4 inch"
@@ -22731,7 +23149,8 @@
   "image": "/images/photos/G-ca66356d0d.jpg",
   "specs": {
    "Brand": "Bosch",
-   "Size": "5 inch"
+   "Size": "5 inch",
+   "Use": "Metal"
   },
   "variantGroup": "hm-group-bosch-metal-cutting-wheel-4-inch",
   "variantLabel": "5 inch"
@@ -22760,7 +23179,8 @@
   "image": "/images/photos/G-e3c40ff159.jpg",
   "specs": {
    "Brand": "Bosch",
-   "Size": "7 inch"
+   "Size": "7 inch",
+   "Use": "Metal"
   },
   "variantGroup": "hm-group-bosch-metal-cutting-wheel-4-inch",
   "variantLabel": "7 inch"
@@ -22915,11 +23335,12 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-gloss-enamel.jpg",
+  "image": "/images/photos/N-3da7cc1062.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "0.5 Ltr",
-   "Pack sizes": "0.5, 1, 4, 20 L"
+   "Pack sizes": "0.5, 1, 4, 20 L",
+   "Shelf life": "3 years"
   },
   "variantGroup": "hm-group-asian-paints-apcolite-premiuma-gloss-enamel-wood-metal-paints-0-5-ltr",
   "variantLabel": "0.5 ltr"
@@ -22945,12 +23366,13 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-gloss-enamel.jpg",
+  "image": "/images/photos/N-26428589cf.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "1 Ltr",
    "Type": "Oil-based gloss enamel",
-   "Gloss Level": "75–85 gloss units (high gloss)"
+   "Gloss Level": "75–85 gloss units (high gloss)",
+   "Shelf life": "3 years"
   },
   "variantGroup": "hm-group-asian-paints-apcolite-premiuma-gloss-enamel-wood-metal-paints-0-5-ltr",
   "variantLabel": "1 ltr"
@@ -22976,12 +23398,13 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-gloss-enamel.jpg",
+  "image": "/images/photos/N-26428589cf.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "4 Ltr",
    "Type": "Oil-based gloss enamel",
-   "Gloss Level": "75–85 gloss units (high gloss)"
+   "Gloss Level": "75–85 gloss units (high gloss)",
+   "Shelf life": "3 years"
   },
   "variantGroup": "hm-group-asian-paints-apcolite-premiuma-gloss-enamel-wood-metal-paints-0-5-ltr",
   "variantLabel": "4 ltr"
@@ -23019,13 +23442,14 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-gloss-enamel.jpg",
+  "image": "/images/photos/N-6bd068fd8c.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "20 Ltr",
    "Type": "Oil-based gloss enamel",
    "Gloss Level": "75–85 gloss units (high gloss)",
-   "Coverage": "About 1,900–2,200 sq ft (2 coats)"
+   "Coverage": "About 1,900–2,200 sq ft (2 coats)",
+   "Shelf life": "3 years"
   },
   "variantGroup": "hm-group-asian-paints-apcolite-premiuma-gloss-enamel-wood-metal-paints-0-5-ltr",
   "variantLabel": "20 ltr"
@@ -23112,7 +23536,10 @@
   "specs": {
    "Brand": "UltraTech",
    "Capacity": "1 Ltr",
-   "Use": "Roofs"
+   "Use": "Roofs",
+   "Coverage": "0.4-0.5 litre per sq m per coat",
+   "Shelf life": "36 months",
+   "Time between coats": "4-6 hours"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-top-shield-roof-waterproofing-coating-20-ltr",
   "variantLabel": "1 ltr"
@@ -23142,7 +23569,10 @@
   "specs": {
    "Brand": "UltraTech",
    "Capacity": "4 Ltr",
-   "Use": "Roofs"
+   "Use": "Roofs",
+   "Coverage": "0.4-0.5 litre per sq m per coat",
+   "Shelf life": "36 months",
+   "Time between coats": "4-6 hours"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-top-shield-roof-waterproofing-coating-20-ltr",
   "variantLabel": "4 ltr"
@@ -23172,7 +23602,10 @@
   "specs": {
    "Brand": "UltraTech",
    "Capacity": "10 Ltr",
-   "Use": "Roofs"
+   "Use": "Roofs",
+   "Coverage": "0.4-0.5 litre per sq m per coat",
+   "Shelf life": "36 months",
+   "Time between coats": "4-6 hours"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-top-shield-roof-waterproofing-coating-20-ltr",
   "variantLabel": "10 ltr"
@@ -23202,7 +23635,10 @@
   "specs": {
    "Brand": "UltraTech",
    "Capacity": "20 Ltr",
-   "Use": "Roofs"
+   "Use": "Roofs",
+   "Coverage": "0.4-0.5 litre per sq m per coat",
+   "Shelf life": "36 months",
+   "Time between coats": "4-6 hours"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-top-shield-roof-waterproofing-coating-20-ltr",
   "variantLabel": "20 Ltr"
@@ -23228,15 +23664,14 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/safety-shoe-blue.jpg",
+  "image": "/images/photos/N-0e5f53a5d3.webp",
   "specs": {
    "Brand": "Indcare",
    "Size": "6 no",
    "Colour": "Blue"
   },
   "variantGroup": "hm-group-indcare-antic-safety-shoes-7-no-blue",
-  "variantLabel": "6 no",
-  "imageIsIllustration": true
+  "variantLabel": "6 no"
  },
  {
   "id": "hm-indcare-antic-safety-shoes-7-no-blue",
@@ -23457,7 +23892,8 @@
   "image": "/images/photos/G-fb4b7909df.jpg",
   "specs": {
    "Brand": "Tata",
-   "Size": "7 inch"
+   "Size": "7 inch",
+   "Use": "Metal and steel"
   }
  },
  {
@@ -25928,7 +26364,10 @@
   "specs": {
    "Brand": "UltraTech",
    "Capacity": "1 ltr",
-   "Use": "Roofs"
+   "Use": "Roofs",
+   "Coverage": "2.0-2.2 sq m per litre per coat",
+   "Shelf life": "36 months",
+   "Time between coats": "4-6 hours"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-top-shield-ezy-roof-waterproofing-coating-20-ltr",
   "variantLabel": "1 ltr"
@@ -25958,7 +26397,10 @@
   "specs": {
    "Brand": "UltraTech",
    "Capacity": "4 ltr",
-   "Use": "Roofs"
+   "Use": "Roofs",
+   "Coverage": "2.0-2.2 sq m per litre per coat",
+   "Shelf life": "36 months",
+   "Time between coats": "4-6 hours"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-top-shield-ezy-roof-waterproofing-coating-20-ltr",
   "variantLabel": "4 ltr"
@@ -25988,7 +26430,10 @@
   "specs": {
    "Brand": "UltraTech",
    "Capacity": "10 ltr",
-   "Use": "Roofs"
+   "Use": "Roofs",
+   "Coverage": "2.0-2.2 sq m per litre per coat",
+   "Shelf life": "36 months",
+   "Time between coats": "4-6 hours"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-top-shield-ezy-roof-waterproofing-coating-20-ltr",
   "variantLabel": "10 ltr"
@@ -26018,7 +26463,10 @@
   "specs": {
    "Brand": "UltraTech",
    "Capacity": "20 Ltr",
-   "Use": "Roofs"
+   "Use": "Roofs",
+   "Coverage": "2.0-2.2 sq m per litre per coat",
+   "Shelf life": "36 months",
+   "Time between coats": "4-6 hours"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-top-shield-ezy-roof-waterproofing-coating-20-ltr",
   "variantLabel": "20 Ltr"
@@ -27025,7 +27473,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/drawer-channel-black.jpg",
+  "image": "/images/photos/N-13ab537833.webp",
   "specs": {
    "Brand": "Ozone",
    "Finish": "Black",
@@ -27061,7 +27509,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/drawer-channel-black.jpg",
+  "image": "/images/photos/N-13ab537833.webp",
   "specs": {
    "Brand": "Ozone",
    "Finish": "Black",
@@ -27202,7 +27650,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/drawer-channel-black.jpg",
+  "image": "/images/photos/N-13ab537833.webp",
   "specs": {
    "Brand": "Ozone",
    "Finish": "Black",
@@ -27238,7 +27686,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/drawer-channel-black.jpg",
+  "image": "/images/photos/N-13ab537833.webp",
   "specs": {
    "Brand": "Ozone",
    "Finish": "Black",
@@ -27309,7 +27757,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/drawer-channel-black.jpg",
+  "image": "/images/photos/N-13ab537833.webp",
   "specs": {
    "Brand": "Ozone",
    "Finish": "Black",
@@ -27380,7 +27828,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/drawer-channel-black.jpg",
+  "image": "/images/photos/N-13ab537833.webp",
   "specs": {
    "Brand": "Ozone",
    "Finish": "Black",
@@ -27451,7 +27899,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/drawer-channel-black.jpg",
+  "image": "/images/photos/N-13ab537833.webp",
   "specs": {
    "Brand": "Ozone",
    "Finish": "Black",
@@ -27522,7 +27970,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/drawer-channel-black.jpg",
+  "image": "/images/photos/N-13ab537833.webp",
   "specs": {
    "Brand": "Ozone",
    "Finish": "Black",
@@ -27670,7 +28118,11 @@
   "image": "/images/photos/G-21ab400ccb.jpg",
   "specs": {
    "Brand": "Dr. Fixit",
-   "Capacity": "12 kg"
+   "Capacity": "12 kg",
+   "Coverage": "5-6 sq m per 12 kg pack",
+   "Mixing ratio": "1 part polymer : 1.4 parts powder",
+   "Pot life": "60 minutes at 30°C",
+   "Shelf life": "12 months"
   }
  },
  {
@@ -29270,7 +29722,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/drawer-channel-black.jpg",
+  "image": "/images/photos/N-13ab537833.webp",
   "specs": {
    "Brand": "Ozone",
    "Finish": "Black",
@@ -29302,7 +29754,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/drawer-channel-black.jpg",
+  "image": "/images/photos/N-13ab537833.webp",
   "specs": {
    "Brand": "Ozone",
    "Finish": "Black",
@@ -29371,7 +29823,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/drawer-channel-black.jpg",
+  "image": "/images/photos/N-13ab537833.webp",
   "specs": {
    "Brand": "Ozone",
    "Finish": "Black",
@@ -29403,7 +29855,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/drawer-channel-black.jpg",
+  "image": "/images/photos/N-13ab537833.webp",
   "specs": {
    "Brand": "Ozone",
    "Finish": "Black",
@@ -29509,7 +29961,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/drawer-channel-black.jpg",
+  "image": "/images/photos/N-13ab537833.webp",
   "specs": {
    "Brand": "Ozone",
    "Finish": "Black",
@@ -29578,7 +30030,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/drawer-channel-black.jpg",
+  "image": "/images/photos/N-13ab537833.webp",
   "specs": {
    "Brand": "Ozone",
    "Finish": "Black",
@@ -29641,7 +30093,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/drawer-channel-black.jpg",
+  "image": "/images/photos/N-13ab537833.webp",
   "specs": {
    "Brand": "Ozone",
    "Finish": "Black",
@@ -29888,7 +30340,10 @@
   "specs": {
    "Brand": "Dr. Fixit",
    "Capacity": "25 kg",
-   "Use": "Roofs"
+   "Use": "Roofs",
+   "Coverage": "1.4-1.6 sq m per kg in one coat",
+   "Mixing ratio": "5 parts powder : 2 parts water",
+   "Shelf life": "12 months"
   }
  },
  {
@@ -31429,14 +31884,13 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/paint-brush-wide.jpg",
+  "image": "/images/photos/N-1983900ddf.webp",
   "specs": {
    "Size": "4 inch",
    "Brush Quality": "Regular"
   },
   "variantGroup": "hm-group-paint-brush-1-inch-regular-white",
-  "variantLabel": "4 inch",
-  "imageIsIllustration": true
+  "variantLabel": "4 inch"
  },
  {
   "id": "hm-roff-t03-vitrofix-vfa-tile-adhesive-20-kg-grey",
@@ -31667,7 +32121,9 @@
   "specs": {
    "Brand": "BOSS",
    "Panel": "20mm Panel",
-   "Product code": "F5220SS"
+   "Product code": "F5220SS",
+   "Key": "Dimple key",
+   "Use": "Cupboards"
   },
   "variantGroup": "hm-group-boss-steel-body-cupboard-lock-with-dimple-key-20mm-panel-f5220ss",
   "variantLabel": "20mm Panel"
@@ -31788,7 +32244,8 @@
   "bisCertified": false,
   "image": "/images/photos/G-f984dc18ed.jpg",
   "specs": {
-   "Size": "2 mtr"
+   "Size": "2 mtr",
+   "Use": "AC outlet and washing machine drain"
   },
   "variantGroup": "hm-group-ac-outlet-washing-machine-inlet-drain-water-hose-pipe-2-mtr",
   "variantLabel": "2 mtr"
@@ -31816,7 +32273,8 @@
   "bisCertified": false,
   "image": "/images/photos/G-f984dc18ed.jpg",
   "specs": {
-   "Size": "3 mtr"
+   "Size": "3 mtr",
+   "Use": "AC outlet and washing machine drain"
   },
   "variantGroup": "hm-group-ac-outlet-washing-machine-inlet-drain-water-hose-pipe-2-mtr",
   "variantLabel": "3 mtr"
@@ -31842,7 +32300,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/ghamela-gi.jpg",
+  "image": "/images/photos/N-96474a9eb5.webp",
   "specs": {
    "Size": "16 inch",
    "Material": "Galvanised iron",
@@ -32379,7 +32837,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/wire-coil-blue.jpg",
+  "image": "/images/photos/N-463b4529b7.webp",
   "specs": {
    "Brand": "Polycab",
    "Colour": "Blue",
@@ -32387,8 +32845,7 @@
    "Size": "2.5 sq mm"
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
-  "variantLabel": "Blue, 2.5 sq mm",
-  "imageIsIllustration": true
+  "variantLabel": "Blue, 2.5 sq mm"
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-2-5-sq-mm-black-100-meter",
@@ -32411,7 +32868,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/wire-coil-black.jpg",
+  "image": "/images/photos/N-dc96f93f4f.webp",
   "specs": {
    "Brand": "Polycab",
    "Colour": "Black",
@@ -32419,8 +32876,7 @@
    "Size": "2.5 sq mm"
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
-  "variantLabel": "Black, 2.5 sq mm",
-  "imageIsIllustration": true
+  "variantLabel": "Black, 2.5 sq mm"
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-2-5-sq-mm-green-100-meter",
@@ -32443,7 +32899,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/wire-coil-green.jpg",
+  "image": "/images/photos/N-cac716175a.webp",
   "specs": {
    "Brand": "Polycab",
    "Colour": "Green",
@@ -32451,8 +32907,7 @@
    "Size": "2.5 sq mm"
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
-  "variantLabel": "Green, 2.5 sq mm",
-  "imageIsIllustration": true
+  "variantLabel": "Green, 2.5 sq mm"
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-2-5-sq-mm-yellow-100-meter",
@@ -32475,7 +32930,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/wire-coil-yellow.jpg",
+  "image": "/images/photos/N-9a66d22ffc.webp",
   "specs": {
    "Brand": "Polycab",
    "Colour": "Yellow",
@@ -32483,8 +32938,7 @@
    "Size": "2.5 sq mm"
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
-  "variantLabel": "Yellow, 2.5 sq mm",
-  "imageIsIllustration": true
+  "variantLabel": "Yellow, 2.5 sq mm"
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-4-sq-mm-red-100-meter",
@@ -33318,7 +33772,10 @@
   "image": "/images/photos/G-34cb6eb5fb.jpg",
   "specs": {
    "Brand": "Dr. Fixit",
-   "Capacity": "500 ml"
+   "Capacity": "500 ml",
+   "Coverage": "about 15-20 sq m per litre",
+   "Shelf life": "24 months",
+   "Colour": "Brown"
   },
   "variantGroup": "hm-group-dr-fixit-204-repair-pro-rust-remover-500-ml",
   "variantLabel": "500 ml"
@@ -33347,7 +33804,10 @@
   "image": "/images/photos/G-f04232b032.jpg",
   "specs": {
    "Brand": "Dr. Fixit",
-   "Capacity": "1 ltr"
+   "Capacity": "1 ltr",
+   "Coverage": "about 15-20 sq m per litre",
+   "Shelf life": "24 months",
+   "Colour": "Brown"
   },
   "variantGroup": "hm-group-dr-fixit-204-repair-pro-rust-remover-500-ml",
   "variantLabel": "1 ltr"
@@ -33585,7 +34045,9 @@
   "bisCertified": false,
   "image": "/images/photos/G-aa67ca0151.jpg",
   "specs": {
-   "Size": "1.5 mtr"
+   "Size": "1.5 mtr",
+   "Use": "Automatic washing machines",
+   "Pack contents": "Pipe with tap adaptor"
   },
   "variantGroup": "hm-group-automatic-washing-machine-inlet-pipe-with-tap-adaptor-1-5-mtr",
   "variantLabel": "1.5 mtr"
@@ -33613,7 +34075,9 @@
   "bisCertified": false,
   "image": "/images/photos/G-aa67ca0151.jpg",
   "specs": {
-   "Size": "2 mtr"
+   "Size": "2 mtr",
+   "Use": "Automatic washing machines",
+   "Pack contents": "Pipe with tap adaptor"
   },
   "variantGroup": "hm-group-automatic-washing-machine-inlet-pipe-with-tap-adaptor-1-5-mtr",
   "variantLabel": "2 mtr"
@@ -33641,7 +34105,9 @@
   "bisCertified": false,
   "image": "/images/photos/G-aa67ca0151.jpg",
   "specs": {
-   "Size": "3 mtr"
+   "Size": "3 mtr",
+   "Use": "Automatic washing machines",
+   "Pack contents": "Pipe with tap adaptor"
   },
   "variantGroup": "hm-group-automatic-washing-machine-inlet-pipe-with-tap-adaptor-1-5-mtr",
   "variantLabel": "3 mtr"
@@ -33757,7 +34223,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/cable-round-3-core.jpg",
+  "image": "/images/photos/N-83295fa2f6.webp",
   "specs": {
    "Brand": "Polycab",
    "Length": "100 meter",
@@ -33852,7 +34318,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/cable-round-3-core.jpg",
+  "image": "/images/photos/N-83295fa2f6.webp",
   "specs": {
    "Brand": "Polycab",
    "Length": "100 meter",
@@ -33947,7 +34413,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/cable-round-3-core.jpg",
+  "image": "/images/photos/N-83295fa2f6.webp",
   "specs": {
    "Brand": "Polycab",
    "Length": "100 meter",
@@ -34042,7 +34508,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/cable-round-3-core.jpg",
+  "image": "/images/photos/N-83295fa2f6.webp",
   "specs": {
    "Brand": "Polycab",
    "Length": "100 meter",
@@ -34137,7 +34603,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/cable-round-3-core.jpg",
+  "image": "/images/photos/N-83295fa2f6.webp",
   "specs": {
    "Brand": "Polycab",
    "Length": "100 meter",
@@ -34232,7 +34698,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/cable-round-3-core.jpg",
+  "image": "/images/photos/N-83295fa2f6.webp",
   "specs": {
    "Brand": "Polycab",
    "Length": "100 meter",
@@ -34477,7 +34943,9 @@
    "Base": "Water-based, modified acrylic",
    "Dilution": "40% water by volume",
    "Drying Time": "Touch dry about 30 min, recoat after about 4 hours",
-   "Use": "Exterior walls"
+   "Use": "Exterior walls",
+   "Coverage": "60-70 sq ft per litre",
+   "Warranty": "6 years performance"
   },
   "variantGroup": "hm-group-asian-paints-apex-advanced-dust-proof-exterior-wall-paints-1-ltr",
   "variantLabel": "1 ltr"
@@ -34510,7 +34978,9 @@
    "Base": "Water-based, modified acrylic",
    "Dilution": "40% water by volume",
    "Drying Time": "Touch dry about 30 min, recoat after about 4 hours",
-   "Use": "Exterior walls"
+   "Use": "Exterior walls",
+   "Coverage": "60-70 sq ft per litre",
+   "Warranty": "6 years performance"
   },
   "variantGroup": "hm-group-asian-paints-apex-advanced-dust-proof-exterior-wall-paints-1-ltr",
   "variantLabel": "4 ltr"
@@ -34550,7 +35020,9 @@
    "Coverage (2 coats)": "60 to 70 sq ft per litre",
    "Dilution": "40% water by volume",
    "Drying Time": "Touch dry about 30 min, recoat after about 4 hours",
-   "Use": "Exterior walls"
+   "Use": "Exterior walls",
+   "Coverage": "60-70 sq ft per litre",
+   "Warranty": "6 years performance"
   },
   "variantGroup": "hm-group-asian-paints-apex-advanced-dust-proof-exterior-wall-paints-1-ltr",
   "variantLabel": "10 ltr"
@@ -34590,7 +35062,9 @@
    "Coverage (2 coats)": "60 to 70 sq ft per litre",
    "Dilution": "40% water by volume",
    "Drying Time": "Touch dry about 30 min, recoat after about 4 hours",
-   "Use": "Exterior walls"
+   "Use": "Exterior walls",
+   "Coverage": "60-70 sq ft per litre",
+   "Warranty": "6 years performance"
   },
   "variantGroup": "hm-group-asian-paints-apex-advanced-dust-proof-exterior-wall-paints-1-ltr",
   "variantLabel": "20 ltr"
@@ -34668,7 +35142,9 @@
   "specs": {
    "Brand": "Astral",
    "Capacity": "60 gm",
-   "Base": "Epoxy"
+   "Base": "Epoxy",
+   "Setting Time": "5-10 minutes",
+   "Ready to drill, sand or paint": "60 minutes"
   }
  },
  {
@@ -35228,7 +35704,8 @@
    "Brand": "Asian Paints",
    "Capacity": "1 Ltr",
    "Warranty": "12 years performance, 10 years waterproofing",
-   "Pack sizes": "1, 4, 10, 20 L"
+   "Pack sizes": "1, 4, 10, 20 L",
+   "Coverage": "55-65 sq ft per litre in 2 coats (top coat)"
   },
   "variantGroup": "hm-group-asian-paints-apex-ultima-protek-exterior-wall-paints-1-ltr",
   "variantLabel": "1 ltr"
@@ -35259,7 +35736,9 @@
    "Brand": "Asian Paints",
    "Capacity": "4 Ltr",
    "Type": "Water-based pure acrylic exterior emulsion",
-   "Use": "Exterior walls"
+   "Use": "Exterior walls",
+   "Warranty": "12 years performance",
+   "Coverage": "55-65 sq ft per litre in 2 coats (top coat)"
   },
   "variantGroup": "hm-group-asian-paints-apex-ultima-protek-exterior-wall-paints-1-ltr",
   "variantLabel": "4 ltr"
@@ -35302,7 +35781,9 @@
    "Brand": "Asian Paints",
    "Capacity": "10 Ltr",
    "Type": "Water-based pure acrylic exterior emulsion",
-   "Use": "Exterior walls"
+   "Use": "Exterior walls",
+   "Warranty": "12 years performance",
+   "Coverage": "55-65 sq ft per litre in 2 coats (top coat)"
   },
   "variantGroup": "hm-group-asian-paints-apex-ultima-protek-exterior-wall-paints-1-ltr",
   "variantLabel": "10 ltr"
@@ -35345,7 +35826,9 @@
    "Brand": "Asian Paints",
    "Capacity": "20 Ltr",
    "Type": "Water-based pure acrylic exterior emulsion",
-   "Use": "Exterior walls"
+   "Use": "Exterior walls",
+   "Warranty": "12 years performance",
+   "Coverage": "55-65 sq ft per litre in 2 coats (top coat)"
   },
   "variantGroup": "hm-group-asian-paints-apex-ultima-protek-exterior-wall-paints-1-ltr",
   "variantLabel": "20 ltr"
@@ -35640,7 +36123,9 @@
    "Cradle": "6-point",
    "Standards": "IS 2925, EN 397, CE, DGMS approved",
    "Storage life": "Up to 5 years in original carton",
-   "Adjustment": "Ratchet"
+   "Adjustment": "Ratchet",
+   "Weight": "405 g",
+   "Headband size": "530-600 mm"
   },
   "variantGroup": "hm-group-udyogi-5000-lrx-ratchet-staff-safety-helmet-blue",
   "variantLabel": "White"
@@ -35674,7 +36159,9 @@
    "Cradle": "6-point",
    "Standards": "IS 2925, EN 397, CE, DGMS approved",
    "Storage life": "Up to 5 years in original carton",
-   "Adjustment": "Ratchet"
+   "Adjustment": "Ratchet",
+   "Weight": "405 g",
+   "Headband size": "530-600 mm"
   },
   "variantGroup": "hm-group-udyogi-5000-lrx-ratchet-staff-safety-helmet-blue",
   "variantLabel": "Yellow"
@@ -35708,7 +36195,9 @@
    "Cradle": "6-point",
    "Standards": "IS 2925, EN 397, CE, DGMS approved",
    "Storage life": "Up to 5 years in original carton",
-   "Adjustment": "Ratchet"
+   "Adjustment": "Ratchet",
+   "Weight": "405 g",
+   "Headband size": "530-600 mm"
   },
   "variantGroup": "hm-group-udyogi-5000-lrx-ratchet-staff-safety-helmet-blue",
   "variantLabel": "Green"
@@ -35742,7 +36231,9 @@
    "Cradle": "6-point",
    "Standards": "IS 2925, EN 397, CE, DGMS approved",
    "Storage life": "Up to 5 years in original carton",
-   "Adjustment": "Ratchet"
+   "Adjustment": "Ratchet",
+   "Weight": "405 g",
+   "Headband size": "530-600 mm"
   },
   "variantGroup": "hm-group-udyogi-5000-lrx-ratchet-staff-safety-helmet-blue",
   "variantLabel": "Grey"
@@ -35776,7 +36267,9 @@
    "Cradle": "6-point",
    "Standards": "IS 2925, EN 397, CE, DGMS approved",
    "Storage life": "Up to 5 years in original carton",
-   "Adjustment": "Ratchet"
+   "Adjustment": "Ratchet",
+   "Weight": "405 g",
+   "Headband size": "530-600 mm"
   },
   "variantGroup": "hm-group-udyogi-5000-lrx-ratchet-staff-safety-helmet-blue",
   "variantLabel": "Red"
@@ -35808,7 +36301,8 @@
    "Colour": "Blue",
    "Material": "HDPE",
    "Suspension": "6-point, ratchet",
-   "Weight": "405 g"
+   "Weight": "405 g",
+   "Headband size": "530-600 mm"
   },
   "variantGroup": "hm-group-udyogi-5000-lrx-ratchet-staff-safety-helmet-blue",
   "variantLabel": "Blue"
@@ -35977,7 +36471,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/solar-cable-coil.jpg",
+  "image": "/images/photos/N-a6d352c93a.webp",
   "specs": {
    "Brand": "Polycab",
    "Length": "100 meter",
@@ -36008,7 +36502,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/solar-cable-coil.jpg",
+  "image": "/images/photos/N-a6d352c93a.webp",
   "specs": {
    "Brand": "Polycab",
    "Length": "100 meter",
@@ -36039,7 +36533,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/solar-cable-coil.jpg",
+  "image": "/images/photos/N-a6d352c93a.webp",
   "specs": {
    "Brand": "Polycab",
    "Length": "100 meter",
@@ -36394,11 +36888,14 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-ace.jpg",
+  "image": "/images/photos/N-b0206c4253.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "1 Ltr",
-   "Pack sizes": "1, 4, 10, 20 L"
+   "Pack sizes": "1, 4, 10, 20 L",
+   "Coverage": "50-60 sq ft per litre",
+   "Warranty": "4 years performance",
+   "Shelf life": "5 years"
   },
   "variantGroup": "hm-group-asian-paints-ace-exterior-emulsion-wall-paints-1-ltr",
   "variantLabel": "1 ltr"
@@ -36424,7 +36921,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-ace.jpg",
+  "image": "/images/photos/N-b0206c4253.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "4 Ltr",
@@ -36432,7 +36929,10 @@
    "Recoat Time": "4–6 hours",
    "Thinner": "Water",
    "Primer": "Exterior wall primer required",
-   "Use": "Exterior walls"
+   "Use": "Exterior walls",
+   "Coverage": "50-60 sq ft per litre",
+   "Warranty": "4 years performance",
+   "Shelf life": "5 years"
   },
   "variantGroup": "hm-group-asian-paints-ace-exterior-emulsion-wall-paints-1-ltr",
   "variantLabel": "4 ltr"
@@ -36470,7 +36970,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-ace.jpg",
+  "image": "/images/photos/N-94d7e199e6.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "10 Ltr",
@@ -36480,7 +36980,10 @@
    "Thinner": "Water",
    "Primer": "Exterior wall primer required",
    "Approx. coverage": "About 540–645 sq ft (2 coats)",
-   "Use": "Exterior walls"
+   "Use": "Exterior walls",
+   "Coverage": "50-60 sq ft per litre",
+   "Warranty": "4 years performance",
+   "Shelf life": "5 years"
   },
   "variantGroup": "hm-group-asian-paints-ace-exterior-emulsion-wall-paints-1-ltr",
   "variantLabel": "10 ltr"
@@ -36518,7 +37021,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-ace.jpg",
+  "image": "/images/photos/N-94d7e199e6.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "20 Ltr",
@@ -36528,7 +37031,10 @@
    "Thinner": "Water",
    "Primer": "Exterior wall primer required",
    "Approx. coverage": "About 1,075–1,290 sq ft (2 coats)",
-   "Use": "Exterior walls"
+   "Use": "Exterior walls",
+   "Coverage": "50-60 sq ft per litre",
+   "Warranty": "4 years performance",
+   "Shelf life": "5 years"
   },
   "variantGroup": "hm-group-asian-paints-ace-exterior-emulsion-wall-paints-1-ltr",
   "variantLabel": "20 ltr"
@@ -36554,7 +37060,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/tile-adhesive-bag-grey.jpg",
+  "image": "/images/photos/N-504d46f251.webp",
   "specs": {
    "Brand": "Weber",
    "Weight": "40 kg",
@@ -36679,7 +37185,9 @@
   "image": "/images/photos/G-479948dd4b.jpg",
   "specs": {
    "Brand": "Asmaka",
-   "Capacity": "10 ltr"
+   "Capacity": "10 ltr",
+   "Finish": "Clear",
+   "Type": "Water-repellent sealer"
   },
   "variantGroup": "hm-group-asmaka-mastershield-wb-clear-water-repellent-sealer-10-ltr",
   "variantLabel": "10 ltr"
@@ -36708,7 +37216,9 @@
   "image": "/images/photos/G-479948dd4b.jpg",
   "specs": {
    "Brand": "Asmaka",
-   "Capacity": "20 Ltr"
+   "Capacity": "20 Ltr",
+   "Finish": "Clear",
+   "Type": "Water-repellent sealer"
   },
   "variantGroup": "hm-group-asmaka-mastershield-wb-clear-water-repellent-sealer-10-ltr",
   "variantLabel": "20 Ltr"
@@ -39735,7 +40245,10 @@
   "image": "/images/photos/G-6f27ee82f8.jpg",
   "specs": {
    "Brand": "Fosroc",
-   "Weight": "1 kg"
+   "Weight": "1 kg",
+   "Type": "Rapid-setting mortar, single component",
+   "Mixing": "Add clean water only",
+   "Chloride free": "Yes"
   },
   "variantGroup": "hm-group-fosroc-renderoc-plug-rapid-setting-plugging-mortar-for-water-leakage-15-kg",
   "variantLabel": "1 kg"
@@ -39764,7 +40277,10 @@
   "image": "/images/photos/G-a752761b61.jpg",
   "specs": {
    "Brand": "Fosroc",
-   "Weight": "5 kg"
+   "Weight": "5 kg",
+   "Type": "Rapid-setting mortar, single component",
+   "Mixing": "Add clean water only",
+   "Chloride free": "Yes"
   },
   "variantGroup": "hm-group-fosroc-renderoc-plug-rapid-setting-plugging-mortar-for-water-leakage-15-kg",
   "variantLabel": "5 kg"
@@ -39793,7 +40309,10 @@
   "image": "/images/photos/G-bac75350dd.jpg",
   "specs": {
    "Brand": "Fosroc",
-   "Weight": "15 kg"
+   "Weight": "15 kg",
+   "Type": "Rapid-setting mortar, single component",
+   "Mixing": "Add clean water only",
+   "Chloride free": "Yes"
   },
   "variantGroup": "hm-group-fosroc-renderoc-plug-rapid-setting-plugging-mortar-for-water-leakage-15-kg",
   "variantLabel": "15 kg"
@@ -41445,7 +41964,8 @@
   "image": "/images/photos/G-6357639c55.jpg",
   "specs": {
    "Brand": "Asian Paints",
-   "Size": "4 inch"
+   "Size": "4 inch",
+   "Material": "Foam"
   }
  },
  {
@@ -41594,7 +42114,9 @@
   "specs": {
    "Brand": "Fosroc",
    "Capacity": "20 Ltr",
-   "Base": "SBR latex"
+   "Base": "SBR latex",
+   "Colour": "White",
+   "Mixing": "Single component liquid, used with cement"
   }
  },
  {
@@ -42141,7 +42663,9 @@
   "specs": {
    "Brand": "Fosroc",
    "Capacity": "20 Ltr",
-   "Use": "Roofs"
+   "Use": "Roofs",
+   "Base": "Acrylic-modified polyurethane",
+   "Mixing": "One component, ready to use"
   }
  },
  {
@@ -42515,7 +43039,9 @@
   "image": "/images/photos/G-0a7e861959.jpg",
   "specs": {
    "Brand": "UltraTech",
-   "Weight": "650 gm"
+   "Weight": "650 gm",
+   "Use": "Tiles, glass and natural stone",
+   "Surfaces": "Drywall, old tiles, PU, plywood and metal"
   }
  },
  {
@@ -42542,7 +43068,7 @@
   "image": "/images/photos/G-c93c35283f.jpg",
   "specs": {
    "Brand": "Sika",
-   "Skin time": "about 40 minutes at 23 degrees C",
+   "Skin time": "about 40 minutes at 23°C",
    "Shelf life": "12 months",
    "Pack sizes": "300 ml cartridge, 600 ml foil pack"
   }
@@ -42951,7 +43477,9 @@
   "image": "/images/photos/G-4f0db4b810.jpg",
   "specs": {
    "Brand": "Fosroc",
-   "Weight": "5 kg"
+   "Weight": "5 kg",
+   "Type": "Two-component elastomeric cementitious coating",
+   "Application": "Brush, roller, trowel or spray"
   },
   "variantGroup": "hm-group-fosroc-nitoproof-damp-protect-waterproof-coating-5-kg",
   "variantLabel": "5 kg"
@@ -42980,7 +43508,9 @@
   "image": "/images/photos/G-a5a2979865.jpg",
   "specs": {
    "Brand": "Fosroc",
-   "Weight": "15 kg"
+   "Weight": "15 kg",
+   "Type": "Two-component elastomeric cementitious coating",
+   "Application": "Brush, roller, trowel or spray"
   },
   "variantGroup": "hm-group-fosroc-nitoproof-damp-protect-waterproof-coating-5-kg",
   "variantLabel": "15 kg"
@@ -43701,7 +44231,8 @@
   "specs": {
    "Brand": "Fosroc",
    "Capacity": "1 ltr",
-   "Base": "Epoxy"
+   "Base": "Epoxy",
+   "Components": "Two: white base and green hardener"
   },
   "variantGroup": "hm-group-fosroc-nitobond-ep-epoxy-bonding-agent-1-ltr",
   "variantLabel": "1 ltr"
@@ -43731,7 +44262,8 @@
   "specs": {
    "Brand": "Fosroc",
    "Capacity": "4 ltr",
-   "Base": "Epoxy"
+   "Base": "Epoxy",
+   "Components": "Two: white base and green hardener"
   },
   "variantGroup": "hm-group-fosroc-nitobond-ep-epoxy-bonding-agent-1-ltr",
   "variantLabel": "4 ltr"
@@ -43792,7 +44324,9 @@
    "Material": "Stainless steel 304",
    "Key": "Computer key",
    "Type": "Cylindrical lock",
-   "Use": "Bedroom doors"
+   "Use": "Bedroom doors",
+   "Weight": "500 g",
+   "Backset": "70 mm"
   }
  },
  {
@@ -44297,7 +44831,9 @@
   "image": "/images/photos/G-537e576e84.jpg",
   "specs": {
    "Brand": "Fosroc",
-   "Weight": "225 gm"
+   "Weight": "225 gm",
+   "Type": "Powder admixture",
+   "Contains": "Plasticising agent and gas-producing expansion agent"
   },
   "variantGroup": "hm-group-fosroc-cebex-100-plasticised-expanding-grout-admixture-225-gm",
   "variantLabel": "225 gm"
@@ -44326,7 +44862,9 @@
   "image": "/images/photos/G-d3b654b606.jpg",
   "specs": {
    "Brand": "Fosroc",
-   "Weight": "25 kg"
+   "Weight": "25 kg",
+   "Type": "Powder admixture",
+   "Contains": "Plasticising agent and gas-producing expansion agent"
   },
   "variantGroup": "hm-group-fosroc-cebex-100-plasticised-expanding-grout-admixture-225-gm",
   "variantLabel": "25 kg"
@@ -44550,7 +45088,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/G-c50be34c1f.jpg",
+  "image": "/images/photos/N-bfe486a8a1.webp",
   "specs": {
    "Brand": "Weber",
    "Weight": "20 kg",
@@ -44762,7 +45300,9 @@
    "Material": "Stainless steel 304",
    "Type": "Cylindrical lock",
    "Key": "Keyless",
-   "Use": "Bathroom doors"
+   "Use": "Bathroom doors",
+   "Weight": "500 g",
+   "Backset": "70 mm"
   },
   "imageIsIllustration": true
  },
@@ -45146,7 +45686,7 @@
  {
   "id": "hm-boss-stainless-steel-jimmyproof-vertibolt-main-door-lock-j9201ss",
   "slug": "hm-boss-stainless-steel-jimmyproof-vertibolt-main-door-lock-j9201ss",
-  "name": "BOSS Stainless Steel Jimmyproof Vertibolt Main Door Lock [J9201SS]",
+  "name": "BOSS Jimmyproof Vertibolt Main Door Lock (Satin Nickel) [J9201SS]",
   "brand": "BOSS",
   "category": "Locks & Handles",
   "categorySlug": "locks",
@@ -45168,7 +45708,10 @@
   "specs": {
    "Brand": "BOSS",
    "Product code": "J9201SS",
-   "Material": "Stainless steel"
+   "Keys": "3 keys + 1 light key",
+   "Cylinder": "14 pin",
+   "Locking bolts": "Two vertical",
+   "Finish": "Satin nickel"
   }
  },
  {
@@ -45953,7 +46496,8 @@
   "specs": {
    "Brand": "BOSS",
    "Panel": "18mm-25mm Panel",
-   "Product code": "F5425SS"
+   "Product code": "F5425SS",
+   "Use": "Sliding cupboards"
   }
  },
  {
@@ -45979,7 +46523,8 @@
   "bisCertified": false,
   "image": "/images/photos/G-bc221ad7b0.jpg",
   "specs": {
-   "Size": "12x4 inch"
+   "Size": "12x4 inch",
+   "Material": "Wood"
   },
   "variantGroup": "hm-group-wooden-master-9-inch",
   "variantLabel": "12x4 inch"
@@ -46007,7 +46552,8 @@
   "bisCertified": false,
   "image": "/images/photos/G-bc221ad7b0.jpg",
   "specs": {
-   "Size": "18x4 inch"
+   "Size": "18x4 inch",
+   "Material": "Wood"
   },
   "variantGroup": "hm-group-wooden-master-9-inch",
   "variantLabel": "18x4 inch"
@@ -46035,7 +46581,8 @@
   "bisCertified": false,
   "image": "/images/photos/G-bc221ad7b0.jpg",
   "specs": {
-   "Size": "18x5 inch"
+   "Size": "18x5 inch",
+   "Material": "Wood"
   },
   "variantGroup": "hm-group-wooden-master-9-inch",
   "variantLabel": "18x5 inch"
@@ -46063,7 +46610,8 @@
   "bisCertified": false,
   "image": "/images/photos/G-bc221ad7b0.jpg",
   "specs": {
-   "Size": "12x5 inch"
+   "Size": "12x5 inch",
+   "Material": "Wood"
   },
   "variantGroup": "hm-group-wooden-master-9-inch",
   "variantLabel": "12x5 inch"
@@ -46091,7 +46639,8 @@
   "bisCertified": false,
   "image": "/images/photos/G-bc221ad7b0.jpg",
   "specs": {
-   "Size": "24x4 inch"
+   "Size": "24x4 inch",
+   "Material": "Wood"
   },
   "variantGroup": "hm-group-wooden-master-9-inch",
   "variantLabel": "24x4 inch"
@@ -46119,7 +46668,8 @@
   "bisCertified": false,
   "image": "/images/photos/G-bc221ad7b0.jpg",
   "specs": {
-   "Size": "9 inch"
+   "Size": "9 inch",
+   "Material": "Wood"
   },
   "variantGroup": "hm-group-wooden-master-9-inch",
   "variantLabel": "9 inch"
@@ -46149,7 +46699,9 @@
   "specs": {
    "Brand": "Anchor",
    "No. of Pins": "3 Pin",
-   "Product code": "39572IV"
+   "Product code": "39572IV",
+   "Current Rating": "6A",
+   "Marking": "ISI"
   }
  },
  {
@@ -46248,7 +46800,10 @@
    "Open Time": "Over 30 minutes",
    "Bed Thickness": "3 to 10 mm",
    "Water Needed": "10.4 to 11.2 litres",
-   "Coverage": "About 132 to 156 sq ft (small tiles, 3 mm)"
+   "Coverage": "About 132 to 156 sq ft (small tiles, 3 mm)",
+   "EN 12004 class": "C2TE",
+   "IS 15477:2019": "Type 2 T",
+   "Shelf life": "12 months"
   },
   "variantGroup": "hm-group-sikaceram-155-wet-room-tile-adhesive-20-kg",
   "variantLabel": "40 kg"
@@ -46338,7 +46893,9 @@
   "specs": {
    "Brand": "BOSS",
    "Finish": "Stainless Steel",
-   "Product code": "LHS023SS"
+   "Product code": "LHS023SS",
+   "Key": "Keyless",
+   "Use": "Bathroom doors"
   },
   "variantGroup": "hm-group-boss-bathroom-lever-handle-lock-keyless-stainless-steel-lhs023ss",
   "variantLabel": "Stainless Steel"
@@ -46368,7 +46925,9 @@
   "specs": {
    "Brand": "BOSS",
    "Finish": "Jet Black",
-   "Product code": "LHS023JB"
+   "Product code": "LHS023JB",
+   "Key": "Keyless",
+   "Use": "Bathroom doors"
   },
   "variantGroup": "hm-group-boss-bathroom-lever-handle-lock-keyless-stainless-steel-lhs023ss",
   "variantLabel": "Jet Black"
@@ -49395,7 +49954,10 @@
   "image": "/images/photos/B-myk-mc.jpg",
   "specs": {
    "Brand": "MYK Laticrete",
-   "Weight": "450 ml"
+   "Weight": "450 ml",
+   "pH": "Neutral",
+   "Pack type": "Spray bottle",
+   "Use": "Marble and natural stone"
   },
   "variantGroup": "hm-group-myk-laticrete-clenza-marble-stone-cleaner-1-ltr",
   "variantLabel": "450 ml"
@@ -49427,7 +49989,9 @@
    "Weight": "1 Ltr",
    "pH": "Neutral",
    "Coverage": "15-100 sq ft",
-   "Pack sizes": "450 ml, 1 L, 5 L"
+   "Pack sizes": "450 ml, 1 L, 5 L",
+   "Pack type": "Spray bottle",
+   "Use": "Marble and natural stone"
   },
   "variantGroup": "hm-group-myk-laticrete-clenza-marble-stone-cleaner-1-ltr",
   "variantLabel": "1 ltr"
@@ -49457,7 +50021,9 @@
   "specs": {
    "Brand": "Ozone",
    "Finish": "Chrome Plated",
-   "Product code": "OE-PDLS STD CP"
+   "Product code": "OE-PDLS STD CP",
+   "Panel thickness": "20 mm",
+   "Use": "Multiple drawers"
   }
  },
  {
@@ -50465,7 +51031,9 @@
   "specs": {
    "Brand": "Ozone",
    "Size": "20 mm",
-   "Product code": "OFL-DRR-920"
+   "Product code": "OFL-DRR-920",
+   "Material": "Stainless steel 304",
+   "Keys": "2 computer keys"
   }
  },
  {
@@ -51527,7 +52095,10 @@
   "image": "/images/photos/G-96216ac16d.jpg",
   "specs": {
    "Brand": "Hettich",
-   "Width": "351-400 mm"
+   "Width": "351-400 mm",
+   "Material": "Plastic",
+   "Height": "55 mm",
+   "Fitting": "Can be cut to size"
   },
   "variantGroup": "hm-group-hettich-orgatray-440-cutlery-tray-organizer-351-400-mm",
   "variantLabel": "351-400 mm"
@@ -51556,7 +52127,10 @@
   "image": "/images/photos/G-96216ac16d.jpg",
   "specs": {
    "Brand": "Hettich",
-   "Width": "401-450 mm"
+   "Width": "401-450 mm",
+   "Material": "Plastic",
+   "Height": "55 mm",
+   "Fitting": "Can be cut to size"
   },
   "variantGroup": "hm-group-hettich-orgatray-440-cutlery-tray-organizer-351-400-mm",
   "variantLabel": "401-450 mm"
@@ -51585,7 +52159,10 @@
   "image": "/images/photos/G-96216ac16d.jpg",
   "specs": {
    "Brand": "Hettich",
-   "Width": "451-500 mm"
+   "Width": "451-500 mm",
+   "Material": "Plastic",
+   "Height": "55 mm",
+   "Fitting": "Can be cut to size"
   },
   "variantGroup": "hm-group-hettich-orgatray-440-cutlery-tray-organizer-351-400-mm",
   "variantLabel": "451-500 mm"
@@ -51614,7 +52191,10 @@
   "image": "/images/photos/G-96216ac16d.jpg",
   "specs": {
    "Brand": "Hettich",
-   "Width": "501-600 mm"
+   "Width": "501-600 mm",
+   "Material": "Plastic",
+   "Height": "55 mm",
+   "Fitting": "Can be cut to size"
   },
   "variantGroup": "hm-group-hettich-orgatray-440-cutlery-tray-organizer-351-400-mm",
   "variantLabel": "501-600 mm"
@@ -51643,7 +52223,10 @@
   "image": "/images/photos/G-96216ac16d.jpg",
   "specs": {
    "Brand": "Hettich",
-   "Width": "601-700 mm"
+   "Width": "601-700 mm",
+   "Material": "Plastic",
+   "Height": "55 mm",
+   "Fitting": "Can be cut to size"
   },
   "variantGroup": "hm-group-hettich-orgatray-440-cutlery-tray-organizer-351-400-mm",
   "variantLabel": "601-700 mm"
@@ -51672,7 +52255,10 @@
   "image": "/images/photos/G-96216ac16d.jpg",
   "specs": {
    "Brand": "Hettich",
-   "Width": "701-800 mm"
+   "Width": "701-800 mm",
+   "Material": "Plastic",
+   "Height": "55 mm",
+   "Fitting": "Can be cut to size"
   },
   "variantGroup": "hm-group-hettich-orgatray-440-cutlery-tray-organizer-351-400-mm",
   "variantLabel": "701-800 mm"
@@ -51701,7 +52287,10 @@
   "image": "/images/photos/G-96216ac16d.jpg",
   "specs": {
    "Brand": "Hettich",
-   "Width": "801-900 mm"
+   "Width": "801-900 mm",
+   "Material": "Plastic",
+   "Height": "55 mm",
+   "Fitting": "Can be cut to size"
   },
   "variantGroup": "hm-group-hettich-orgatray-440-cutlery-tray-organizer-351-400-mm",
   "variantLabel": "801-900 mm"
@@ -51732,7 +52321,8 @@
    "Brand": "MYK Laticrete",
    "Weight": "180 gm",
    "Shelf life": "2 years",
-   "Pack sizes": "180 g tube; 450 g and 1 kg containers"
+   "Pack sizes": "180 g tube; 450 g and 1 kg containers",
+   "Colour": "Transparent"
   },
   "variantGroup": "hm-group-myk-laticrete-latapoxy-fast-clear-two-component-clear-epoxy-adhesive-180-gm",
   "variantLabel": "180 gm"
@@ -51763,7 +52353,9 @@
    "Brand": "MYK Laticrete",
    "Weight": "450 gm",
    "Base": "Epoxy",
-   "Parts": "2 (resin and hardener)"
+   "Parts": "2 (resin and hardener)",
+   "Shelf life": "2 years",
+   "Colour": "Transparent"
   },
   "variantGroup": "hm-group-myk-laticrete-latapoxy-fast-clear-two-component-clear-epoxy-adhesive-180-gm",
   "variantLabel": "450 gm"
@@ -51794,7 +52386,9 @@
    "Brand": "MYK Laticrete",
    "Weight": "1 kg",
    "Base": "Epoxy",
-   "Parts": "2 (resin and hardener)"
+   "Parts": "2 (resin and hardener)",
+   "Shelf life": "2 years",
+   "Colour": "Transparent"
   },
   "variantGroup": "hm-group-myk-laticrete-latapoxy-fast-clear-two-component-clear-epoxy-adhesive-180-gm",
   "variantLabel": "1 kg"
@@ -51855,7 +52449,10 @@
   "specs": {
    "Brand": "Fosroc",
    "Capacity": "300 ml",
-   "Product code": "E55S"
+   "Product code": "E55S",
+   "Base": "Vinylester resin, styrene free",
+   "Use": "Concrete, masonry and hollow bricks",
+   "Fire rating": "Up to 2 hours"
   },
   "variantGroup": "hm-group-fosroc-lokfix-styrene-free-vinylester-resin-anchor-300-ml-e45t",
   "variantLabel": "E55S"
@@ -52660,7 +53257,9 @@
    "Brand": "MYK Laticrete",
    "Weight": "1.8 kg",
    "Base": "Epoxy",
-   "Parts": "2 (resin and hardener)"
+   "Parts": "2 (resin and hardener)",
+   "Shelf life": "2 years",
+   "Coverage": "up to 120 sq ft per 1.8 kg set"
   }
  },
  {
@@ -52687,7 +53286,8 @@
   "image": "/images/photos/G-fc9671cf6c.jpg",
   "specs": {
    "Brand": "Asian Paints",
-   "Litre": "1 Ltr"
+   "Litre": "1 Ltr",
+   "Use": "Solvent-based wood finishes"
   },
   "variantGroup": "hm-group-asian-paints-woodtech-a1-gold-multipurpose-thinner-1-ltr-tomorrow",
   "variantLabel": "1 ltr"
@@ -52716,7 +53316,8 @@
   "image": "/images/photos/G-968600c7b6.jpg",
   "specs": {
    "Brand": "Asian Paints",
-   "Litre": "5 Ltr"
+   "Litre": "5 Ltr",
+   "Use": "Solvent-based wood finishes"
   },
   "variantGroup": "hm-group-asian-paints-woodtech-a1-gold-multipurpose-thinner-1-ltr-tomorrow",
   "variantLabel": "5 ltr"
@@ -54925,13 +55526,12 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/mortar-bag.jpg",
+  "image": "/images/photos/N-e161b52b21.webp",
   "specs": {
    "Brand": "UltraTech",
    "Capacity": "40 kg",
    "Weight": "40 kg"
-  },
-  "imageIsIllustration": true
+  }
  },
  {
   "id": "hm-fosroc-lokfix-e77-epoxy-resin-anchor-440-ml",
@@ -55939,13 +56539,12 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/mortar-bag.jpg",
+  "image": "/images/photos/N-8515caa26a.webp",
   "specs": {
    "Brand": "UltraTech",
    "Capacity": "40 kg",
    "Weight": "40 kg"
-  },
-  "imageIsIllustration": true
+  }
  },
  {
   "id": "hm-double-side-foam-tape-5-yard-1-inch",
@@ -55995,7 +56594,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/network-cable-box.jpg",
+  "image": "/images/photos/N-0729ad798d.webp",
   "specs": {
    "Cable Length": "305 meter",
    "Cable Type": "CAT6",
@@ -57134,7 +57733,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/grout-pouch-white.jpg",
+  "image": "/images/photos/N-6a43ecf5f1.webp",
   "specs": {
    "Brand": "UltraTech",
    "Colour": "White",
@@ -57165,7 +57764,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/grout-pouch-ivory.jpg",
+  "image": "/images/photos/N-6a43ecf5f1.webp",
   "specs": {
    "Brand": "UltraTech",
    "Colour": "Ivory",
@@ -57196,7 +57795,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/grout-pouch-black.jpg",
+  "image": "/images/photos/N-6a43ecf5f1.webp",
   "specs": {
    "Brand": "UltraTech",
    "Colour": "Black",
@@ -57227,7 +57826,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/grout-pouch-terracotta.jpg",
+  "image": "/images/photos/N-6a43ecf5f1.webp",
   "specs": {
    "Brand": "UltraTech",
    "Colour": "Terracotta",
@@ -58304,11 +58903,11 @@
  {
   "id": "hm-fosroc-conbextra-gp2-epoxy-grout-25-kg",
   "slug": "hm-fosroc-conbextra-gp2-epoxy-grout-25-kg",
-  "name": "Fosroc Conbextra GP2 Epoxy Grout (25 kg)",
+  "name": "Fosroc Conbextra GP2 Cement Grout (25 kg)",
   "brand": "Fosroc",
-  "category": "Tiling & Grouts",
-  "categorySlug": "tiling",
-  "subCategory": "Epoxy Grout",
+  "category": "Waterproofing & Repairing Chemicals",
+  "categorySlug": "waterproofing",
+  "subCategory": "Repair Mortar",
   "description": "",
   "unit": "25 kg",
   "mrp": 560,
@@ -58326,7 +58925,9 @@
   "specs": {
    "Brand": "Fosroc",
    "Weight": "25 kg",
-   "Base": "Epoxy"
+   "Base": "Portland cement",
+   "Gap filled": "Up to 100 mm",
+   "Mixing": "Add clean water only"
   }
  },
  {
@@ -59781,7 +60382,8 @@
   "bisCertified": false,
   "image": "/images/art/glass-shelf-bracket-chrome.jpg",
   "specs": {
-   "Type": "Heavy CP"
+   "Type": "Heavy CP",
+   "Use": "Glass shelves"
   },
   "variantGroup": "hm-group-glass-shelf-vacuum-l-bat-bracket-5-mm-2-hole-ss",
   "variantLabel": "Heavy CP",
@@ -59811,7 +60413,8 @@
   "image": "/images/photos/G-5053e7ec33.jpg",
   "specs": {
    "Type": "2 Hole SS",
-   "Size": "5 mm"
+   "Size": "5 mm",
+   "Use": "Glass shelves"
   },
   "variantGroup": "hm-group-glass-shelf-vacuum-l-bat-bracket-5-mm-2-hole-ss",
   "variantLabel": "2 Hole SS"
@@ -60721,15 +61324,14 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/tile-adhesive-bag-grey.jpg",
+  "image": "/images/photos/N-1231274106.webp",
   "specs": {
    "Brand": "MYK Laticrete",
    "Colour": "Grey",
    "Weight": "20 kg",
    "IS 15477:2019": "Type 2 T",
    "EN 12004 class": "C2TE"
-  },
-  "imageIsIllustration": true
+  }
  },
  {
   "id": "hm-freemans-measuring-tape-5-meter",
@@ -61186,7 +61788,8 @@
    "Brand": "MYK Laticrete",
    "Weight": "180 gm",
    "Base": "Epoxy",
-   "Parts": "2 (resin and hardener)"
+   "Parts": "2 (resin and hardener)",
+   "Shelf life": "2 years"
   },
   "variantGroup": "hm-group-myk-laticrete-latapoxy-standard-two-component-epoxy-adhesive-450-gm",
   "variantLabel": "180 gm"
@@ -62895,7 +63498,10 @@
   "specs": {
    "Brand": "DongCheng",
    "Power Input": "3800 W",
-   "Product code": "DZZ02-250"
+   "Product code": "DZZ02-250",
+   "No-load speed": "390 / 1,100 rpm",
+   "Maximum drilling diameter": "250 mm",
+   "Net Weight": "25 kg"
   },
   "variantGroup": "hm-group-dongcheng-dzz02-130-diamond-core-drill-with-water-source",
   "variantLabel": "DZZ02-250"
@@ -63616,7 +64222,10 @@
   "specs": {
    "Brand": "DongCheng",
    "Power Input": "500 W",
-   "Product code": "DZJ03-13"
+   "Product code": "DZJ03-13",
+   "No-load speed": "0-1,450 rpm",
+   "Maximum drilling diameter": "Steel 13 mm, concrete 13 mm, wood 20 mm",
+   "Net Weight": "2.5 kg"
   },
   "variantGroup": "hm-group-dongcheng-dzj02-13-corded-electric-impact-drill",
   "variantLabel": "DZJ03-13"
@@ -63910,7 +64519,11 @@
   "specs": {
    "Brand": "DongCheng",
    "Power Input": "900 W",
-   "Product code": "DJC02-30"
+   "Product code": "DJC02-30",
+   "No-load speed": "450 rpm",
+   "Maximum drilling diameter": "Twist bit 13 mm, core bit 30 mm",
+   "Magnetic force": "11,500 N",
+   "Net Weight": "12 kg"
   },
   "variantGroup": "hm-group-dongcheng-djc30-magnetic-drill",
   "variantLabel": "DJC02-30"
@@ -65431,7 +66044,12 @@
   "specs": {
    "Brand": "DongCheng",
    "Product code": "DMB82",
-   "Power Source": "Electric (corded)"
+   "Power Source": "Electric (corded)",
+   "Power Input": "500 W",
+   "No-load speed": "16,000 rpm",
+   "Planing width": "82 mm",
+   "Planing depth": "1 mm",
+   "Net Weight": "2.9 kg"
   },
   "variantGroup": "hm-group-dongcheng-dmb04-82-corded-electric-planer",
   "variantLabel": "DMB82"
@@ -65879,7 +66497,10 @@
   "image": "/images/photos/A-ebco-sbg-2.jpg",
   "specs": {
    "Brand": "Ebco",
-   "Product code": "PLSB1-G"
+   "Product code": "PLSB1-G",
+   "Minimum depth": "845 mm",
+   "Width": "5-6 ft",
+   "Mounting": "Guide track, no sliding frame needed"
   }
  },
  {
@@ -65975,7 +66596,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/art/neutral-pack.jpg",
+  "image": "/images/photos/N-2744d08b72.webp",
   "specs": {
    "Brand": "Ebco",
    "Model Type": "WBV120",
@@ -66008,7 +66629,11 @@
   "specs": {
    "Brand": "DongCheng",
    "Power Input": "800 W",
-   "Product code": "DQU160"
+   "Product code": "DQU160",
+   "No-load speed": "680 rpm",
+   "Paddle diameter": "160 mm",
+   "Paddle thread": "M12",
+   "Net Weight": "2.4 kg"
   },
   "variantGroup": "hm-group-dongcheng-dqu160-corded-electric-mixer-with-spiral-rod",
   "variantLabel": "DQU160 With Spiral Rod"
@@ -66038,7 +66663,11 @@
   "specs": {
    "Brand": "DongCheng",
    "Power Input": "800 W",
-   "Product code": "DQU160B"
+   "Product code": "DQU160B",
+   "No-load speed": "680 rpm",
+   "Paddle diameter": "160 mm",
+   "Paddle thread": "M12",
+   "Net Weight": "2.4 kg"
   },
   "variantGroup": "hm-group-dongcheng-dqu160-corded-electric-mixer-with-spiral-rod",
   "variantLabel": "DQU160B with Fan"
@@ -66068,7 +66697,9 @@
   "specs": {
    "Brand": "Ebco",
    "Model Type": "TL 200-D",
-   "Damper": "Yes"
+   "Damper": "Yes",
+   "Load capacity": "11 kg",
+   "Lift height": "200 mm"
   }
  },
  {
@@ -66163,7 +66794,9 @@
   "image": "/images/photos/A-ebco-tb-1.jpg",
   "specs": {
    "Brand": "Ebco",
-   "Size": "300 mm"
+   "Size": "300 mm",
+   "Finish": "Matt powder coated",
+   "Use": "Fold-away tables"
   },
   "variantGroup": "hm-group-ebco-table-bracket-400-mm",
   "variantLabel": "300 mm"
@@ -66192,7 +66825,9 @@
   "image": "/images/photos/A-ebco-tb-1.jpg",
   "specs": {
    "Brand": "Ebco",
-   "Size": "400 mm"
+   "Size": "400 mm",
+   "Finish": "Matt powder coated",
+   "Use": "Fold-away tables"
   },
   "variantGroup": "hm-group-ebco-table-bracket-400-mm",
   "variantLabel": "400 mm"
@@ -66221,7 +66856,9 @@
   "image": "/images/photos/A-ebco-tb-1.jpg",
   "specs": {
    "Brand": "Ebco",
-   "Size": "500 mm"
+   "Size": "500 mm",
+   "Finish": "Matt powder coated",
+   "Use": "Fold-away tables"
   },
   "variantGroup": "hm-group-ebco-table-bracket-400-mm",
   "variantLabel": "500 mm"
@@ -66250,7 +66887,9 @@
   "image": "/images/photos/A-ebco-tb-1.jpg",
   "specs": {
    "Brand": "Ebco",
-   "Size": "600 mm"
+   "Size": "600 mm",
+   "Finish": "Matt powder coated",
+   "Use": "Fold-away tables"
   },
   "variantGroup": "hm-group-ebco-table-bracket-400-mm",
   "variantLabel": "600 mm"
@@ -66354,7 +66993,10 @@
   "specs": {
    "Brand": "Ebco",
    "Capacity": "6kg",
-   "Product code": "PLC-06-SC"
+   "Product code": "PLC-06-SC",
+   "Force": "60 N",
+   "Finish": "Grey",
+   "Use": "Overhead cabinets"
   },
   "variantGroup": "hm-group-ebco-pro-lift-soft-close-gas-pump-6kg-plc-06-sc",
   "variantLabel": "6kg"
@@ -66384,7 +67026,10 @@
   "specs": {
    "Brand": "Ebco",
    "Capacity": "10kg",
-   "Product code": "PLC-10-SC"
+   "Product code": "PLC-10-SC",
+   "Force": "100 N",
+   "Finish": "Grey",
+   "Use": "Overhead cabinets"
   },
   "variantGroup": "hm-group-ebco-pro-lift-soft-close-gas-pump-6kg-plc-06-sc",
   "variantLabel": "10kg"
@@ -66414,7 +67059,10 @@
   "specs": {
    "Brand": "Ebco",
    "Capacity": "15kg",
-   "Product code": "PLC-15-SC"
+   "Product code": "PLC-15-SC",
+   "Force": "150 N",
+   "Finish": "Grey",
+   "Use": "Overhead cabinets"
   },
   "variantGroup": "hm-group-ebco-pro-lift-soft-close-gas-pump-6kg-plc-06-sc",
   "variantLabel": "15kg"
@@ -66444,7 +67092,11 @@
   "specs": {
    "Brand": "DongCheng",
    "Power Input": "1400 W",
-   "Product code": "DSP06-180"
+   "Product code": "DSP06-180",
+   "No-load speed": "600-3,000 rpm",
+   "Disc Diameter": "180 mm",
+   "Spindle thread": "M14",
+   "Net Weight": "2.4 kg"
   },
   "variantGroup": "hm-group-dongcheng-dsp06-180-corded-polisher",
   "variantLabel": "DSP06-180"
@@ -66695,7 +67347,12 @@
   "specs": {
    "Brand": "DongCheng",
    "Power Input": "630 W",
-   "Product code": "DCSM03-100 (TYPE EM)"
+   "Product code": "DCSM03-100 (TYPE EM)",
+   "No-load speed": "8,500 rpm",
+   "Disc Diameter": "100 mm",
+   "Spindle thread": "M10",
+   "Net Weight": "2.2 kg",
+   "Battery": "20 V Max, 2 x 4.0 Ah"
   },
   "variantGroup": "hm-group-dongcheng-dcsm03-100-dm-cordless-brushless-angle-grinder",
   "variantLabel": "DCSM03-100 EM Cordless"
@@ -67141,7 +67798,11 @@
    "Brand": "DongCheng",
    "Product code": "DCZC02-26 (TYPE EM)",
    "Power Source": "Battery (cordless)",
-   "Motor": "Brushless"
+   "Motor": "Brushless",
+   "Impact energy": "3.1 J",
+   "No-load speed": "0-960 rpm",
+   "Maximum drilling diameter": "Concrete 26 mm, steel 13 mm, wood 30 mm",
+   "Net Weight": "3.4 kg"
   },
   "variantGroup": "hm-group-dongcheng-dczc22-bm-cordless-brushless-rotary-hammer",
   "variantLabel": "DCZC02-26 EM"
@@ -67268,7 +67929,10 @@
   "specs": {
    "Brand": "DongCheng",
    "Size": "M12-M18",
-   "Product code": "DCPB358 (TYPE AM)"
+   "Product code": "DCPB358 (TYPE AM)",
+   "Maximum torque": "358 Nm",
+   "Square drive": "1/2 inch (12.7 mm)",
+   "No-load speed": "0-2,400 rpm"
   },
   "variantGroup": "hm-group-dongcheng-dcpb358-am-cordless-brushless-impact-wrench",
   "variantLabel": "DCPB358 AM"
@@ -67493,7 +68157,10 @@
   "specs": {
    "Brand": "DongCheng",
    "Power Input": "350 W",
-   "Product code": "DMP02-6"
+   "Product code": "DMP02-6",
+   "No-load speed": "30,000 rpm",
+   "Maximum cutter diameter": "6.35 mm",
+   "Net Weight": "1.8 kg"
   }
  },
  {
@@ -67550,7 +68217,8 @@
   "specs": {
    "Brand": "DongCheng",
    "Power Input": "2000 W",
-   "Product code": "DQB2000"
+   "Product code": "DQB2000",
+   "Heat settings": "2"
   },
   "variantGroup": "hm-group-dongcheng-dqb2000-corded-2-gear-heat-gun",
   "variantLabel": "DQB2000 2"
@@ -67610,7 +68278,11 @@
   "specs": {
    "Brand": "DongCheng",
    "Power Input": "580 W",
-   "Product code": "DMQ85S"
+   "Product code": "DMQ85S",
+   "No-load strokes": "500-3,100 per minute",
+   "Maximum cutting depth": "Wood 85 mm, steel 10 mm",
+   "Bevel angle": "0-45° left and right",
+   "Net Weight": "2.7 kg"
   }
  },
  {
@@ -67725,7 +68397,11 @@
   "specs": {
    "Brand": "DongCheng",
    "Product code": "D03-T50DC",
-   "Power Source": "Compressed air"
+   "Power Source": "Compressed air",
+   "Working pressure": "5-8 bar",
+   "Magazine capacity": "100 nails",
+   "Nail size": "up to 50 mm",
+   "Net Weight": "1.9 kg"
   }
  },
  {
@@ -67753,7 +68429,8 @@
   "specs": {
    "Brand": "DongCheng",
    "Power Input": "680 W",
-   "Product code": "DQF32"
+   "Product code": "DQF32",
+   "Speed": "Variable"
   }
  },
  {
@@ -67809,7 +68486,12 @@
   "specs": {
    "Brand": "DongCheng",
    "Power Input": "1600 W",
-   "Product code": "DZR110"
+   "Product code": "DZR110",
+   "No-load speed": "10,800 rpm",
+   "Disc Diameter": "110 mm",
+   "Maximum cutting depth": "32 mm",
+   "Maximum cutting width": "50 mm",
+   "Net Weight": "4.1 kg"
   }
  },
  {
@@ -67895,7 +68577,11 @@
   "specs": {
    "Brand": "DongCheng",
    "Product code": "DCJZ1202 (TYPE E)",
-   "Power Source": "Battery (cordless)"
+   "Power Source": "Battery (cordless)",
+   "Battery": "10.8 V, 2 x 2.0 Ah",
+   "Maximum torque": "35 Nm",
+   "Maximum drilling diameter": "Steel 10 mm, wood 22 mm",
+   "Net Weight": "1 kg"
   }
  },
  {
@@ -67925,7 +68611,10 @@
    "Product code": "DCQF32 (TYPE BM)",
    "Power Source": "Battery (cordless)",
    "Motor": "Brushless",
-   "Voltage": "20 V"
+   "Voltage": "20 V",
+   "Battery": "20 V Max, 2 x 4.0 Ah",
+   "Air volume": "up to 3.11 cu m per minute",
+   "Net Weight": "1.9 kg"
   }
  },
  {
@@ -67954,7 +68643,9 @@
    "Brand": "DongCheng",
    "Product code": "DCLB40171 (TYPE FS)",
    "Power Source": "Battery (cordless)",
-   "Motor": "Brushless"
+   "Motor": "Brushless",
+   "Air volume": "18 cu m per minute (650 CFM)",
+   "Air speed": "52 m/s, 62 m/s with tapered nozzle"
   }
  },
  {
@@ -68012,7 +68703,11 @@
    "Brand": "DongCheng",
    "Product code": "DCZE125 (TYPE EM)",
    "Power Source": "Battery (cordless)",
-   "Motor": "Brushless"
+   "Motor": "Brushless",
+   "No-load speed": "9,500 rpm",
+   "Disc Diameter": "125 mm",
+   "Maximum cutting depth": "41.5 mm",
+   "Net Weight": "2.6 kg"
   }
  },
  {
@@ -68040,7 +68735,11 @@
   "specs": {
    "Brand": "DongCheng",
    "Product code": "DCPM50 (TYPE EK)",
-   "Power Source": "Battery (cordless)"
+   "Power Source": "Battery (cordless)",
+   "Battery": "12 V Max, 2 x 2.0 Ah",
+   "Rivet size": "2.4-5.0 mm, aluminium up to 6.0 mm",
+   "Pulling force": "10,000 N",
+   "Net Weight": "1.6 kg"
   }
  },
  {
@@ -68069,7 +68768,11 @@
    "Brand": "DongCheng",
    "Product code": "DCJZ2060 (TYPE ADM)",
    "Power Source": "Battery (cordless)",
-   "Motor": "Brushless"
+   "Motor": "Brushless",
+   "Battery": "20 V Max, 1 x 2.0 Ah",
+   "Maximum torque": "60 Nm",
+   "Chuck size": "13 mm",
+   "Net Weight": "1.4 kg"
   }
  },
  {
@@ -68098,7 +68801,11 @@
    "Brand": "DongCheng",
    "Product code": "DCPB05-10 (TYPE EK)",
    "Power Source": "Battery (cordless)",
-   "Motor": "Brushless"
+   "Motor": "Brushless",
+   "Battery": "12 V Max, 2 x 2.0 Ah",
+   "Maximum torque": "47 Nm",
+   "Square drive": "3/8 inch (9.5 mm)",
+   "Net Weight": "1 kg"
   }
  },
  {
@@ -68244,7 +68951,9 @@
    "Brand": "Taparia",
    "Size": "12 inch",
    "Accuracy": "0.5 mm",
-   "Magnet": "No"
+   "Magnet": "No",
+   "Weight": "190 g",
+   "Material": "Aluminium"
   }
  }
 ]
