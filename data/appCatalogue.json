@@ -11746,7 +11746,11 @@
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-tee-schedule",
   "variantLabel": "½\"",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-17f47d56a5.webp",
+   "note": "This photo shows the 2 inch size."
+  }
  },
  {
   "id": "hm-astral-aquarius-upvc-tee-schedule-40-1",
@@ -11782,7 +11786,11 @@
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-tee-schedule",
   "variantLabel": "1\"",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-17f47d56a5.webp",
+   "note": "This photo shows the 2 inch size."
+  }
  },
  {
   "id": "hm-astral-aquarius-upvc-tee-schedule-40-1-1-4",
@@ -11818,7 +11826,11 @@
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-tee-schedule",
   "variantLabel": "1¼\"",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-17f47d56a5.webp",
+   "note": "This photo shows the 2 inch size."
+  }
  },
  {
   "id": "hm-astral-aquarius-upvc-tee-schedule-40-1-1-2",
@@ -11854,7 +11866,11 @@
   },
   "variantGroup": "hm-group-astral-aquarius-upvc-tee-schedule",
   "variantLabel": "1½\"",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-17f47d56a5.webp",
+   "note": "This photo shows the 2 inch size."
+  }
  },
  {
   "id": "hm-astral-aquarius-upvc-tee-schedule-40-2",
@@ -23985,7 +24001,11 @@
    "Model Code (Red)": "WHFFCNRA1X757"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "0.75 sq mm, Red"
+  "variantLabel": "0.75 sq mm, Red",
+  "samplePhoto": {
+   "image": "/images/photos/N-c8cc60c0ee.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-blue",
@@ -24026,7 +24046,11 @@
    "Model Code (Red)": "WHFFCNRA1X757"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "0.75 sq mm, Blue"
+  "variantLabel": "0.75 sq mm, Blue",
+  "samplePhoto": {
+   "image": "/images/photos/N-4e695978a9.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
@@ -24067,7 +24091,11 @@
    "Model Code (Red)": "WHFFCNRA1X757"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "0.75 sq mm, Black"
+  "variantLabel": "0.75 sq mm, Black",
+  "samplePhoto": {
+   "image": "/images/photos/N-cd6fcf5c6d.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-yellow",
@@ -24108,7 +24136,11 @@
    "Model Code (Red)": "WHFFCNRA1X757"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "0.75 sq mm, Yellow"
+  "variantLabel": "0.75 sq mm, Yellow",
+  "samplePhoto": {
+   "image": "/images/photos/N-7e5a7352e9.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-green",
@@ -24149,7 +24181,11 @@
    "Model Code (Red)": "WHFFCNRA1X757"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "0.75 sq mm, Green"
+  "variantLabel": "0.75 sq mm, Green",
+  "samplePhoto": {
+   "image": "/images/photos/N-c9fa606d68.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-1-sq-mm-red",
@@ -24190,7 +24226,11 @@
    "Model Code (Red)": "WHFFCNRA11X07"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "1 sq mm, Red"
+  "variantLabel": "1 sq mm, Red",
+  "samplePhoto": {
+   "image": "/images/photos/N-c8cc60c0ee.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-1-sq-mm-blue",
@@ -24231,7 +24271,11 @@
    "Model Code (Red)": "WHFFCNRA11X07"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "1 sq mm, Blue"
+  "variantLabel": "1 sq mm, Blue",
+  "samplePhoto": {
+   "image": "/images/photos/N-4e695978a9.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-1-sq-mm-black",
@@ -24272,7 +24316,11 @@
    "Model Code (Red)": "WHFFCNRA11X07"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "1 sq mm, Black"
+  "variantLabel": "1 sq mm, Black",
+  "samplePhoto": {
+   "image": "/images/photos/N-cd6fcf5c6d.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-1-sq-mm-yellow",
@@ -24313,7 +24361,11 @@
    "Model Code (Red)": "WHFFCNRA11X07"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "1 sq mm, Yellow"
+  "variantLabel": "1 sq mm, Yellow",
+  "samplePhoto": {
+   "image": "/images/photos/N-7e5a7352e9.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-1-sq-mm-green",
@@ -24354,7 +24406,11 @@
    "Model Code (Red)": "WHFFCNRA11X07"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "1 sq mm, Green"
+  "variantLabel": "1 sq mm, Green",
+  "samplePhoto": {
+   "image": "/images/photos/N-c9fa606d68.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-1-5-sq-mm-red",
@@ -24600,7 +24656,11 @@
    "Model Code (Red)": "WHFFCNRA12X57"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "2.5 sq mm, Red"
+  "variantLabel": "2.5 sq mm, Red",
+  "samplePhoto": {
+   "image": "/images/photos/N-c8cc60c0ee.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-2-5-sq-mm-black",
@@ -24641,7 +24701,11 @@
    "Model Code (Red)": "WHFFCNRA12X57"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "2.5 sq mm, Black"
+  "variantLabel": "2.5 sq mm, Black",
+  "samplePhoto": {
+   "image": "/images/photos/N-cd6fcf5c6d.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-2-5-sq-mm-blue",
@@ -24682,7 +24746,11 @@
    "Model Code (Red)": "WHFFCNRA12X57"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "2.5 sq mm, Blue"
+  "variantLabel": "2.5 sq mm, Blue",
+  "samplePhoto": {
+   "image": "/images/photos/N-4e695978a9.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-2-5-sq-mm-yellow",
@@ -24723,7 +24791,11 @@
    "Model Code (Red)": "WHFFCNRA12X57"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "2.5 sq mm, Yellow"
+  "variantLabel": "2.5 sq mm, Yellow",
+  "samplePhoto": {
+   "image": "/images/photos/N-7e5a7352e9.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-2-5-sq-mm-green",
@@ -24764,7 +24836,11 @@
    "Model Code (Red)": "WHFFCNRA12X57"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "2.5 sq mm, Green"
+  "variantLabel": "2.5 sq mm, Green",
+  "samplePhoto": {
+   "image": "/images/photos/N-c9fa606d68.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-4-sq-mm-red",
@@ -24805,7 +24881,11 @@
    "Model Code (Red)": "WHFFCNRA14X07"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "4 sq mm, Red"
+  "variantLabel": "4 sq mm, Red",
+  "samplePhoto": {
+   "image": "/images/photos/N-c8cc60c0ee.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-4-sq-mm-black",
@@ -24846,7 +24926,11 @@
    "Model Code (Red)": "WHFFCNRA14X07"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "4 sq mm, Black"
+  "variantLabel": "4 sq mm, Black",
+  "samplePhoto": {
+   "image": "/images/photos/N-cd6fcf5c6d.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-4-sq-mm-blue",
@@ -24887,7 +24971,11 @@
    "Model Code (Red)": "WHFFCNRA14X07"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "4 sq mm, Blue"
+  "variantLabel": "4 sq mm, Blue",
+  "samplePhoto": {
+   "image": "/images/photos/N-4e695978a9.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-4-sq-mm-yellow",
@@ -24928,7 +25016,11 @@
    "Model Code (Red)": "WHFFCNRA14X07"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "4 sq mm, Yellow"
+  "variantLabel": "4 sq mm, Yellow",
+  "samplePhoto": {
+   "image": "/images/photos/N-7e5a7352e9.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-4-sq-mm-green",
@@ -24969,7 +25061,11 @@
    "Model Code (Red)": "WHFFCNRA14X07"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "4 sq mm, Green"
+  "variantLabel": "4 sq mm, Green",
+  "samplePhoto": {
+   "image": "/images/photos/N-c9fa606d68.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-6-sq-mm-red",
@@ -25010,7 +25106,11 @@
    "Model Code (Red)": "WHFFCNRA16X07"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "6 sq mm, Red"
+  "variantLabel": "6 sq mm, Red",
+  "samplePhoto": {
+   "image": "/images/photos/N-c8cc60c0ee.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-6-sq-mm-blue",
@@ -25051,7 +25151,11 @@
    "Model Code (Red)": "WHFFCNRA16X07"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "6 sq mm, Blue"
+  "variantLabel": "6 sq mm, Blue",
+  "samplePhoto": {
+   "image": "/images/photos/N-4e695978a9.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-6-sq-mm-black",
@@ -25092,7 +25196,11 @@
    "Model Code (Red)": "WHFFCNRA16X07"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "6 sq mm, Black"
+  "variantLabel": "6 sq mm, Black",
+  "samplePhoto": {
+   "image": "/images/photos/N-cd6fcf5c6d.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-6-sq-mm-yellow",
@@ -25133,7 +25241,11 @@
    "Model Code (Red)": "WHFFCNRA16X07"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "6 sq mm, Yellow"
+  "variantLabel": "6 sq mm, Yellow",
+  "samplePhoto": {
+   "image": "/images/photos/N-7e5a7352e9.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifesure-hrfr-pvc-copper-wire-90-meter-6-sq-mm-green",
@@ -25174,7 +25286,11 @@
    "Model Code (Red)": "WHFFCNRA16X07"
   },
   "variantGroup": "hm-group-havells-lifesure-hrfr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "6 sq mm, Green"
+  "variantLabel": "6 sq mm, Green",
+  "samplePhoto": {
+   "image": "/images/photos/N-c9fa606d68.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-ozone-soft-close-screw-on-hinge-with-4-hole-mounting-plate-0-crank-nickel-plated-oec451-so",
@@ -30581,7 +30697,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "200 meter, 4 sq mm, Red",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-d16f158e70.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-black-4-sq-mm-200-meter",
@@ -30613,7 +30733,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "200 meter, 4 sq mm, Black",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-ddcca0df15.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-blue-4-sq-mm-200-meter",
@@ -30645,7 +30769,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "200 meter, 4 sq mm, Blue",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-fa0e827826.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-green-4-sq-mm-200-meter",
@@ -30677,7 +30805,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "200 meter, 4 sq mm, Green",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-7e80f4fd39.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-yellow-4-sq-mm-200-meter",
@@ -30709,7 +30841,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "200 meter, 4 sq mm, Yellow",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-89dbd6ccfa.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-red-6-sq-mm-200-meter",
@@ -30741,7 +30877,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "200 meter, 6 sq mm, Red",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-d16f158e70.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-black-6-sq-mm-200-meter",
@@ -30773,7 +30913,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "200 meter, 6 sq mm, Black",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-ddcca0df15.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-blue-6-sq-mm-200-meter",
@@ -30805,7 +30949,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "200 meter, 6 sq mm, Blue",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-fa0e827826.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-green-6-sq-mm-200-meter",
@@ -30837,7 +30985,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "200 meter, 6 sq mm, Green",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-7e80f4fd39.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-yellow-6-sq-mm-200-meter",
@@ -30869,7 +31021,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "200 meter, 6 sq mm, Yellow",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-89dbd6ccfa.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
@@ -30901,7 +31057,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 0.75 sq mm, Black",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-ddcca0df15.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-red-0-75-sq-mm-300-meter",
@@ -30933,7 +31093,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 0.75 sq mm, Red",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-d16f158e70.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-yellow-0-75-sq-mm-300-meter",
@@ -30965,7 +31129,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 0.75 sq mm, Yellow",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-89dbd6ccfa.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-blue-0-75-sq-mm-300-meter",
@@ -30997,7 +31165,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 0.75 sq mm, Blue",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-fa0e827826.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-green-0-75-sq-mm-300-meter",
@@ -31029,7 +31201,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 0.75 sq mm, Green",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-7e80f4fd39.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-black-1-sq-mm-300-meter",
@@ -31061,7 +31237,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 1 sq mm, Black",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-ddcca0df15.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-red-1-sq-mm-300-meter",
@@ -31093,7 +31273,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 1 sq mm, Red",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-d16f158e70.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-blue-1-sq-mm-300-meter",
@@ -31125,7 +31309,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 1 sq mm, Blue",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-fa0e827826.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-green-1-sq-mm-300-meter",
@@ -31157,7 +31345,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 1 sq mm, Green",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-7e80f4fd39.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-yellow-1-sq-mm-300-meter",
@@ -31189,7 +31381,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 1 sq mm, Yellow",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-89dbd6ccfa.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-red-1-5-sq-mm-300-meter",
@@ -31221,7 +31417,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 1.5 sq mm, Red",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-d16f158e70.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-blue-1-5-sq-mm-300-meter",
@@ -31253,7 +31453,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 1.5 sq mm, Blue",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-fa0e827826.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-black-1-5-sq-mm-300-meter",
@@ -31285,7 +31489,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 1.5 sq mm, Black",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-ddcca0df15.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-green-1-5-sq-mm-300-meter",
@@ -31317,7 +31525,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 1.5 sq mm, Green",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-7e80f4fd39.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-yellow-1-5-sq-mm-300-meter",
@@ -31349,7 +31561,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 1.5 sq mm, Yellow",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-89dbd6ccfa.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-red-2-5-sq-mm-300-meter",
@@ -31381,7 +31597,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 2.5 sq mm, Red",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-d16f158e70.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-black-2-5-sq-mm-300-meter",
@@ -31413,7 +31633,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 2.5 sq mm, Black",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-ddcca0df15.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-blue-2-5-sq-mm-300-meter",
@@ -31445,7 +31669,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 2.5 sq mm, Blue",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-fa0e827826.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-green-2-5-sq-mm-300-meter",
@@ -31477,7 +31705,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 2.5 sq mm, Green",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-7e80f4fd39.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-polycab-pvc-insulated-single-core-hffr-cable-yellow-2-5-sq-mm-300-meter",
@@ -31509,7 +31741,11 @@
   },
   "variantGroup": "hm-group-polycab-pvc-insulated-single-core-hffr-cable-black-0-75-sq-mm-300-meter",
   "variantLabel": "300 meter, 2.5 sq mm, Yellow",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-89dbd6ccfa.webp",
+   "note": "This photo shows the Polycab FR box. The product sold here is HFFR."
+  }
  },
  {
   "id": "hm-ozone-35kg-full-extension-ball-bearing-drawer-slides-200mm-8-inch-zinc-obbs-4522-200mm-zin",
@@ -32421,7 +32657,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Blue, 0.75 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-463b4529b7.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-0-75-sq-mm-black-100-meter",
@@ -32453,7 +32693,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Black, 0.75 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-dc96f93f4f.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-0-75-sq-mm-yellow-100-meter",
@@ -32485,7 +32729,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Yellow, 0.75 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-9a66d22ffc.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-0-75-sq-mm-green-100-meter",
@@ -32517,7 +32765,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Green, 0.75 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-cac716175a.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-1-sq-mm-red-100-meter",
@@ -32580,7 +32832,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Blue, 1 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-463b4529b7.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-1-sq-mm-black-100-meter",
@@ -32612,7 +32868,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Black, 1 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-dc96f93f4f.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-1-sq-mm-green-100-meter",
@@ -32644,7 +32904,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Green, 1 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-cac716175a.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-1-sq-mm-yellow-100-meter",
@@ -32676,7 +32940,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Yellow, 1 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-9a66d22ffc.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-1-5-sq-mm-red-100-meter",
@@ -32739,7 +33007,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Blue, 1.5 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-463b4529b7.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-1-5-sq-mm-black-100-meter",
@@ -32771,7 +33043,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Black, 1.5 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-dc96f93f4f.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-1-5-sq-mm-green-100-meter",
@@ -32803,7 +33079,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Green, 1.5 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-cac716175a.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-1-5-sq-mm-yellow-100-meter",
@@ -32835,7 +33115,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Yellow, 1.5 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-9a66d22ffc.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-2-5-sq-mm-red-100-meter",
@@ -33053,7 +33337,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Blue, 4 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-463b4529b7.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-4-sq-mm-black-100-meter",
@@ -33085,7 +33373,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Black, 4 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-dc96f93f4f.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-4-sq-mm-yellow-100-meter",
@@ -33117,7 +33409,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Yellow, 4 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-9a66d22ffc.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-4-sq-mm-green-100-meter",
@@ -33149,7 +33445,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Green, 4 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-cac716175a.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-6-sq-mm-red-100-meter",
@@ -33212,7 +33512,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Blue, 6 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-463b4529b7.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-black-6-sq-mm-100-meter",
@@ -33244,7 +33548,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Black, 6 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-dc96f93f4f.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-6-sq-mm-yellow-100-meter",
@@ -33276,7 +33584,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Yellow, 6 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-9a66d22ffc.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-polycab-frls-single-core-copper-cable-6-sq-mm-green-100-meter",
@@ -33308,7 +33620,11 @@
   },
   "variantGroup": "hm-group-polycab-frls-single-core-copper-cable-0-75-sq-mm-red-100-meter",
   "variantLabel": "Green, 6 sq mm",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-cac716175a.webp",
+   "note": "This photo shows the 2.5 sq mm wire."
+  }
  },
  {
   "id": "hm-boss-45kg-premium-ball-bearing-telescopic-drawer-channel-pack-of-2-zinc-finish-8-inch-tc08",
@@ -43231,7 +43547,11 @@
   },
   "variantGroup": "hm-group-fosroc-hydroproof-xtra-acrylic-polymer-waterproof-coating-20-ltr",
   "variantLabel": "50 ltr",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-b41a147657.webp",
+   "note": "This photo shows the 20 litre drum."
+  }
  },
  {
   "id": "hm-cotton-polka-dotted-blue-hand-gloves-45-gm",
@@ -52837,7 +53157,11 @@
   },
   "variantGroup": "hm-group-myk-laticrete-sp-100-epoxy-tile-grout-color-powder-part-c-750-g-mocha",
   "variantLabel": "Burgundy, 3.75 kg",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-ac1674c069.webp",
+   "note": "This photo shows a tan shade."
+  }
  },
  {
   "id": "hm-myk-laticrete-sp-100-epoxy-tile-grout-color-powder-part-c-750-g-mocha",
@@ -52868,7 +53192,11 @@
   },
   "variantGroup": "hm-group-myk-laticrete-sp-100-epoxy-tile-grout-color-powder-part-c-750-g-mocha",
   "variantLabel": "Mocha, 750 g",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-ac1674c069.webp",
+   "note": "This photo shows a tan shade."
+  }
  },
  {
   "id": "hm-myk-laticrete-sp-100-epoxy-tile-grout-color-powder-part-c-750-g-silver-shadow",
@@ -52899,7 +53227,11 @@
   },
   "variantGroup": "hm-group-myk-laticrete-sp-100-epoxy-tile-grout-color-powder-part-c-750-g-mocha",
   "variantLabel": "Silver Shadow, 750 g",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-ac1674c069.webp",
+   "note": "This photo shows a tan shade."
+  }
  },
  {
   "id": "hm-myk-laticrete-sp-100-epoxy-tile-grout-color-powder-part-c-3-75-kg-silver-shadow",
@@ -52930,7 +53262,11 @@
   },
   "variantGroup": "hm-group-myk-laticrete-sp-100-epoxy-tile-grout-color-powder-part-c-750-g-mocha",
   "variantLabel": "Silver Shadow, 3.75 kg",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-ac1674c069.webp",
+   "note": "This photo shows a tan shade."
+  }
  },
  {
   "id": "hm-myk-laticrete-sp-100-epoxy-tile-grout-color-powder-part-c-750-g-platinum",
@@ -52961,7 +53297,11 @@
   },
   "variantGroup": "hm-group-myk-laticrete-sp-100-epoxy-tile-grout-color-powder-part-c-750-g-mocha",
   "variantLabel": "Platinum, 750 g",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-ac1674c069.webp",
+   "note": "This photo shows a tan shade."
+  }
  },
  {
   "id": "hm-myk-laticrete-sp-100-epoxy-tile-grout-color-powder-part-c-3-75-kg-mocha",
@@ -52992,7 +53332,11 @@
   },
   "variantGroup": "hm-group-myk-laticrete-sp-100-epoxy-tile-grout-color-powder-part-c-750-g-mocha",
   "variantLabel": "Mocha, 3.75 kg",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-ac1674c069.webp",
+   "note": "This photo shows a tan shade."
+  }
  },
  {
   "id": "hm-myk-laticrete-sp-100-epoxy-tile-grout-color-powder-part-c-3-75-kg-silk",
@@ -53023,7 +53367,11 @@
   },
   "variantGroup": "hm-group-myk-laticrete-sp-100-epoxy-tile-grout-color-powder-part-c-750-g-mocha",
   "variantLabel": "Silk, 3.75 kg",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-ac1674c069.webp",
+   "note": "This photo shows a tan shade."
+  }
  },
  {
   "id": "hm-myk-laticrete-sp-100-epoxy-tile-grout-color-powder-part-c-750-g-silk",
@@ -53054,7 +53402,11 @@
   },
   "variantGroup": "hm-group-myk-laticrete-sp-100-epoxy-tile-grout-color-powder-part-c-750-g-mocha",
   "variantLabel": "Silk, 750 g",
-  "imageIsIllustration": true
+  "imageIsIllustration": true,
+  "samplePhoto": {
+   "image": "/images/photos/N-ac1674c069.webp",
+   "note": "This photo shows a tan shade."
+  }
  },
  {
   "id": "hm-flashing-waterproofing-tape-damar-patta-10-meter-2-inch",
@@ -55715,7 +56067,11 @@
    "Colour": "Red"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "0.75 sq mm, Red"
+  "variantLabel": "0.75 sq mm, Red",
+  "samplePhoto": {
+   "image": "/images/photos/N-b498f1abc5.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-blue",
@@ -55746,7 +56102,11 @@
    "Colour": "Blue"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "0.75 sq mm, Blue"
+  "variantLabel": "0.75 sq mm, Blue",
+  "samplePhoto": {
+   "image": "/images/photos/N-fe5f8eaf8f.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-black",
@@ -55777,7 +56137,11 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "0.75 sq mm, Black"
+  "variantLabel": "0.75 sq mm, Black",
+  "samplePhoto": {
+   "image": "/images/photos/N-b09cee9835.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-yellow",
@@ -55808,7 +56172,11 @@
    "Colour": "Yellow"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "0.75 sq mm, Yellow"
+  "variantLabel": "0.75 sq mm, Yellow",
+  "samplePhoto": {
+   "image": "/images/photos/N-db17290f0d.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-green",
@@ -55839,7 +56207,11 @@
    "Colour": "Green"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "0.75 sq mm, Green"
+  "variantLabel": "0.75 sq mm, Green",
+  "samplePhoto": {
+   "image": "/images/photos/N-5d4c818a60.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-1-sq-mm-black",
@@ -55870,7 +56242,11 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "1 sq mm, Black"
+  "variantLabel": "1 sq mm, Black",
+  "samplePhoto": {
+   "image": "/images/photos/N-b09cee9835.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-1-sq-mm-red",
@@ -55901,7 +56277,11 @@
    "Colour": "Red"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "1 sq mm, Red"
+  "variantLabel": "1 sq mm, Red",
+  "samplePhoto": {
+   "image": "/images/photos/N-b498f1abc5.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-1-sq-mm-blue",
@@ -55932,7 +56312,11 @@
    "Colour": "Blue"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "1 sq mm, Blue"
+  "variantLabel": "1 sq mm, Blue",
+  "samplePhoto": {
+   "image": "/images/photos/N-fe5f8eaf8f.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-1-sq-mm-green",
@@ -55963,7 +56347,11 @@
    "Colour": "Green"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "1 sq mm, Green"
+  "variantLabel": "1 sq mm, Green",
+  "samplePhoto": {
+   "image": "/images/photos/N-5d4c818a60.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-1-sq-mm-yellow",
@@ -55994,7 +56382,11 @@
    "Colour": "Yellow"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "1 sq mm, Yellow"
+  "variantLabel": "1 sq mm, Yellow",
+  "samplePhoto": {
+   "image": "/images/photos/N-db17290f0d.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-1-5-sq-mm-black",
@@ -56180,7 +56572,11 @@
    "Colour": "Blue"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "2.5 sq mm, Blue"
+  "variantLabel": "2.5 sq mm, Blue",
+  "samplePhoto": {
+   "image": "/images/photos/N-fe5f8eaf8f.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-2-5-sq-mm-black",
@@ -56211,7 +56607,11 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "2.5 sq mm, Black"
+  "variantLabel": "2.5 sq mm, Black",
+  "samplePhoto": {
+   "image": "/images/photos/N-b09cee9835.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-2-5-sq-mm-red",
@@ -56242,7 +56642,11 @@
    "Colour": "Red"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "2.5 sq mm, Red"
+  "variantLabel": "2.5 sq mm, Red",
+  "samplePhoto": {
+   "image": "/images/photos/N-b498f1abc5.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-2-5-sq-mm-green",
@@ -56273,7 +56677,11 @@
    "Colour": "Green"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "2.5 sq mm, Green"
+  "variantLabel": "2.5 sq mm, Green",
+  "samplePhoto": {
+   "image": "/images/photos/N-5d4c818a60.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-2-5-sq-mm-yellow",
@@ -56304,7 +56712,11 @@
    "Colour": "Yellow"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "2.5 sq mm, Yellow"
+  "variantLabel": "2.5 sq mm, Yellow",
+  "samplePhoto": {
+   "image": "/images/photos/N-db17290f0d.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-4-sq-mm-blue",
@@ -56335,7 +56747,11 @@
    "Colour": "Blue"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "4 sq mm, Blue"
+  "variantLabel": "4 sq mm, Blue",
+  "samplePhoto": {
+   "image": "/images/photos/N-fe5f8eaf8f.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-4-sq-mm-red",
@@ -56366,7 +56782,11 @@
    "Colour": "Red"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "4 sq mm, Red"
+  "variantLabel": "4 sq mm, Red",
+  "samplePhoto": {
+   "image": "/images/photos/N-b498f1abc5.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-4-sq-mm-black",
@@ -56397,7 +56817,11 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "4 sq mm, Black"
+  "variantLabel": "4 sq mm, Black",
+  "samplePhoto": {
+   "image": "/images/photos/N-b09cee9835.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-4-sq-mm-yellow",
@@ -56428,7 +56852,11 @@
    "Colour": "Yellow"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "4 sq mm, Yellow"
+  "variantLabel": "4 sq mm, Yellow",
+  "samplePhoto": {
+   "image": "/images/photos/N-db17290f0d.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-4-sq-mm-green",
@@ -56459,7 +56887,11 @@
    "Colour": "Green"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "4 sq mm, Green"
+  "variantLabel": "4 sq mm, Green",
+  "samplePhoto": {
+   "image": "/images/photos/N-5d4c818a60.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-6-sq-mm-red",
@@ -56490,7 +56922,11 @@
    "Colour": "Red"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "6 sq mm, Red"
+  "variantLabel": "6 sq mm, Red",
+  "samplePhoto": {
+   "image": "/images/photos/N-b498f1abc5.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-6-sq-mm-black",
@@ -56521,7 +56957,11 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "6 sq mm, Black"
+  "variantLabel": "6 sq mm, Black",
+  "samplePhoto": {
+   "image": "/images/photos/N-b09cee9835.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-6-sq-mm-blue",
@@ -56552,7 +56992,11 @@
    "Colour": "Blue"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "6 sq mm, Blue"
+  "variantLabel": "6 sq mm, Blue",
+  "samplePhoto": {
+   "image": "/images/photos/N-fe5f8eaf8f.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-6-sq-mm-yellow",
@@ -56583,7 +57027,11 @@
    "Colour": "Yellow"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "6 sq mm, Yellow"
+  "variantLabel": "6 sq mm, Yellow",
+  "samplePhoto": {
+   "image": "/images/photos/N-db17290f0d.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-havells-lifebeam-hffr-copper-wire-90-meter-6-sq-mm-green",
@@ -56614,7 +57062,11 @@
    "Colour": "Green"
   },
   "variantGroup": "hm-group-havells-lifebeam-hffr-copper-wire-90-meter-0-75-sq-mm-red",
-  "variantLabel": "6 sq mm, Green"
+  "variantLabel": "6 sq mm, Green",
+  "samplePhoto": {
+   "image": "/images/photos/N-5d4c818a60.webp",
+   "note": "This photo shows the 1.5 sq mm box."
+  }
  },
  {
   "id": "hm-mmt-gas-spring-lid-support-furniture-hydraulic-hinge-35-kg-300-mm",

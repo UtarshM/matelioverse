@@ -34,6 +34,8 @@ export interface Product {
   specs: Record<string, string>;
   /** The maker's drawing with the measurements */
   drawing?: string;
+  /** A second photo that shows another size, shade or type; the note says which */
+  samplePhoto?: { image: string; note: string };
   datasheetUrl?: string;
   tags?: string[];
   minOrderQty?: number;

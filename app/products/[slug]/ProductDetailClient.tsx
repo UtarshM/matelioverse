@@ -115,6 +115,16 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
           )}
         </div>
 
+        {product.samplePhoto && (
+          <figure className="pdp-drawing" style={{ margin: '16px 0 0', border: '1px solid #E2E8F0', borderRadius: 16, padding: 16, background: '#FFFFFF' }}>
+            <h2 style={{ fontSize: 15, fontWeight: 800, color: '#0F172A', margin: '0 0 10px' }}>Photo of a similar product</h2>
+            <img src={product.samplePhoto.image} alt={`Similar to ${product.name}`} loading="lazy" style={{ width: '100%', maxHeight: 280, objectFit: 'contain', display: 'block' }} />
+            <figcaption style={{ marginTop: 10, fontSize: 13, lineHeight: 1.45, color: '#475569' }}>
+              {product.samplePhoto.note} Please go by the product name and details when you order.
+            </figcaption>
+          </figure>
+        )}
+
         {product.drawing && (
           <div className="pdp-drawing" style={{ marginTop: 16, border: '1px solid #E2E8F0', borderRadius: 16, padding: 16 }}>
             <h2 style={{ fontSize: 15, fontWeight: 800, color: '#0F172A', margin: '0 0 10px' }}>Dimensions</h2>
