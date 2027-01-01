@@ -2,6 +2,8 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
+import { sendEnquiry } from '@/lib/sendEnquiry';
+import EnquiryError from '@/components/Shared/EnquiryError';
 
 export default function PartnerPage() {
   const [partnerMode, setPartnerMode] = useState<'dealer' | 'franchise'>('dealer');
@@ -9,6 +11,8 @@ export default function PartnerPage() {
   const [checkPincode, setCheckPincode] = useState<string>('382421');
   const [pincodeStatus, setPincodeStatus] = useState<string>('Available for Exclusive Allocation');
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [failure, setFailure] = useState<{ message: string; whatsapp: string } | null>(null);
 
   const [formData, setFormData] = useState({
     name: '',
@@ -44,9 +48,21 @@ export default function PartnerPage() {
     }
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    if (sending) return;
+    setSending(true);
+    setFailure(null);
+    const result = await sendEnquiry({
+      topic: 'Dealership application',
+      name: formData.name,
+      phone: formData.phone,
+      city: `${formData.city} ${formData.pincode}`,
+      notes: `Current business: ${formData.currentBusiness}`,
+    });
+    setSending(false);
+    if (result.ok === true) setSubmitted(true);
+    else if (result.ok === false) setFailure(result);
   };
 
   return (
@@ -306,10 +322,10 @@ export default function PartnerPage() {
             <div style={{ textAlign: 'center', padding: '32px 16px' }}>
               <span style={{ fontSize: 48, display: 'block', marginBottom: 12 }}>🤝</span>
               <h3 style={{ fontSize: 22, fontWeight: 900, color: '#0F172A', marginBottom: 8 }}>
-                Territory Application Logged!
+                Application Sent
               </h3>
               <p style={{ fontSize: 14, color: '#64748B', lineHeight: 1.5, marginBottom: 20 }}>
-                Thank you, <strong>{formData.name}</strong>. Our commercial director for Gujarat will reach out on <strong>+91 {formData.phone}</strong> with the territory feasibility and franchise kit for <strong>{formData.city} ({formData.pincode})</strong>.
+                Thank you, <strong>{formData.name}</strong>. Our team will call you on <strong>+91 {formData.phone}</strong> about a dealership in <strong>{formData.city} ({formData.pincode})</strong>.
               </p>
               <button
                 type="button"
@@ -352,7 +368,10 @@ export default function PartnerPage() {
                     <input
                       type="tel"
                       required
-                      placeholder="98249 XXXXX"
+                      pattern="[6-9][0-9]{9}"
+                      maxLength={10}
+                      title="10-digit mobile number"
+                      placeholder="10-digit number"
                       value={formData.phone}
                       onChange={(e) => setFormData({ ...formData, phone: e.target.value.replace(/\D/g, '') })}
                       style={{ width: '100%', border: '1.5px solid #CBD5E1', padding: '10px 14px', borderRadius: 10, fontSize: 13.5 }}
@@ -407,6 +426,7 @@ export default function PartnerPage() {
 
                 <button
                   type="submit"
+                  disabled={sending}
                   style={{
                     width: '100%',
                     height: 50,
@@ -420,8 +440,9 @@ export default function PartnerPage() {
                     boxShadow: '0 4px 14px rgba(249, 121, 56, 0.35)',
                   }}
                 >
-                  RESERVE TERRITORY DEALERSHIP →
+                  {sending ? 'SENDING…' : 'APPLY FOR DEALERSHIP →'}
                 </button>
+                {failure && <EnquiryError {...failure} />}
               </form>
             </>
           )}

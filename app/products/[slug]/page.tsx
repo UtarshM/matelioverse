@@ -7,6 +7,7 @@ import { departmentOf } from '@/lib/departments';
 import type { Product } from '@/types';
 import ProductCard from '@/components/Commerce/ProductCard';
 import ProductDetailClient from './ProductDetailClient';
+import { SITE_URL } from '@/lib/site';
 
 interface Props {
   params: {
@@ -80,7 +81,7 @@ export default function ProductDetailPage({ params }: Props) {
     sku: product.id,
     offers: {
       '@type': 'Offer',
-      url: `https://matelioverse.com/products/${product.slug}`,
+      url: `${SITE_URL}/products/${product.slug}`,
       priceCurrency: 'INR',
       price: product.sellingPrice,
       availability: product.inStock ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',

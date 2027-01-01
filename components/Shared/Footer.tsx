@@ -121,7 +121,7 @@ export default function Footer() {
           <div className="footer-legal-links">
             <Link href="/contact">Terms of Trade</Link>
             <span>·</span>
-            <Link href="/contact">Privacy Policy</Link>
+            <Link href="/privacy">Privacy Policy</Link>
             <span>·</span>
             <Link href="/contact">Shipping &amp; Delivery SLA</Link>
             <span>·</span>

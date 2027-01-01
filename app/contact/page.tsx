@@ -3,9 +3,13 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { HUBS } from '@/data/hubs';
+import { sendEnquiry } from '@/lib/sendEnquiry';
+import EnquiryError from '@/components/Shared/EnquiryError';
 
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [failure, setFailure] = useState<{ message: string; whatsapp: string } | null>(null);
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
@@ -14,9 +18,21 @@ export default function ContactPage() {
     message: '',
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    if (sending) return;
+    setSending(true);
+    setFailure(null);
+    const result = await sendEnquiry({
+      topic: formData.subject,
+      name: formData.name,
+      phone: formData.phone,
+      email: formData.email,
+      notes: formData.message,
+    });
+    setSending(false);
+    if (result.ok === true) setSubmitted(true);
+    else if (result.ok === false) setFailure(result);
   };
 
   return (
@@ -100,7 +116,7 @@ export default function ContactPage() {
                   Message Sent Successfully!
                 </h3>
                 <p style={{ fontSize: 13.5, color: '#64748B', lineHeight: 1.5, marginBottom: 20 }}>
-                  Thank you, <strong>{formData.name}</strong>. Our site support team will get back to you within 2 hours.
+                  Thank you, <strong>{formData.name}</strong>. Our team will call or message you.
                 </p>
                 <button
                   type="button"
@@ -142,7 +158,8 @@ export default function ContactPage() {
                       <input
                         type="tel"
                         required
-                        pattern="[0-9]{10}"
+                        pattern="[6-9][0-9]{9}"
+                        title="10-digit mobile number"
                         placeholder="10-digit number"
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value.replace(/\D/g, '') })}
@@ -187,6 +204,7 @@ export default function ContactPage() {
                     <textarea
                       rows={4}
                       required
+                      minLength={5}
                       placeholder="Describe your site query, delivery timeline, or material questions..."
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
@@ -196,6 +214,7 @@ export default function ContactPage() {
 
                   <button
                     type="submit"
+                    disabled={sending}
                     style={{
                       width: '100%',
                       height: 48,
@@ -209,8 +228,9 @@ export default function ContactPage() {
                       boxShadow: '0 4px 14px rgba(249, 121, 56, 0.35)',
                     }}
                   >
-                    SEND MESSAGE →
+                    {sending ? 'SENDING…' : 'SEND MESSAGE →'}
                   </button>
+                  {failure && <EnquiryError {...failure} />}
                 </form>
               </>
             )}

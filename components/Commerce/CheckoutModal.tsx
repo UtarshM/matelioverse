@@ -313,6 +313,7 @@ export default function CheckoutModal() {
                   <input
                     type="text"
                     required
+                    minLength={10}
                     placeholder="Plot / Project Name, Street, Landmark"
                     value={formData.address}
                     onChange={(e) => setFormData({ ...formData, address: e.target.value })}

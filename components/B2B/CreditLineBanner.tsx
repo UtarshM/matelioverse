@@ -1,10 +1,14 @@
 'use client';
 
 import React, { useState } from 'react';
+import { sendEnquiry } from '@/lib/sendEnquiry';
+import EnquiryError from '@/components/Shared/EnquiryError';
 
 export default function CreditLineBanner() {
   const [isOpen, setIsOpen] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [failure, setFailure] = useState<{ message: string; whatsapp: string } | null>(null);
   const [creditForm, setCreditForm] = useState({
     businessName: '',
     gstin: '',
@@ -12,9 +16,21 @@ export default function CreditLineBanner() {
     phone: '',
   });
 
-  const handleApply = (e: React.FormEvent) => {
+  const handleApply = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    if (sending) return;
+    setSending(true);
+    setFailure(null);
+    const result = await sendEnquiry({
+      topic: 'Credit line application',
+      name: creditForm.businessName,
+      phone: creditForm.phone,
+      company: creditForm.businessName,
+      notes: `GSTIN: ${creditForm.gstin}, yearly turnover: ${creditForm.turnover}`,
+    });
+    setSending(false);
+    if (result.ok === true) setSubmitted(true);
+    else if (result.ok === false) setFailure(result);
   };
 
   return (
@@ -101,11 +117,10 @@ export default function CreditLineBanner() {
                 <div style={{ textAlign: 'center', padding: '24px 8px' }}>
                   <span style={{ fontSize: 44, display: 'block', marginBottom: 12 }}>🎉</span>
                   <h4 style={{ fontSize: 18, fontWeight: 800, color: '#0F172A', marginBottom: 6 }}>
-                    Application Initiated!
+                    Application Sent
                   </h4>
                   <p style={{ fontSize: 13, color: '#64748B', lineHeight: 1.5, marginBottom: 20 }}>
-                    Our B2B lending partner desk is verifying your GSTIN (<strong>{creditForm.gstin || '24AAACT1234A1Z1'}</strong>).
-                    We will send an instant sanction letter and credit code to <strong>+91 {creditForm.phone || '9824939888'}</strong> within 2 hours.
+                    Our team will check your details and call you on <strong>+91 {creditForm.phone}</strong>.
                   </p>
                   <button
                     type="button"
@@ -180,7 +195,8 @@ export default function CreditLineBanner() {
                       <input
                         type="tel"
                         required
-                        pattern="[0-9]{10}"
+                        pattern="[6-9][0-9]{9}"
+                        title="10-digit mobile number"
                         placeholder="10-digit number"
                         value={creditForm.phone}
                         onChange={(e) => setCreditForm({ ...creditForm, phone: e.target.value.replace(/\D/g, '') })}
@@ -192,6 +208,7 @@ export default function CreditLineBanner() {
 
                   <button
                     type="submit"
+                    disabled={sending}
                     style={{
                       width: '100%',
                       height: 48,
@@ -205,8 +222,9 @@ export default function CreditLineBanner() {
                       boxShadow: '0 4px 14px rgba(249, 121, 56, 0.3)',
                     }}
                   >
-                    SUBMIT FOR 10-MIN APPROVAL →
+                    {sending ? 'SENDING…' : 'SEND APPLICATION →'}
                   </button>
+                  {failure && <EnquiryError {...failure} />}
                 </form>
               )}
             </div>

@@ -15,6 +15,7 @@ export async function POST(request: Request) {
     const city = cleanText(body?.city, 60);
     const projectName = cleanText(body?.projectName, 120);
     const notes = cleanText(body?.notes, 2000);
+    const topic = cleanText(body?.topic, 80) || 'BOQ quote request';
     const items = (Array.isArray(body?.items) ? body.items.slice(0, 100) : [])
       .map((i: any) => ({
         material: cleanText(i?.material ?? i?.name, 160),
@@ -45,13 +46,13 @@ export async function POST(request: Request) {
     await sendMail({
       to: mailConfig().salesTo,
       replyTo: email || undefined,
-      subject: `BOQ quote request ${quoteId} – ${projectName || company || name}`,
-      html: `<h2>Quote request ${quoteId}</h2>
+      subject: `${topic} ${quoteId} – ${projectName || company || name}`,
+      html: `<h2>${escapeHtml(topic)} ${quoteId}</h2>
         <p><b>${escapeHtml(name)}</b> · +91 ${escapeHtml(phone)}${email ? ` · ${escapeHtml(email)}` : ''}<br>
         ${escapeHtml(company)} ${city ? `· ${escapeHtml(city)}` : ''}<br>Project: ${escapeHtml(projectName || '-')}</p>
         ${items.length ? `<table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse"><tr><th>Material</th><th>Quantity</th></tr>${rowsHtml}</table>` : ''}
         ${notes ? `<p><b>Notes:</b><br>${escapeHtml(notes).replace(/\n/g, '<br>')}</p>` : ''}`,
-      text: `Quote request ${quoteId}\n${name} +91 ${phone} ${email}\n${company} ${city}\nProject: ${projectName}\n\n${rowsText}\n\nNotes: ${notes}`,
+      text: `${topic} ${quoteId}\n${name} +91 ${phone} ${email}\n${company} ${city}\nProject: ${projectName}\n\n${rowsText}\n\nNotes: ${notes}`,
     });
 
     return NextResponse.json({ success: true, quoteId });

@@ -4,9 +4,10 @@ import { LocationProvider } from '@/context/LocationContext';
 import { CartProvider } from '@/context/CartContext';
 import { AuthProvider } from '@/context/AuthContext';
 import ClientShell from '@/components/Shared/ClientShell';
+import { SITE_URL } from '@/lib/site';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://matelioverse.com'),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: 'Matelioverse — India’s Smartest Building Materials & Quick-Commerce Platform',
     template: '%s | Matelioverse',
@@ -35,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_IN',
-    url: 'https://matelioverse.com',
+    url: SITE_URL,
     siteName: 'Matelioverse',
     title: 'Matelioverse — India’s Smartest Building Materials & Quick-Commerce Platform',
     description: 'Fast delivery on construction materials with verified private labels: CemXtra, Tuffar TMT, EzyWall AAC, and TileTrendz.',
@@ -79,7 +80,7 @@ export default function RootLayout({
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'Matelioverse',
-    url: 'https://matelioverse.com',
+    url: SITE_URL,
     logo: 'https://qk.matelioverse.com/logo.png',
     description: "India's smartest quick-commerce building materials platform backed by BuilditIndia.",
     parentOrganization: {

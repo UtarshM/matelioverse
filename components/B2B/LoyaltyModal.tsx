@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import { SITE_URL } from '@/lib/site';
 
 interface LoyaltyModalProps {
   isOpen: boolean;
@@ -16,7 +17,7 @@ export default function LoyaltyModal({ isOpen, onClose }: LoyaltyModalProps) {
 
   const handleCopy = () => {
     navigator.clipboard.writeText(
-      `Use code ${referralCode} on Matelioverse for ₹1,000 off your building materials order: https://matelioverse.com?ref=${referralCode}`
+      `Use code ${referralCode} on Matelioverse for ₹1,000 off your building materials order: ${SITE_URL}?ref=${referralCode}`
     );
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
@@ -176,7 +177,7 @@ export default function LoyaltyModal({ isOpen, onClose }: LoyaltyModalProps) {
 
               {/* WhatsApp Share Button */}
               <a
-                href={`https://wa.me/?text=Hey!%20Order%20building%20materials%20and%20hardware%20in%2090%20mins%20on%20Matelioverse.%20Use%20my%20code%20${referralCode}%20to%20get%20%E2%82%B91,000%20instant%20cashback:%20https://matelioverse.com?ref=${referralCode}`}
+                href={`https://wa.me/?text=Hey!%20Order%20building%20materials%20and%20hardware%20in%2090%20mins%20on%20Matelioverse.%20Use%20my%20code%20${referralCode}%20to%20get%20%E2%82%B91,000%20instant%20cashback:%20${SITE_URL}?ref=${referralCode}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
