@@ -383,7 +383,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-ezee-spray.jpg",
+  "image": "/images/photos/N-28cb9ab88d.webp",
   "specs": {
    "Brand": "Fevicol",
    "Capacity": "383 g",
@@ -411,7 +411,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/B-sk-latexpower.jpg",
+  "image": "/images/photos/N-f611e02e64.webp",
   "specs": {
    "Chemical Weight": "20 kg",
    "Brand": "Sika",
@@ -1685,7 +1685,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-bondtite-hydra.jpg",
+  "image": "/images/photos/N-7b1b62e37d.webp",
   "specs": {
    "Brand": "Astral",
    "Capacity": "10 kg",
@@ -3567,7 +3567,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-bw-cement1.jpg",
+  "image": "/images/photos/N-07a789d68a.webp",
   "specs": {
    "Brand": "Birla White",
    "Type": "White Portland Cement",
@@ -3605,7 +3605,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-bw-cement1.jpg",
+  "image": "/images/photos/N-fbaaef555c.webp",
   "specs": {
    "Brand": "Birla White",
    "Type": "White Portland Cement",
@@ -4756,7 +4756,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-probond.jpg",
+  "image": "/images/photos/N-4d84d7244c.webp",
   "specs": {
    "Brand": "Fevicol",
    "Base": "Water based",
@@ -4765,7 +4765,8 @@
    "Pack of": "500 gm"
   },
   "variantGroup": "hm-group-fevicol-probond-special-adhesive-for-pvc-sheets-tapes-1kg",
-  "variantLabel": "500 gm"
+  "variantLabel": "500 gm",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-probond-special-adhesive-for-pvc-sheets-tapes-1-kg",
@@ -4788,7 +4789,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-probond.jpg",
+  "image": "/images/photos/N-4d84d7244c.webp",
   "specs": {
    "Brand": "Fevicol",
    "Base": "Water based",
@@ -4798,7 +4799,8 @@
    "Pack sizes": "500 g, 1 kg, 5 kg"
   },
   "variantGroup": "hm-group-fevicol-probond-special-adhesive-for-pvc-sheets-tapes-1kg",
-  "variantLabel": "1 kg"
+  "variantLabel": "1 kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-probond-special-adhesive-for-pvc-sheets-tapes-5-kg",
@@ -4821,7 +4823,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-probond.jpg",
+  "image": "/images/photos/N-8ebf3610a4.webp",
   "specs": {
    "Brand": "Fevicol",
    "Base": "Water based",
@@ -4853,7 +4855,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-probond.jpg",
+  "image": "/images/photos/N-027b528cf4.webp",
   "specs": {
    "Brand": "Fevicol",
    "Base": "Water based",
@@ -4862,7 +4864,8 @@
    "Pack of": "10 kg"
   },
   "variantGroup": "hm-group-fevicol-probond-special-adhesive-for-pvc-sheets-tapes-1kg",
-  "variantLabel": "10 kg"
+  "variantLabel": "10 kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-probond-special-adhesive-for-pvc-sheets-tapes-20-kg",
@@ -4885,7 +4888,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-probond.jpg",
+  "image": "/images/photos/N-027b528cf4.webp",
   "specs": {
    "Brand": "Fevicol",
    "Base": "Water based",
@@ -4894,7 +4897,8 @@
    "Pack of": "20 kg"
   },
   "variantGroup": "hm-group-fevicol-probond-special-adhesive-for-pvc-sheets-tapes-1kg",
-  "variantLabel": "20 kg"
+  "variantLabel": "20 kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-dr-fixit-301-pidicrete-urp-bonding-agent-1-kg",
@@ -6143,14 +6147,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-euro-w2.jpg",
+  "image": "/images/photos/N-292a34d922.webp",
   "specs": {
    "Brand": "Euro",
    "Pack of": "5 kg",
    "Pack sizes": "500 g; 1, 2, 5, 10, 20, 30, 50, 60 kg"
   },
   "variantGroup": "hm-group-euro-wp-2-in-1-water-proof-fast-drying-wood-adhesive-5-kg",
-  "variantLabel": "5 kg"
+  "variantLabel": "5 kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-euro-wp-2-in-1-water-proof-fast-drying-wood-adhesive-10-kg",
@@ -6758,12 +6763,13 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-taparia-claw.jpg",
+  "image": "/images/photos/N-a25b700ad2.webp",
   "specs": {
    "Brand": "Taparia",
    "Hand Tools Size": "450 gm",
    "Weight": "450 gm"
-  }
+  },
+  "imageIsIllustration": true
  },
  {
   "id": "hm-philips-ultra-glow-led-downlight-22-w",
@@ -7943,14 +7949,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-taparia-claw.jpg",
+  "image": "/images/photos/N-a25b700ad2.webp",
   "specs": {
    "Brand": "Taparia",
    "Hand Tools Size": "340 gm",
    "Weight": "340 gm"
   },
   "variantGroup": "hm-group-taparia-ch-340-claw-hammer-with-handle-340-gm",
-  "variantLabel": "340 gm"
+  "variantLabel": "340 gm",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-taparia-ch-340-claw-hammer-with-handle-450-gm",
@@ -7973,14 +7980,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-taparia-claw.jpg",
+  "image": "/images/photos/N-a25b700ad2.webp",
   "specs": {
    "Brand": "Taparia",
    "Hand Tools Size": "450 gm",
    "Weight": "450 gm"
   },
   "variantGroup": "hm-group-taparia-ch-340-claw-hammer-with-handle-340-gm",
-  "variantLabel": "450 gm"
+  "variantLabel": "450 gm",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-philips-led-strip-light-driver-60w-5a",
@@ -8475,14 +8483,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-euro-u2.jpg",
+  "image": "/images/photos/N-5d46b0aa8c.webp",
   "specs": {
    "Brand": "Euro",
    "Pack Size": "1kg",
    "Type": "Synthetic wood adhesive"
   },
   "variantGroup": "hm-group-euro-ultra-5-in-1-multipurpose-synthetic-wood-adhesive-5kg",
-  "variantLabel": "1kg"
+  "variantLabel": "1kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-euro-ultra-5-in-1-multipurpose-synthetic-wood-adhesive-2kg",
@@ -8505,14 +8514,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-euro-u2.jpg",
+  "image": "/images/photos/N-5d46b0aa8c.webp",
   "specs": {
    "Brand": "Euro",
    "Pack Size": "2kg",
    "Type": "Synthetic wood adhesive"
   },
   "variantGroup": "hm-group-euro-ultra-5-in-1-multipurpose-synthetic-wood-adhesive-5kg",
-  "variantLabel": "2kg"
+  "variantLabel": "2kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-euro-ultra-5-in-1-multipurpose-synthetic-wood-adhesive-5kg",
@@ -9422,7 +9432,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-marinekoat.jpg",
+  "image": "/images/photos/N-868aedc715.webp",
   "specs": {
    "Brand": "Fevicol",
    "Pack of": "1 Ltr",
@@ -10373,7 +10383,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-primer-st.jpg",
+  "image": "/images/photos/N-039f7a95c9.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "20 ltr",
@@ -11165,7 +11175,8 @@
    "Surface Dry Time": "30 minutes"
   },
   "variantGroup": "hm-group-asian-paints-apcolite-premium-emulsion-interior-wall-paints-plastic-paint-1-ltr",
-  "variantLabel": "1 ltr"
+  "variantLabel": "1 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-asian-paints-apcolite-premium-emulsion-interior-wall-paints-plastic-paint-4-ltr",
@@ -11200,7 +11211,8 @@
    "Surface Dry Time": "30 minutes"
   },
   "variantGroup": "hm-group-asian-paints-apcolite-premium-emulsion-interior-wall-paints-plastic-paint-1-ltr",
-  "variantLabel": "4 ltr"
+  "variantLabel": "4 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-asian-paints-apcolite-premium-emulsion-interior-wall-paints-plastic-paint-10-ltr",
@@ -11249,7 +11261,8 @@
    "Surface Dry Time": "30 minutes"
   },
   "variantGroup": "hm-group-asian-paints-apcolite-premium-emulsion-interior-wall-paints-plastic-paint-1-ltr",
-  "variantLabel": "10 ltr"
+  "variantLabel": "10 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-asian-paints-apcolite-premium-emulsion-interior-wall-paints-plastic-paint-20-ltr",
@@ -11298,7 +11311,8 @@
    "Surface Dry Time": "30 minutes"
   },
   "variantGroup": "hm-group-asian-paints-apcolite-premium-emulsion-interior-wall-paints-plastic-paint-1-ltr",
-  "variantLabel": "20 ltr"
+  "variantLabel": "20 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-stardust-premium-type-3-c2te-tile-adhesive-40-kg-type-3-c2te",
@@ -11350,7 +11364,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-bondtite-deluxe.jpg",
+  "image": "/images/photos/N-81b1713503.webp",
   "specs": {
    "Brand": "Astral",
    "Capacity": "2 kg",
@@ -12555,14 +12569,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-sh.jpg",
+  "image": "/images/photos/N-2f893875b9.webp",
   "specs": {
    "Brand": "Fevicol",
    "Pack of": "1 kg",
    "Type": "Synthetic resin adhesive"
   },
   "variantGroup": "hm-group-fevicol-sh-synthetic-resin-woodworking-adhesive-1-kg",
-  "variantLabel": "1 kg"
+  "variantLabel": "1 kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-sh-synthetic-resin-woodworking-adhesive-2-kg",
@@ -12585,14 +12600,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-sh.jpg",
+  "image": "/images/photos/N-2f893875b9.webp",
   "specs": {
    "Brand": "Fevicol",
    "Pack of": "2 kg",
    "Type": "Synthetic resin adhesive"
   },
   "variantGroup": "hm-group-fevicol-sh-synthetic-resin-woodworking-adhesive-1-kg",
-  "variantLabel": "2 kg"
+  "variantLabel": "2 kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-sh-synthetic-resin-woodworking-adhesive-5-kg",
@@ -12615,14 +12631,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-sh.jpg",
+  "image": "/images/photos/N-a13cd0d4e5.webp",
   "specs": {
    "Brand": "Fevicol",
    "Pack of": "5 kg",
    "Type": "Synthetic resin adhesive"
   },
   "variantGroup": "hm-group-fevicol-sh-synthetic-resin-woodworking-adhesive-1-kg",
-  "variantLabel": "5 kg"
+  "variantLabel": "5 kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-sh-synthetic-resin-woodworking-adhesive-10-kg",
@@ -12645,14 +12662,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-sh.jpg",
+  "image": "/images/photos/N-a13cd0d4e5.webp",
   "specs": {
    "Brand": "Fevicol",
    "Pack of": "10 kg",
    "Type": "Synthetic resin adhesive"
   },
   "variantGroup": "hm-group-fevicol-sh-synthetic-resin-woodworking-adhesive-1-kg",
-  "variantLabel": "10 kg"
+  "variantLabel": "10 kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-sh-synthetic-resin-woodworking-adhesive-20-kg",
@@ -12675,7 +12693,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-sh.jpg",
+  "image": "/images/photos/N-7c90808397.webp",
   "specs": {
    "Brand": "Fevicol",
    "Pack of": "20 kg",
@@ -12705,7 +12723,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-sh.jpg",
+  "image": "/images/photos/N-b10280c41a.webp",
   "specs": {
    "Brand": "Fevicol",
    "Pack of": "50 kg",
@@ -13392,7 +13410,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/B-jkl-platinum.jpg",
+  "image": "/images/photos/N-e51a06abfa.webp",
   "specs": {
    "Brand": "JK Lakshmi",
    "Type": "Portland Pozzolana Cement (PPC)",
@@ -13676,7 +13694,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/F-tesa-hd-2-Front-View.jpg",
+  "image": "/images/photos/N-9cfd41ba41.webp",
   "specs": {
    "Brand": "Action TESA",
    "Type": "HDHMR (High Density High Moisture Resistant), plain",
@@ -13807,7 +13825,8 @@
    "Surface Dry Time": "30 minutes"
   },
   "variantGroup": "hm-group-asian-paints-tractor-emulsion-shyne-interior-wall-paints-4-ltr",
-  "variantLabel": "10 ltr"
+  "variantLabel": "10 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-asian-paints-tractor-emulsion-shyne-interior-wall-paints-20-ltr",
@@ -13856,7 +13875,8 @@
    "Surface Dry Time": "30 minutes"
   },
   "variantGroup": "hm-group-asian-paints-tractor-emulsion-shyne-interior-wall-paints-4-ltr",
-  "variantLabel": "20 ltr"
+  "variantLabel": "20 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ultratech-tilefixo-aqua-marine-vt-tile-adhesive-grey-20-kg",
@@ -13907,14 +13927,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-euro-x2.jpg",
+  "image": "/images/photos/N-32fec6691b.webp",
   "specs": {
    "Brand": "Euro",
    "Pack of": "5 kg",
    "Pack sizes": "500 g; 1, 2, 5, 10, 20, 30, 50, 60 kg"
   },
   "variantGroup": "hm-group-euro-xtra-anti-termite-synthetic-wood-adhesive-5-kg",
-  "variantLabel": "5 kg"
+  "variantLabel": "5 kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-euro-xtra-anti-termite-synthetic-wood-adhesive-10-kg",
@@ -14156,14 +14177,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/F-qera-pvc-connection-pipe.jpg",
+  "image": "/images/photos/N-3400e85f70.webp",
   "specs": {
    "Brand": "Qera",
    "Size": "18 Inch",
    "Material": "PVC"
   },
   "variantGroup": "hm-group-eg-qera-pvc-connection-pipe-18-inch",
-  "variantLabel": "18 Inch"
+  "variantLabel": "18 Inch",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-qera-pvc-connection-pipe-24-inch",
@@ -14186,14 +14208,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/F-qera-pvc-connection-pipe.jpg",
+  "image": "/images/photos/N-3400e85f70.webp",
   "specs": {
    "Brand": "Qera",
    "Size": "24 Inch",
    "Material": "PVC"
   },
   "variantGroup": "hm-group-eg-qera-pvc-connection-pipe-18-inch",
-  "variantLabel": "24 Inch"
+  "variantLabel": "24 Inch",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-astral-aquarius-upvc-ball-valve-long-handle-schedule-40-1-2",
@@ -16173,7 +16196,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/G-7197c13d9a.jpg",
+  "image": "/images/photos/N-d79e44b822.webp",
   "specs": {
    "Brand": "ReflectoSafe",
    "Colour": "Green",
@@ -17014,7 +17037,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-freemans-tct.jpg",
+  "image": "/images/photos/N-b3bacd2ac8.webp",
   "specs": {
    "Brand": "Freemans",
    "Model": "Freemans - TCT740",
@@ -18311,7 +18334,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-freemans-gw.jpg",
+  "image": "/images/photos/N-4270262aef.webp",
   "specs": {
    "Brand": "Freemans",
    "Model": "Freemans - GW100",
@@ -18488,7 +18511,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-blind-1.jpg",
+  "image": "/images/photos/N-cee97573cb.webp",
   "specs": {
    "Brand": "Ebco",
    "Model Type": "HBC1",
@@ -18522,14 +18545,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-wood-primer.jpg",
+  "image": "/images/photos/N-1918efd931.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "500 ml",
    "Colour": "White"
   },
   "variantGroup": "hm-group-asian-paints-trucare-white-wood-primer-4-ltr",
-  "variantLabel": "500 ml"
+  "variantLabel": "500 ml",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-asian-paints-trucare-white-wood-primer-1-ltr",
@@ -18552,14 +18576,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-wood-primer.jpg",
+  "image": "/images/photos/N-1918efd931.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "1 Ltr",
    "Colour": "White"
   },
   "variantGroup": "hm-group-asian-paints-trucare-white-wood-primer-4-ltr",
-  "variantLabel": "1 ltr"
+  "variantLabel": "1 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-asian-paints-trucare-white-wood-primer-4-ltr",
@@ -18582,7 +18607,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-wood-primer.jpg",
+  "image": "/images/photos/N-0374167246.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "4 Ltr",
@@ -18613,14 +18638,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-wood-primer.jpg",
+  "image": "/images/photos/N-58330834f5.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "10 Ltr",
    "Colour": "White"
   },
   "variantGroup": "hm-group-asian-paints-trucare-white-wood-primer-4-ltr",
-  "variantLabel": "10 ltr"
+  "variantLabel": "10 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-asian-paints-trucare-white-wood-primer-20-ltr",
@@ -18643,14 +18669,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-wood-primer.jpg",
+  "image": "/images/photos/N-58330834f5.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "20 Ltr",
    "Colour": "White"
   },
   "variantGroup": "hm-group-asian-paints-trucare-white-wood-primer-4-ltr",
-  "variantLabel": "20 ltr"
+  "variantLabel": "20 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-myk-laticrete-335-super-flex-tile-adhesive-20-kg-white",
@@ -18984,14 +19011,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-bondtite-aqua.jpg",
+  "image": "/images/photos/N-22bf46d2c9.webp",
   "specs": {
    "Brand": "Astral",
    "Capacity": "10 kg",
    "Shelf life": "18 months",
    "Base": "PVA emulsion",
    "Colour": "White"
-  }
+  },
+  "imageIsIllustration": true
  },
  {
   "id": "hm-safety-jacket-with-chain-green",
@@ -19041,7 +19069,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-zipco-door-spring.jpg",
+  "image": "/images/photos/N-e14c7335ed.webp",
   "specs": {
    "Brand": "Zipco",
    "Type": "Door return spring",
@@ -19360,7 +19388,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-putty.jpg",
+  "image": "/images/photos/N-86c51d99e7.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "1 Kg",
@@ -19733,7 +19761,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-fold-1.jpg",
+  "image": "/images/photos/N-56a083568e.webp",
   "specs": {
    "Brand": "Ebco",
    "Model Type": "HFD1",
@@ -19854,7 +19882,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-marine.jpg",
+  "image": "/images/photos/N-78cac4e240.webp",
   "specs": {
    "Brand": "Fevicol",
    "Manufacturer": "Pidilite Industries",
@@ -19867,7 +19895,8 @@
    "Pack of": "1 kg"
   },
   "variantGroup": "hm-group-fevicol-marine-waterproof-wood-adhesive-1-kg",
-  "variantLabel": "1 kg"
+  "variantLabel": "1 kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-marine-waterproof-wood-adhesive-2-kg",
@@ -19890,7 +19919,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-marine.jpg",
+  "image": "/images/photos/N-78cac4e240.webp",
   "specs": {
    "Brand": "Fevicol",
    "Manufacturer": "Pidilite Industries",
@@ -19903,7 +19932,8 @@
    "Pack of": "2 kg"
   },
   "variantGroup": "hm-group-fevicol-marine-waterproof-wood-adhesive-1-kg",
-  "variantLabel": "2 kg"
+  "variantLabel": "2 kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-marine-waterproof-wood-adhesive-5-kg",
@@ -19926,7 +19956,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-marine.jpg",
+  "image": "/images/photos/N-cd4b8ba578.webp",
   "specs": {
    "Brand": "Fevicol",
    "Manufacturer": "Pidilite Industries",
@@ -19939,7 +19969,8 @@
    "Pack of": "5 kg"
   },
   "variantGroup": "hm-group-fevicol-marine-waterproof-wood-adhesive-1-kg",
-  "variantLabel": "5 kg"
+  "variantLabel": "5 kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-marine-waterproof-wood-adhesive-10-kg",
@@ -19962,7 +19993,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-marine.jpg",
+  "image": "/images/photos/N-cd4b8ba578.webp",
   "specs": {
    "Brand": "Fevicol",
    "Manufacturer": "Pidilite Industries",
@@ -19975,7 +20006,8 @@
    "Pack of": "10 kg"
   },
   "variantGroup": "hm-group-fevicol-marine-waterproof-wood-adhesive-1-kg",
-  "variantLabel": "10 kg"
+  "variantLabel": "10 kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-marine-waterproof-wood-adhesive-20-kg",
@@ -19998,7 +20030,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-marine.jpg",
+  "image": "/images/photos/N-f01a3c4b5d.webp",
   "specs": {
    "Brand": "Fevicol",
    "Manufacturer": "Pidilite Industries",
@@ -20034,7 +20066,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-marine.jpg",
+  "image": "/images/photos/N-6fd218a3b7.webp",
   "specs": {
    "Brand": "Fevicol",
    "Manufacturer": "Pidilite Industries",
@@ -20047,7 +20079,8 @@
    "Pack of": "50 kg"
   },
   "variantGroup": "hm-group-fevicol-marine-waterproof-wood-adhesive-1-kg",
-  "variantLabel": "50 kg"
+  "variantLabel": "50 kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-marine-waterproof-wood-adhesive-60-kg",
@@ -20070,7 +20103,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-marine.jpg",
+  "image": "/images/photos/N-6fd218a3b7.webp",
   "specs": {
    "Brand": "Fevicol",
    "Manufacturer": "Pidilite Industries",
@@ -20083,7 +20116,8 @@
    "Pack of": "60 kg"
   },
   "variantGroup": "hm-group-fevicol-marine-waterproof-wood-adhesive-1-kg",
-  "variantLabel": "60 kg"
+  "variantLabel": "60 kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-astral-resitape-butyl-waterproof-sealing-tape-100-mm-x-5-meter",
@@ -20356,7 +20390,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-sm3d-1.jpg",
+  "image": "/images/photos/N-b19bbd234f.webp",
   "specs": {
    "Brand": "Ebco",
    "Model Type": "HSM1",
@@ -20537,7 +20571,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/B-myk-190.jpg",
+  "image": "/images/photos/N-71b6d78f8c.webp",
   "specs": {
    "Brand": "MYK Laticrete",
    "Weight": "5 Ltr",
@@ -20594,7 +20628,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/B-ut-wp200b.jpg",
+  "image": "/images/photos/N-6c6d8ae095.webp",
   "specs": {
    "Brand": "UltraTech",
    "Capacity": "200 ml",
@@ -20602,7 +20636,8 @@
    "Use": "Concrete, plaster and mortar"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-wp-200-integral-waterproofing-liquid-5-ltr",
-  "variantLabel": "200 ml"
+  "variantLabel": "200 ml",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ultratech-weather-pro-wp-200-integral-waterproofing-liquid-1-ltr",
@@ -20625,7 +20660,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/B-ut-wp200b.jpg",
+  "image": "/images/photos/N-d1d77d3550.webp",
   "specs": {
    "Brand": "UltraTech",
    "Capacity": "1 Ltr",
@@ -20633,7 +20668,8 @@
    "Use": "Concrete, plaster and mortar"
   },
   "variantGroup": "hm-group-ultratech-weather-pro-wp-200-integral-waterproofing-liquid-5-ltr",
-  "variantLabel": "1 ltr"
+  "variantLabel": "1 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ultratech-weather-pro-wp-200-integral-waterproofing-liquid-5-ltr",
@@ -21178,7 +21214,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-heatx.jpg",
+  "image": "/images/photos/N-b3ac787277.webp",
   "specs": {
    "Brand": "Fevicol",
    "Pack of": "500 ml",
@@ -21187,7 +21223,8 @@
    "Coverage": "2 sheets per litre"
   },
   "variantGroup": "hm-group-fevicol-heatx-heatproof-adhesive-500-ml",
-  "variantLabel": "500 ml"
+  "variantLabel": "500 ml",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-heatx-heatproof-adhesive-1-ltr",
@@ -21210,7 +21247,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-heatx.jpg",
+  "image": "/images/photos/N-b3ac787277.webp",
   "specs": {
    "Brand": "Fevicol",
    "Pack of": "1 Ltr",
@@ -21220,7 +21257,8 @@
    "Coverage": "2 sheets per litre"
   },
   "variantGroup": "hm-group-fevicol-heatx-heatproof-adhesive-500-ml",
-  "variantLabel": "1 ltr"
+  "variantLabel": "1 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-heatx-heatproof-adhesive-2-ltr",
@@ -21243,7 +21281,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-heatx.jpg",
+  "image": "/images/photos/N-5a1659d8e0.webp",
   "specs": {
    "Brand": "Fevicol",
    "Pack of": "2 Ltr",
@@ -21253,7 +21291,8 @@
    "Coverage": "2 sheets per litre"
   },
   "variantGroup": "hm-group-fevicol-heatx-heatproof-adhesive-500-ml",
-  "variantLabel": "2 ltr"
+  "variantLabel": "2 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-fevicol-heatx-heatproof-adhesive-5-ltr",
@@ -21276,7 +21315,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-fevicol-heatx.jpg",
+  "image": "/images/photos/N-5a1659d8e0.webp",
   "specs": {
    "Brand": "Fevicol",
    "Pack of": "5 Ltr",
@@ -21288,7 +21327,8 @@
    "Coverage": "2 sheets per litre"
   },
   "variantGroup": "hm-group-fevicol-heatx-heatproof-adhesive-500-ml",
-  "variantLabel": "5 ltr"
+  "variantLabel": "5 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ultratech-seal-dry-5-plus-1-kg",
@@ -22271,7 +22311,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/F-qera-candy-bib-cock.jpg",
+  "image": "/images/photos/N-1932543f39.webp",
   "specs": {
    "Brand": "Qera",
    "Packing": "1 piece per box",
@@ -22279,7 +22319,8 @@
    "Mount Type": "Wall mounted",
    "Connection": "Threaded",
    "Type": "Short bib cock"
-  }
+  },
+  "imageIsIllustration": true
  },
  {
   "id": "hm-bosch-metal-grinding-wheel-4-inch",
@@ -22567,7 +22608,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-sparc-enamel.jpg",
+  "image": "/images/photos/N-94a452088f.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "10 ltr",
@@ -23085,7 +23126,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/F-qera-candy-long-body-bib-cock.jpg",
+  "image": "/images/photos/N-5e493cdef5.webp",
   "specs": {
    "Brand": "Qera",
    "Packing": "1 piece per box",
@@ -23093,7 +23134,8 @@
    "Mount Type": "Wall mounted",
    "Connection": "Threaded",
    "Type": "Long bib cock"
-  }
+  },
+  "imageIsIllustration": true
  },
  {
   "id": "hm-bosch-metal-cutting-wheel-4-inch",
@@ -23375,7 +23417,8 @@
    "Shelf life": "3 years"
   },
   "variantGroup": "hm-group-asian-paints-apcolite-premiuma-gloss-enamel-wood-metal-paints-0-5-ltr",
-  "variantLabel": "1 ltr"
+  "variantLabel": "1 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-asian-paints-apcolite-premium-gloss-enamel-wood-metal-paints-4-ltr",
@@ -23407,7 +23450,8 @@
    "Shelf life": "3 years"
   },
   "variantGroup": "hm-group-asian-paints-apcolite-premiuma-gloss-enamel-wood-metal-paints-0-5-ltr",
-  "variantLabel": "4 ltr"
+  "variantLabel": "4 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-asian-paints-apcolite-premium-gloss-enamel-wood-metal-paints-20-ltr",
@@ -24327,7 +24371,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifesure-red.jpg",
+  "image": "/images/photos/N-c8cc60c0ee.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -24368,7 +24412,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifesure-black.jpg",
+  "image": "/images/photos/N-cd6fcf5c6d.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -24409,7 +24453,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifesure-blue.jpg",
+  "image": "/images/photos/N-4e695978a9.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -24450,7 +24494,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifesure-yellow.jpg",
+  "image": "/images/photos/N-7e5a7352e9.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -24491,7 +24535,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifesure-green.jpg",
+  "image": "/images/photos/N-c9fa606d68.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -25317,13 +25361,14 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-bondtite-fast-clear.jpg",
+  "image": "/images/photos/N-d50a151458.webp",
   "specs": {
    "Brand": "Astral",
    "Packaging": "90 gm",
    "Clamping time": "20 minutes",
    "Full strength": "4 hours"
-  }
+  },
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ultratech-bathroom-waterproofing-kit-15-kg",
@@ -25598,7 +25643,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/F-qera-candy-angle-cock.jpg",
+  "image": "/images/photos/N-dbdcd82638.webp",
   "specs": {
    "Brand": "Qera",
    "Packing": "1 piece per box",
@@ -25606,7 +25651,8 @@
    "Mount Type": "Wall mounted",
    "Connection": "Threaded",
    "Type": "Angle cock"
-  }
+  },
+  "imageIsIllustration": true
  },
  {
   "id": "hm-gi-jasti-khila-2-5-kg-1-5-inch",
@@ -25757,7 +25803,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-polycab-frlsh-red.jpg",
+  "image": "/images/photos/N-a818be6a42.webp",
   "specs": {
    "Brand": "Polycab",
    "Type": "FR-LSH PVC insulated single core wire",
@@ -34936,7 +34982,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-apex-advanced.jpg",
+  "image": "/images/photos/N-8085a0d914.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "1 Ltr",
@@ -34948,7 +34994,8 @@
    "Warranty": "6 years performance"
   },
   "variantGroup": "hm-group-asian-paints-apex-advanced-dust-proof-exterior-wall-paints-1-ltr",
-  "variantLabel": "1 ltr"
+  "variantLabel": "1 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-asian-paints-apex-advanced-dust-proof-exterior-wall-paints-4-ltr",
@@ -34971,7 +35018,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-apex-advanced.jpg",
+  "image": "/images/photos/N-8085a0d914.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "4 Ltr",
@@ -34983,7 +35030,8 @@
    "Warranty": "6 years performance"
   },
   "variantGroup": "hm-group-asian-paints-apex-advanced-dust-proof-exterior-wall-paints-1-ltr",
-  "variantLabel": "4 ltr"
+  "variantLabel": "4 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-asian-paints-apex-advanced-dust-proof-exterior-wall-paints-10-ltr",
@@ -35012,7 +35060,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-apex-advanced.jpg",
+  "image": "/images/photos/N-a54e42be40.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "10 Ltr",
@@ -35025,7 +35073,8 @@
    "Warranty": "6 years performance"
   },
   "variantGroup": "hm-group-asian-paints-apex-advanced-dust-proof-exterior-wall-paints-1-ltr",
-  "variantLabel": "10 ltr"
+  "variantLabel": "10 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-asian-paints-apex-advanced-dust-proof-exterior-wall-paints-20-ltr",
@@ -35054,7 +35103,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ap-apex-advanced.jpg",
+  "image": "/images/photos/N-a54e42be40.webp",
   "specs": {
    "Brand": "Asian Paints",
    "Capacity": "20 Ltr",
@@ -35067,7 +35116,8 @@
    "Warranty": "6 years performance"
   },
   "variantGroup": "hm-group-asian-paints-apex-advanced-dust-proof-exterior-wall-paints-1-ltr",
-  "variantLabel": "20 ltr"
+  "variantLabel": "20 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-roff-t05-vitrofix-ultra-tile-adhesive-20-kg-grey",
@@ -35253,7 +35303,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-sidelock-1.jpg",
+  "image": "/images/photos/N-d50be9c07a.webp",
   "specs": {
    "Brand": "Ebco",
    "Mount Type": "Side mount",
@@ -36898,7 +36948,8 @@
    "Shelf life": "5 years"
   },
   "variantGroup": "hm-group-asian-paints-ace-exterior-emulsion-wall-paints-1-ltr",
-  "variantLabel": "1 ltr"
+  "variantLabel": "1 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-asian-paints-ace-exterior-emulsion-wall-paints-4-ltr",
@@ -36935,7 +36986,8 @@
    "Shelf life": "5 years"
   },
   "variantGroup": "hm-group-asian-paints-ace-exterior-emulsion-wall-paints-1-ltr",
-  "variantLabel": "4 ltr"
+  "variantLabel": "4 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-asian-paints-ace-exterior-emulsion-wall-paints-10-ltr",
@@ -36986,7 +37038,8 @@
    "Shelf life": "5 years"
   },
   "variantGroup": "hm-group-asian-paints-ace-exterior-emulsion-wall-paints-1-ltr",
-  "variantLabel": "10 ltr"
+  "variantLabel": "10 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-asian-paints-ace-exterior-emulsion-wall-paints-20-ltr",
@@ -37037,7 +37090,8 @@
    "Shelf life": "5 years"
   },
   "variantGroup": "hm-group-asian-paints-ace-exterior-emulsion-wall-paints-1-ltr",
-  "variantLabel": "20 ltr"
+  "variantLabel": "20 ltr",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-weber-weberset-nova-plus-grey-tile-adhesive-40-kg",
@@ -37336,7 +37390,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-autolatch-1.jpg",
+  "image": "/images/photos/N-ef3cbab2c3.webp",
   "specs": {
    "Brand": "Ebco",
    "Type": "Automatic latch",
@@ -40156,7 +40210,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-bw-wallseal.jpg",
+  "image": "/images/photos/N-c50313c272.webp",
   "specs": {
    "Brand": "Birla White",
    "Weight": "30 kg",
@@ -40477,7 +40531,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-red.jpg",
+  "image": "/images/photos/N-e86a6aa78e.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -40485,7 +40539,8 @@
    "Colour": "Red"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "0.75 sq mm, Red"
+  "variantLabel": "0.75 sq mm, Red",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
@@ -40508,7 +40563,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-black.jpg",
+  "image": "/images/photos/N-6bd2e29a34.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -40516,7 +40571,8 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "0.75 sq mm, Black"
+  "variantLabel": "0.75 sq mm, Black",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-yellow",
@@ -40539,7 +40595,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-yellow.jpg",
+  "image": "/images/photos/N-3c7d2609eb.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -40547,7 +40603,8 @@
    "Colour": "Yellow"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "0.75 sq mm, Yellow"
+  "variantLabel": "0.75 sq mm, Yellow",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-blue",
@@ -40570,7 +40627,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-blue.jpg",
+  "image": "/images/photos/N-2820208fc4.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -40578,7 +40635,8 @@
    "Colour": "Blue"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "0.75 sq mm, Blue"
+  "variantLabel": "0.75 sq mm, Blue",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-green",
@@ -40601,7 +40659,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-green.jpg",
+  "image": "/images/photos/N-e8753e4189.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -40609,7 +40667,8 @@
    "Colour": "Green"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "0.75 sq mm, Green"
+  "variantLabel": "0.75 sq mm, Green",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-1-sq-mm-red",
@@ -40632,7 +40691,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-red.jpg",
+  "image": "/images/photos/N-e86a6aa78e.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -40640,7 +40699,8 @@
    "Colour": "Red"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "1 sq mm, Red"
+  "variantLabel": "1 sq mm, Red",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-1-sq-mm-black",
@@ -40663,7 +40723,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-black.jpg",
+  "image": "/images/photos/N-6bd2e29a34.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -40671,7 +40731,8 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "1 sq mm, Black"
+  "variantLabel": "1 sq mm, Black",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-1-sq-mm-yellow",
@@ -40694,7 +40755,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-yellow.jpg",
+  "image": "/images/photos/N-3c7d2609eb.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -40702,7 +40763,8 @@
    "Colour": "Yellow"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "1 sq mm, Yellow"
+  "variantLabel": "1 sq mm, Yellow",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-1-sq-mm-green",
@@ -40725,7 +40787,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-green.jpg",
+  "image": "/images/photos/N-e8753e4189.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -40733,7 +40795,8 @@
    "Colour": "Green"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "1 sq mm, Green"
+  "variantLabel": "1 sq mm, Green",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-1-sq-mm-blue",
@@ -40756,7 +40819,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-blue.jpg",
+  "image": "/images/photos/N-2820208fc4.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -40764,7 +40827,8 @@
    "Colour": "Blue"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "1 sq mm, Blue"
+  "variantLabel": "1 sq mm, Blue",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-1-5-sq-mm-black",
@@ -40787,7 +40851,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-black.jpg",
+  "image": "/images/photos/N-6bd2e29a34.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -40795,7 +40859,8 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "1.5 sq mm, Black"
+  "variantLabel": "1.5 sq mm, Black",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-1-5-sq-mm-red",
@@ -40818,7 +40883,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-red.jpg",
+  "image": "/images/photos/N-e86a6aa78e.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -40826,7 +40891,8 @@
    "Colour": "Red"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "1.5 sq mm, Red"
+  "variantLabel": "1.5 sq mm, Red",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-1-5-sq-mm-blue",
@@ -40849,7 +40915,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-blue.jpg",
+  "image": "/images/photos/N-2820208fc4.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -40857,7 +40923,8 @@
    "Colour": "Blue"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "1.5 sq mm, Blue"
+  "variantLabel": "1.5 sq mm, Blue",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-1-5-sq-mm-yellow",
@@ -40880,7 +40947,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-yellow.jpg",
+  "image": "/images/photos/N-3c7d2609eb.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -40888,7 +40955,8 @@
    "Colour": "Yellow"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "1.5 sq mm, Yellow"
+  "variantLabel": "1.5 sq mm, Yellow",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-1-5-sq-mm-green",
@@ -40911,7 +40979,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-green.jpg",
+  "image": "/images/photos/N-e8753e4189.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -40919,7 +40987,8 @@
    "Colour": "Green"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "1.5 sq mm, Green"
+  "variantLabel": "1.5 sq mm, Green",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-2-5-sq-mm-red",
@@ -40942,7 +41011,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-red.jpg",
+  "image": "/images/photos/N-e86a6aa78e.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -40950,7 +41019,8 @@
    "Colour": "Red"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "2.5 sq mm, Red"
+  "variantLabel": "2.5 sq mm, Red",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-2-5-sq-mm-black",
@@ -40973,7 +41043,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-black.jpg",
+  "image": "/images/photos/N-6bd2e29a34.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -40981,7 +41051,8 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "2.5 sq mm, Black"
+  "variantLabel": "2.5 sq mm, Black",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-2-5-sq-mm-blue",
@@ -41004,7 +41075,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-blue.jpg",
+  "image": "/images/photos/N-2820208fc4.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -41012,7 +41083,8 @@
    "Colour": "Blue"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "2.5 sq mm, Blue"
+  "variantLabel": "2.5 sq mm, Blue",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-2-5-sq-mm-yellow",
@@ -41035,7 +41107,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-yellow.jpg",
+  "image": "/images/photos/N-3c7d2609eb.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -41043,7 +41115,8 @@
    "Colour": "Yellow"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "2.5 sq mm, Yellow"
+  "variantLabel": "2.5 sq mm, Yellow",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-2-5-sq-mm-green",
@@ -41066,7 +41139,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-green.jpg",
+  "image": "/images/photos/N-e8753e4189.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -41074,7 +41147,8 @@
    "Colour": "Green"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "2.5 sq mm, Green"
+  "variantLabel": "2.5 sq mm, Green",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-4-sq-mm-red",
@@ -41097,7 +41171,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-red.jpg",
+  "image": "/images/photos/N-e86a6aa78e.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -41105,7 +41179,8 @@
    "Colour": "Red"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "4 sq mm, Red"
+  "variantLabel": "4 sq mm, Red",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-4-sq-mm-black",
@@ -41128,7 +41203,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-black.jpg",
+  "image": "/images/photos/N-6bd2e29a34.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -41136,7 +41211,8 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "4 sq mm, Black"
+  "variantLabel": "4 sq mm, Black",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-4-sq-mm-blue",
@@ -41159,7 +41235,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-blue.jpg",
+  "image": "/images/photos/N-2820208fc4.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -41167,7 +41243,8 @@
    "Colour": "Blue"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "4 sq mm, Blue"
+  "variantLabel": "4 sq mm, Blue",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-4-sq-mm-yellow",
@@ -41190,7 +41267,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-yellow.jpg",
+  "image": "/images/photos/N-3c7d2609eb.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -41198,7 +41275,8 @@
    "Colour": "Yellow"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "4 sq mm, Yellow"
+  "variantLabel": "4 sq mm, Yellow",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-4-sq-mm-green",
@@ -41221,7 +41299,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-green.jpg",
+  "image": "/images/photos/N-e8753e4189.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -41229,7 +41307,8 @@
    "Colour": "Green"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "4 sq mm, Green"
+  "variantLabel": "4 sq mm, Green",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-6-sq-mm-red",
@@ -41252,7 +41331,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-red.jpg",
+  "image": "/images/photos/N-e86a6aa78e.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -41260,7 +41339,8 @@
    "Colour": "Red"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "6 sq mm, Red"
+  "variantLabel": "6 sq mm, Red",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-6-sq-mm-black",
@@ -41283,7 +41363,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-black.jpg",
+  "image": "/images/photos/N-6bd2e29a34.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -41291,7 +41371,8 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "6 sq mm, Black"
+  "variantLabel": "6 sq mm, Black",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-6-sq-mm-blue",
@@ -41314,7 +41395,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-blue.jpg",
+  "image": "/images/photos/N-2820208fc4.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -41322,7 +41403,8 @@
    "Colour": "Blue"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "6 sq mm, Blue"
+  "variantLabel": "6 sq mm, Blue",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-6-sq-mm-green",
@@ -41345,7 +41427,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-green.jpg",
+  "image": "/images/photos/N-e8753e4189.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -41353,7 +41435,8 @@
    "Colour": "Green"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "6 sq mm, Green"
+  "variantLabel": "6 sq mm, Green",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-havells-life-line-fr-pvc-copper-wire-90-meter-6-sq-mm-yellow",
@@ -41376,7 +41459,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifelinefr-yellow.jpg",
+  "image": "/images/photos/N-3c7d2609eb.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -41384,7 +41467,8 @@
    "Colour": "Yellow"
   },
   "variantGroup": "hm-group-havells-life-line-fr-pvc-copper-wire-90-meter-0-75-sq-mm-black",
-  "variantLabel": "6 sq mm, Yellow"
+  "variantLabel": "6 sq mm, Yellow",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-hettich-ka-4732-35-kg-soft-close-telescopic-drawer-channel-zinc-finish-10-inch",
@@ -42279,7 +42363,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidesc-1.jpg",
+  "image": "/images/photos/N-97fc357146.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "300 mm",
@@ -42293,7 +42377,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-soft-close-drawer-slides-35kg-load-600mm-stds60-35",
-  "variantLabel": "300mm, STDS30-35"
+  "variantLabel": "300mm, STDS30-35",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-soft-close-drawer-slides-35kg-load-350mm-stds35-35",
@@ -42316,7 +42401,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidesc-1.jpg",
+  "image": "/images/photos/N-97fc357146.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "350 mm",
@@ -42330,7 +42415,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-soft-close-drawer-slides-35kg-load-600mm-stds60-35",
-  "variantLabel": "350mm, STDS35-35"
+  "variantLabel": "350mm, STDS35-35",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-soft-close-drawer-slides-35kg-load-400mm-stds40-35",
@@ -42353,7 +42439,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidesc-1.jpg",
+  "image": "/images/photos/N-97fc357146.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "400 mm",
@@ -42367,7 +42453,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-soft-close-drawer-slides-35kg-load-600mm-stds60-35",
-  "variantLabel": "400mm, STDS40-35"
+  "variantLabel": "400mm, STDS40-35",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-soft-close-drawer-slides-35kg-load-450mm-stds45-35",
@@ -42390,7 +42477,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidesc-1.jpg",
+  "image": "/images/photos/N-97fc357146.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "450 mm",
@@ -42404,7 +42491,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-soft-close-drawer-slides-35kg-load-600mm-stds60-35",
-  "variantLabel": "450mm, STDS45-35"
+  "variantLabel": "450mm, STDS45-35",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-soft-close-drawer-slides-35kg-load-500mm-stds50-35",
@@ -42427,7 +42515,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidesc-1.jpg",
+  "image": "/images/photos/N-97fc357146.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "500 mm",
@@ -42441,7 +42529,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-soft-close-drawer-slides-35kg-load-600mm-stds60-35",
-  "variantLabel": "500mm, STDS50-35"
+  "variantLabel": "500mm, STDS50-35",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-soft-close-drawer-slides-35kg-load-550mm-stds55-35",
@@ -42464,7 +42553,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidesc-1.jpg",
+  "image": "/images/photos/N-97fc357146.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "550 mm",
@@ -42478,7 +42567,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-soft-close-drawer-slides-35kg-load-600mm-stds60-35",
-  "variantLabel": "550mm, STDS55-35"
+  "variantLabel": "550mm, STDS55-35",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-soft-close-drawer-slides-35kg-load-600mm-stds60-35",
@@ -42501,7 +42591,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidesc-1.jpg",
+  "image": "/images/photos/N-97fc357146.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "600 mm",
@@ -42515,7 +42605,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-soft-close-drawer-slides-35kg-load-600mm-stds60-35",
-  "variantLabel": "600mm, STDS60-35"
+  "variantLabel": "600mm, STDS60-35",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-weber-weberset-flex-white-tile-adhesive-20-kg",
@@ -44947,7 +45038,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/F-qera-ultra-slim-shower-head.jpg",
+  "image": "/images/photos/N-2a89a9583e.webp",
   "specs": {
    "Brand": "Qera",
    "Size": "4 x 4 inch",
@@ -45790,7 +45881,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidei35-1.jpg",
+  "image": "/images/photos/N-e82f9d61ac.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "250 mm",
@@ -45803,7 +45894,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-drawer-slides-45kg-load-600mm-stds60-1-45",
-  "variantLabel": "250mm, STDS25-I-35, 35kg load"
+  "variantLabel": "250mm, STDS25-I-35, 35kg load",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-drawer-slides-45kg-load-250mm-stds25-i-45",
@@ -45826,7 +45918,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidei45-1.jpg",
+  "image": "/images/photos/N-e82f9d61ac.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "250 mm",
@@ -45839,7 +45931,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-drawer-slides-45kg-load-600mm-stds60-1-45",
-  "variantLabel": "250mm, STDS25-I-45, 45kg load"
+  "variantLabel": "250mm, STDS25-I-45, 45kg load",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-drawer-slides-35kg-load-300mm-stds30-i-35",
@@ -45862,7 +45955,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidei35-1.jpg",
+  "image": "/images/photos/N-e82f9d61ac.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "300 mm",
@@ -45875,7 +45968,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-drawer-slides-45kg-load-600mm-stds60-1-45",
-  "variantLabel": "300mm, STDS30-I-35, 35kg load"
+  "variantLabel": "300mm, STDS30-I-35, 35kg load",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-drawer-slides-45kg-load-300mm-stds30-i-45",
@@ -45898,7 +45992,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidei45-1.jpg",
+  "image": "/images/photos/N-e82f9d61ac.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "300 mm",
@@ -45911,7 +46005,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-drawer-slides-45kg-load-600mm-stds60-1-45",
-  "variantLabel": "300mm, STDS30-I-45, 45kg load"
+  "variantLabel": "300mm, STDS30-I-45, 45kg load",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-drawer-slides-35kg-load-350mm-stds35-i-35",
@@ -45934,7 +46029,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidei35-1.jpg",
+  "image": "/images/photos/N-e82f9d61ac.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "350 mm",
@@ -45947,7 +46042,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-drawer-slides-45kg-load-600mm-stds60-1-45",
-  "variantLabel": "350mm, STDS35-I-35, 35kg load"
+  "variantLabel": "350mm, STDS35-I-35, 35kg load",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-drawer-slides-45kg-load-350mm-stds35-i-45",
@@ -45970,7 +46066,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidei45-1.jpg",
+  "image": "/images/photos/N-e82f9d61ac.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "350 mm",
@@ -45983,7 +46079,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-drawer-slides-45kg-load-600mm-stds60-1-45",
-  "variantLabel": "350mm, STDS35-I-45, 45kg load"
+  "variantLabel": "350mm, STDS35-I-45, 45kg load",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-drawer-slides-35kg-load-400mm-stds40-i-35",
@@ -46006,7 +46103,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidei35-1.jpg",
+  "image": "/images/photos/N-e82f9d61ac.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "400 mm",
@@ -46019,7 +46116,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-drawer-slides-45kg-load-600mm-stds60-1-45",
-  "variantLabel": "400mm, STDS40-I-35, 35kg load"
+  "variantLabel": "400mm, STDS40-I-35, 35kg load",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-drawer-slides-45kg-load-400mm-stds40-i-45",
@@ -46042,7 +46140,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidei45-1.jpg",
+  "image": "/images/photos/N-e82f9d61ac.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "400 mm",
@@ -46055,7 +46153,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-drawer-slides-45kg-load-600mm-stds60-1-45",
-  "variantLabel": "400mm, STDS40-I-45, 45kg load"
+  "variantLabel": "400mm, STDS40-I-45, 45kg load",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-drawer-slides-35kg-load-450mm-stds45-i-35",
@@ -46078,7 +46177,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidei35-1.jpg",
+  "image": "/images/photos/N-e82f9d61ac.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "450 mm",
@@ -46091,7 +46190,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-drawer-slides-45kg-load-600mm-stds60-1-45",
-  "variantLabel": "450mm, STDS45-I-35, 35kg load"
+  "variantLabel": "450mm, STDS45-I-35, 35kg load",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-drawer-slides-45kg-load-450mm-stds45-i-45",
@@ -46114,7 +46214,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidei45-1.jpg",
+  "image": "/images/photos/N-e82f9d61ac.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "450 mm",
@@ -46127,7 +46227,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-drawer-slides-45kg-load-600mm-stds60-1-45",
-  "variantLabel": "450mm, STDS45-I-45, 45kg load"
+  "variantLabel": "450mm, STDS45-I-45, 45kg load",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-drawer-slides-35kg-load-500mm-stds50-i-35",
@@ -46150,7 +46251,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidei35-1.jpg",
+  "image": "/images/photos/N-e82f9d61ac.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "500 mm",
@@ -46163,7 +46264,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-drawer-slides-45kg-load-600mm-stds60-1-45",
-  "variantLabel": "500mm, STDS50-I-35, 35kg load"
+  "variantLabel": "500mm, STDS50-I-35, 35kg load",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-drawer-slides-45kg-load-500mm-stds50-i-45",
@@ -46186,7 +46288,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidei45-1.jpg",
+  "image": "/images/photos/N-e82f9d61ac.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "500 mm",
@@ -46199,7 +46301,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-drawer-slides-45kg-load-600mm-stds60-1-45",
-  "variantLabel": "500mm, STDS50-I-45, 45kg load"
+  "variantLabel": "500mm, STDS50-I-45, 45kg load",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-drawer-slides-35kg-load-550mm-stds55-i-35",
@@ -46222,7 +46325,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidei35-1.jpg",
+  "image": "/images/photos/N-e82f9d61ac.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "550 mm",
@@ -46235,7 +46338,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-drawer-slides-45kg-load-600mm-stds60-1-45",
-  "variantLabel": "550mm, STDS55-I-35, 35kg load"
+  "variantLabel": "550mm, STDS55-I-35, 35kg load",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-drawer-slides-45kg-load-550mm-stds55-i-45",
@@ -46258,7 +46362,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidei45-1.jpg",
+  "image": "/images/photos/N-e82f9d61ac.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "550 mm",
@@ -46271,7 +46375,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-drawer-slides-45kg-load-600mm-stds60-1-45",
-  "variantLabel": "550mm, STDS55-I-45, 45kg load"
+  "variantLabel": "550mm, STDS55-I-45, 45kg load",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-drawer-slides-35kg-load-600mm-stds60-i-35",
@@ -46294,7 +46399,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidei35-1.jpg",
+  "image": "/images/photos/N-e82f9d61ac.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "600 mm",
@@ -46307,7 +46412,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-drawer-slides-45kg-load-600mm-stds60-1-45",
-  "variantLabel": "600mm, STDS60-I-35, 35kg load"
+  "variantLabel": "600mm, STDS60-I-35, 35kg load",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sleek-telescopic-drawer-slides-45kg-load-600mm-stds60-i-45",
@@ -46330,7 +46436,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-slidei45-1.jpg",
+  "image": "/images/photos/N-e82f9d61ac.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "600 mm",
@@ -46343,7 +46449,8 @@
    "Drawer release": "Latch"
   },
   "variantGroup": "hm-group-ebco-sleek-telescopic-drawer-slides-45kg-load-600mm-stds60-1-45",
-  "variantLabel": "600mm, STDS60-I-45, 45kg load"
+  "variantLabel": "600mm, STDS60-I-45, 45kg load",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-sikaceram-125-easy-fix-tile-adhesive-40-kg",
@@ -46789,7 +46896,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/B-sk-155.jpg",
+  "image": "/images/photos/N-699c4b82ec.webp",
   "specs": {
    "Brand": "Sika",
    "Weight": "40 kg",
@@ -48367,7 +48474,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/B-myk-1776.jpg",
+  "image": "/images/photos/N-94be33e490.webp",
   "specs": {
    "Brand": "MYK Laticrete",
    "Weight": "400 ml",
@@ -48749,7 +48856,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-eco-1.jpg",
+  "image": "/images/photos/N-a1387ce2f2.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "300 mm",
@@ -48759,7 +48866,8 @@
    "Height adjustment": "0 to +3 mm"
   },
   "variantGroup": "hm-group-ebco-ecoglide-concealed-drawer-slide-cdseg40-400mm",
-  "variantLabel": "300mm, CDSEG30"
+  "variantLabel": "300mm, CDSEG30",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-ecoglide-concealed-drawer-slide-cdseg35-350mm",
@@ -48782,7 +48890,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-eco-1.jpg",
+  "image": "/images/photos/N-a1387ce2f2.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "350 mm",
@@ -48792,7 +48900,8 @@
    "Height adjustment": "0 to +3 mm"
   },
   "variantGroup": "hm-group-ebco-ecoglide-concealed-drawer-slide-cdseg40-400mm",
-  "variantLabel": "350mm, CDSEG35"
+  "variantLabel": "350mm, CDSEG35",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-ecoglide-concealed-drawer-slide-cdseg40-400mm",
@@ -48815,7 +48924,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-eco-1.jpg",
+  "image": "/images/photos/N-a1387ce2f2.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "400 mm",
@@ -48825,7 +48934,8 @@
    "Height adjustment": "0 to +3 mm"
   },
   "variantGroup": "hm-group-ebco-ecoglide-concealed-drawer-slide-cdseg40-400mm",
-  "variantLabel": "400mm, CDSEG40"
+  "variantLabel": "400mm, CDSEG40",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-ecoglide-concealed-drawer-slide-cdseg45-450mm",
@@ -48848,7 +48958,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-eco-1.jpg",
+  "image": "/images/photos/N-a1387ce2f2.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "450 mm",
@@ -48858,7 +48968,8 @@
    "Height adjustment": "0 to +3 mm"
   },
   "variantGroup": "hm-group-ebco-ecoglide-concealed-drawer-slide-cdseg40-400mm",
-  "variantLabel": "450mm, CDSEG45"
+  "variantLabel": "450mm, CDSEG45",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-ecoglide-concealed-drawer-slide-cdseg50-500mm",
@@ -48881,7 +48992,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-eco-1.jpg",
+  "image": "/images/photos/N-a1387ce2f2.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "500 mm",
@@ -48891,7 +49002,8 @@
    "Height adjustment": "0 to +3 mm"
   },
   "variantGroup": "hm-group-ebco-ecoglide-concealed-drawer-slide-cdseg40-400mm",
-  "variantLabel": "500mm, CDSEG50"
+  "variantLabel": "500mm, CDSEG50",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-ecoglide-concealed-drawer-slide-cdseg55-550mm",
@@ -48914,7 +49026,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-eco-1.jpg",
+  "image": "/images/photos/N-a1387ce2f2.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "550 mm",
@@ -48924,7 +49036,8 @@
    "Height adjustment": "0 to +3 mm"
   },
   "variantGroup": "hm-group-ebco-ecoglide-concealed-drawer-slide-cdseg40-400mm",
-  "variantLabel": "550mm, CDSEG55"
+  "variantLabel": "550mm, CDSEG55",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-sikaceram-255-large-tile-adhesive-25-kg",
@@ -49486,7 +49599,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/B-myk-tc.jpg",
+  "image": "/images/photos/N-d83d691e74.webp",
   "specs": {
    "Brand": "MYK Laticrete",
    "Capacity": "1 ltr",
@@ -49951,7 +50064,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/B-myk-mc.jpg",
+  "image": "/images/photos/N-f5def20df6.webp",
   "specs": {
    "Brand": "MYK Laticrete",
    "Weight": "450 ml",
@@ -50170,7 +50283,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-gola-5.jpg",
+  "image": "/images/photos/N-48519e72aa.webp",
   "specs": {
    "Brand": "Ebco",
    "Finish": "Black Finish",
@@ -50181,7 +50294,8 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-ebco-gola-profile-handle-for-modular-kitchen-shutters-gh3-b-top-black-finish",
-  "variantLabel": "GH2, A (Bottom)"
+  "variantLabel": "GH2, A (Bottom)",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-gola-profile-handle-for-modular-kitchen-shutters-gh2-b-top-black-finish",
@@ -50204,7 +50318,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-gola-5.jpg",
+  "image": "/images/photos/N-48519e72aa.webp",
   "specs": {
    "Brand": "Ebco",
    "Finish": "Black Finish",
@@ -50215,7 +50329,8 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-ebco-gola-profile-handle-for-modular-kitchen-shutters-gh3-b-top-black-finish",
-  "variantLabel": "GH2, B (Top)"
+  "variantLabel": "GH2, B (Top)",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-gola-profile-handle-for-modular-kitchen-shutters-gh3-a-bottom-black-finish",
@@ -52316,7 +52431,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/B-myk-fc.jpg",
+  "image": "/images/photos/N-1e2f3f7bc1.webp",
   "specs": {
    "Brand": "MYK Laticrete",
    "Weight": "180 gm",
@@ -52348,7 +52463,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/B-myk-fc.jpg",
+  "image": "/images/photos/N-aa412473d5.webp",
   "specs": {
    "Brand": "MYK Laticrete",
    "Weight": "450 gm",
@@ -54687,7 +54802,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ptfe-b.jpg",
+  "image": "/images/photos/N-cda5db20ac.webp",
   "specs": {
    "Brand": "Astral",
    "Colour": "White",
@@ -55892,7 +56007,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifebeam-black.jpg",
+  "image": "/images/photos/N-b09cee9835.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -55923,7 +56038,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifebeam-red.jpg",
+  "image": "/images/photos/N-b498f1abc5.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -55954,7 +56069,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifebeam-blue.jpg",
+  "image": "/images/photos/N-fe5f8eaf8f.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -55985,7 +56100,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifebeam-yellow.jpg",
+  "image": "/images/photos/N-db17290f0d.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -56016,7 +56131,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/E-havells-lifebeam-green.jpg",
+  "image": "/images/photos/N-5d4c818a60.webp",
   "specs": {
    "Brand": "Havells",
    "Length": "90 meter",
@@ -56623,7 +56738,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-plchd-2.jpg",
+  "image": "/images/photos/N-3c8deb353b.webp",
   "specs": {
    "Brand": "Ebco",
    "Capacity": "25 kg",
@@ -56631,7 +56746,8 @@
    "Size": "12 inch"
   },
   "variantGroup": "hm-group-ebco-pro-lift-heavy-duty-gas-pump-12-25kg-plchd-25",
-  "variantLabel": "25kg"
+  "variantLabel": "25kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-pro-lift-heavy-duty-gas-pump-12-inch-30kg-plchd-30",
@@ -56654,7 +56770,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-plchd-2.jpg",
+  "image": "/images/photos/N-3c8deb353b.webp",
   "specs": {
    "Brand": "Ebco",
    "Capacity": "30 kg",
@@ -56662,7 +56778,8 @@
    "Size": "12 inch"
   },
   "variantGroup": "hm-group-ebco-pro-lift-heavy-duty-gas-pump-12-25kg-plchd-25",
-  "variantLabel": "30kg"
+  "variantLabel": "30kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-pro-lift-heavy-duty-gas-pump-12-inch-35kg-plchd-35",
@@ -56685,7 +56802,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-plchd-2.jpg",
+  "image": "/images/photos/N-3c8deb353b.webp",
   "specs": {
    "Brand": "Ebco",
    "Capacity": "35 kg",
@@ -56693,7 +56810,8 @@
    "Size": "12 inch"
   },
   "variantGroup": "hm-group-ebco-pro-lift-heavy-duty-gas-pump-12-25kg-plchd-25",
-  "variantLabel": "35kg"
+  "variantLabel": "35kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ultratech-powergrout-ns-65-precision-grout-25-kg",
@@ -57596,7 +57714,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ara-kladx.jpg",
+  "image": "/images/photos/N-84bda8d4f9.webp",
   "specs": {
    "Brand": "Araldite",
    "Type": "Epoxy Resin Adhesive",
@@ -57610,7 +57728,8 @@
    "Packaging": "300 gm"
   },
   "variantGroup": "hm-group-araldite-klad-x-epoxy-resin-adhesive-1-5-kg",
-  "variantLabel": "300 gm"
+  "variantLabel": "300 gm",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-araldite-klad-x-epoxy-resin-adhesive-1-5-kg",
@@ -57633,7 +57752,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ara-kladx.jpg",
+  "image": "/images/photos/N-84bda8d4f9.webp",
   "specs": {
    "Brand": "Araldite",
    "Type": "Epoxy Resin Adhesive",
@@ -57652,7 +57771,8 @@
    "Pack sizes": "300 g, 1.5 kg"
   },
   "variantGroup": "hm-group-araldite-klad-x-epoxy-resin-adhesive-1-5-kg",
-  "variantLabel": "1.5 kg"
+  "variantLabel": "1.5 kg",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-taparia-1621-8n-insulated-combination-plier-with-joint-cutter-210-mm-8-inch",
@@ -57675,7 +57795,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-taparia-combination.jpg",
+  "image": "/images/photos/N-682937e124.webp",
   "specs": {
    "Brand": "Taparia",
    "Hand Tools Size": "210 mm, 8 inch",
@@ -57857,7 +57977,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-taparia-phosphate.jpg",
+  "image": "/images/photos/N-2b8b545832.webp",
   "specs": {
    "Brand": "Taparia",
    "Finish": "Phosphate Finish",
@@ -58734,7 +58854,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ara-270.jpg",
+  "image": "/images/photos/N-bdba83ad55.webp",
   "specs": {
    "Brand": "Araldite",
    "Packaging": "90 gm",
@@ -58742,7 +58862,8 @@
    "Clamping": "overnight"
   },
   "variantGroup": "hm-group-araldite-standard-epoxy-adhesive-90-gm",
-  "variantLabel": "90 gm"
+  "variantLabel": "90 gm",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-araldite-standard-epoxy-adhesive-180-gm",
@@ -58765,7 +58886,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/D-ara-270.jpg",
+  "image": "/images/photos/N-0e418978e3.webp",
   "specs": {
    "Brand": "Araldite",
    "Packaging": "180 gm",
@@ -58832,13 +58953,14 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-taparia-stillson.jpg",
+  "image": "/images/photos/N-6d08887d0b.webp",
   "specs": {
    "Brand": "Taparia",
    "Hand Tools Size": "300 mm, 12 inch",
    "Dimension": "300 mm",
    "Size": "12 inch"
-  }
+  },
+  "imageIsIllustration": true
  },
  {
   "id": "hm-hettich-innotech-lengthwise-railing-set-for-pot-pan-drawer-add-on-gallery-470-mm-silver",
@@ -58951,7 +59073,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-taparia-softface.jpg",
+  "image": "/images/photos/N-758e122b35.webp",
   "specs": {
    "Brand": "Taparia",
    "Hand Tools Size": "30 mm, 1 inch",
@@ -59226,7 +59348,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-taparia-sidecutting.jpg",
+  "image": "/images/photos/N-d16ab2ecef.webp",
   "specs": {
    "Brand": "Taparia",
    "Hand Tools Size": "205 mm, 8 inch",
@@ -59375,13 +59497,14 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-taparia-stillson.jpg",
+  "image": "/images/photos/N-6d08887d0b.webp",
   "specs": {
    "Brand": "Taparia",
    "Hand Tools Size": "450 mm, 18 inch",
    "Dimension": "450 mm",
    "Size": "18 inch"
-  }
+  },
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ozone-pvc-anti-skid-drawer-mat-grey-500-x-5000-mm-ok-asm-500x5000mm-grey",
@@ -59435,7 +59558,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/B-myk-212.jpg",
+  "image": "/images/photos/N-683fbbf29a.webp",
   "specs": {
    "Brand": "MYK Laticrete",
    "Weight": "4 kg",
@@ -59466,7 +59589,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-taparia-2in1.jpg",
+  "image": "/images/photos/N-dc4c040bf9.webp",
   "specs": {
    "Brand": "Taparia",
    "Hand Tools Size": "140 mm, 6 inch",
@@ -59735,7 +59858,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-taparia-longnose.jpg",
+  "image": "/images/photos/N-9342610874.webp",
   "specs": {
    "Brand": "Taparia",
    "Hand Tools Size": "165 mm, 6 inch",
@@ -59764,7 +59887,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-sl3-1.jpg",
+  "image": "/images/photos/N-80d912cb74.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "100 mm",
@@ -59773,7 +59896,8 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-ebco-sl-3-sofa-leg-4-piece-pack-black-with-gold-100mm",
-  "variantLabel": "100mm"
+  "variantLabel": "100mm",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sl-3-sofa-leg-4-piece-pack-black-with-gold-120mm",
@@ -59796,7 +59920,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-sl3-1.jpg",
+  "image": "/images/photos/N-80d912cb74.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "120 mm",
@@ -59805,7 +59929,8 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-ebco-sl-3-sofa-leg-4-piece-pack-black-with-gold-100mm",
-  "variantLabel": "120mm"
+  "variantLabel": "120mm",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sl-3-sofa-leg-4-piece-pack-black-with-gold-150mm",
@@ -59828,7 +59953,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-sl3-1.jpg",
+  "image": "/images/photos/N-80d912cb74.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "150 mm",
@@ -59837,7 +59962,8 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-ebco-sl-3-sofa-leg-4-piece-pack-black-with-gold-100mm",
-  "variantLabel": "150mm"
+  "variantLabel": "150mm",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-roff-t11-rainbow-tile-mate-cement-tile-joint-filler-white-1-kg",
@@ -59950,7 +60076,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-taparia-flat.jpg",
+  "image": "/images/photos/N-0c349db7c4.webp",
   "specs": {
    "Brand": "Taparia",
    "Hand Tools Size": "200 mm, 8 inch",
@@ -60034,7 +60160,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-taparia-neonbulbs.jpg",
+  "image": "/images/photos/N-f19c05c4ef.webp",
   "specs": {
    "Brand": "Taparia",
    "Hand Tools Size": "130 mm, 5 inch",
@@ -61414,7 +61540,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-freemans-tn.jpg",
+  "image": "/images/photos/N-4aa48702a0.webp",
   "specs": {
    "Brand": "Freemans",
    "Model": "Freemans - TN30",
@@ -61634,7 +61760,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/B-myk-ts.jpg",
+  "image": "/images/photos/N-1547e7deb9.webp",
   "specs": {
    "Brand": "MYK Laticrete",
    "Volume": "450 ml",
@@ -61719,7 +61845,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-sl5-2.jpg",
+  "image": "/images/photos/N-4548db9ce8.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "130 mm",
@@ -61728,7 +61854,8 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-ebco-sl-5-sofa-leg-4-piece-pack-black-150mm",
-  "variantLabel": "130mm"
+  "variantLabel": "130mm",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sl-5-sofa-leg-4-piece-pack-black-150mm",
@@ -61751,7 +61878,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-sl5-2.jpg",
+  "image": "/images/photos/N-4548db9ce8.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "150 mm",
@@ -61760,7 +61887,8 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-ebco-sl-5-sofa-leg-4-piece-pack-black-150mm",
-  "variantLabel": "150mm"
+  "variantLabel": "150mm",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-myk-laticrete-latapoxy-standard-two-component-epoxy-adhesive-180-gm",
@@ -61783,7 +61911,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/B-myk-std.jpg",
+  "image": "/images/photos/N-1f9479827e.webp",
   "specs": {
    "Brand": "MYK Laticrete",
    "Weight": "180 gm",
@@ -61872,7 +62000,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-sl2-1.jpg",
+  "image": "/images/photos/N-8efa7a20fb.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "100 mm",
@@ -61881,7 +62009,8 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-ebco-sl-2-sofa-leg-4-piece-pack-black-100mm",
-  "variantLabel": "100mm"
+  "variantLabel": "100mm",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sl-2-sofa-leg-4-piece-pack-black-120mm",
@@ -61904,7 +62033,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-sl2-1.jpg",
+  "image": "/images/photos/N-8efa7a20fb.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "120 mm",
@@ -61913,7 +62042,8 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-ebco-sl-2-sofa-leg-4-piece-pack-black-100mm",
-  "variantLabel": "120mm"
+  "variantLabel": "120mm",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sl-2-sofa-leg-4-piece-pack-black-150mm",
@@ -61936,7 +62066,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-sl2-1.jpg",
+  "image": "/images/photos/N-8efa7a20fb.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "150 mm",
@@ -61945,7 +62075,8 @@
    "Colour": "Black"
   },
   "variantGroup": "hm-group-ebco-sl-2-sofa-leg-4-piece-pack-black-100mm",
-  "variantLabel": "150mm"
+  "variantLabel": "150mm",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-hex-round-chisel-8-inch",
@@ -62052,7 +62183,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-sl1-2.jpg",
+  "image": "/images/photos/N-4f13552721.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "100 mm",
@@ -62060,7 +62191,8 @@
    "Dimension": "100mm"
   },
   "variantGroup": "hm-group-ebco-sl-1-sofa-leg-4-piece-pack-black-100mm",
-  "variantLabel": "100mm, Black"
+  "variantLabel": "100mm, Black",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sl-1-sofa-leg-4-piece-pack-brushed-gold-100mm",
@@ -62083,7 +62215,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-sl1-3.jpg",
+  "image": "/images/photos/N-37279c0237.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "100 mm",
@@ -62091,7 +62223,8 @@
    "Dimension": "100mm"
   },
   "variantGroup": "hm-group-ebco-sl-1-sofa-leg-4-piece-pack-black-100mm",
-  "variantLabel": "100mm, Brushed Gold"
+  "variantLabel": "100mm, Brushed Gold",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sl-1-sofa-leg-4-piece-pack-black-130mm",
@@ -62114,7 +62247,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-sl1-2.jpg",
+  "image": "/images/photos/N-4f13552721.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "130 mm",
@@ -62122,7 +62255,8 @@
    "Dimension": "130mm"
   },
   "variantGroup": "hm-group-ebco-sl-1-sofa-leg-4-piece-pack-black-100mm",
-  "variantLabel": "130mm, Black"
+  "variantLabel": "130mm, Black",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sl-1-sofa-leg-4-piece-pack-brushed-gold-130mm",
@@ -62145,7 +62279,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-sl1-3.jpg",
+  "image": "/images/photos/N-37279c0237.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "130 mm",
@@ -62153,7 +62287,8 @@
    "Dimension": "130mm"
   },
   "variantGroup": "hm-group-ebco-sl-1-sofa-leg-4-piece-pack-black-100mm",
-  "variantLabel": "130mm, Brushed Gold"
+  "variantLabel": "130mm, Brushed Gold",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sl-1-sofa-leg-4-piece-pack-black-150mm",
@@ -62176,7 +62311,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-sl1-2.jpg",
+  "image": "/images/photos/N-4f13552721.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "150 mm",
@@ -62184,7 +62319,8 @@
    "Dimension": "150mm"
   },
   "variantGroup": "hm-group-ebco-sl-1-sofa-leg-4-piece-pack-black-100mm",
-  "variantLabel": "150mm, Black"
+  "variantLabel": "150mm, Black",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-ebco-sl-1-sofa-leg-4-piece-pack-brushed-gold-150mm",
@@ -62207,7 +62343,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/A-ebco-sl1-3.jpg",
+  "image": "/images/photos/N-37279c0237.webp",
   "specs": {
    "Brand": "Ebco",
    "Size": "150 mm",
@@ -62215,7 +62351,8 @@
    "Dimension": "150mm"
   },
   "variantGroup": "hm-group-ebco-sl-1-sofa-leg-4-piece-pack-black-100mm",
-  "variantLabel": "150mm, Brushed Gold"
+  "variantLabel": "150mm, Brushed Gold",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-dagh-bar-bending-tool-heavy-quality-10-mm",
@@ -68057,7 +68194,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-bosch-gbl-650.jpg",
+  "image": "/images/photos/N-3f49e27fab.webp",
   "specs": {
    "Brand": "Bosch",
    "Part no.": "06019M40F0",
@@ -68829,14 +68966,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-taparia-insulated.jpg",
+  "image": "/images/photos/N-5978cba01d.webp",
   "specs": {
    "Brand": "Taparia",
    "Model Type": "934-I",
    "Hand Tools Size": "100 mm, 4 inch"
   },
   "variantGroup": "hm-group-taparia-934-i-insulated-screwdriver-100-mm-4-inch",
-  "variantLabel": "934-I, 100 mm, 4 inch"
+  "variantLabel": "934-I, 100 mm, 4 inch",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-taparia-936-i-insulated-screwdriver-150-mm-6-inch",
@@ -68859,14 +68997,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-taparia-insulated.jpg",
+  "image": "/images/photos/N-5978cba01d.webp",
   "specs": {
    "Brand": "Taparia",
    "Model Type": "936-I",
    "Hand Tools Size": "150 mm, 6 inch"
   },
   "variantGroup": "hm-group-taparia-934-i-insulated-screwdriver-100-mm-4-inch",
-  "variantLabel": "936-I, 150 mm, 6 inch"
+  "variantLabel": "936-I, 150 mm, 6 inch",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-taparia-937-i-insulated-screwdriver-200-mm-8-inch",
@@ -68889,14 +69028,15 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-taparia-insulated.jpg",
+  "image": "/images/photos/N-5978cba01d.webp",
   "specs": {
    "Brand": "Taparia",
    "Model Type": "937-I",
    "Hand Tools Size": "200 mm, 8 inch"
   },
   "variantGroup": "hm-group-taparia-934-i-insulated-screwdriver-100-mm-4-inch",
-  "variantLabel": "937-I, 200 mm, 8 inch"
+  "variantLabel": "937-I, 200 mm, 8 inch",
+  "imageIsIllustration": true
  },
  {
   "id": "hm-silicone-sealant-gun-manual-caulking-gun",
@@ -68946,7 +69086,7 @@
   "reviewCount": 0,
   "qrBatchVerified": false,
   "bisCertified": false,
-  "image": "/images/photos/C-taparia-sl05.jpg",
+  "image": "/images/photos/N-37e05f5ee4.webp",
   "specs": {
    "Brand": "Taparia",
    "Size": "12 inch",
