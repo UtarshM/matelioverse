@@ -337,7 +337,7 @@ export default function CheckoutModal() {
                       <span style={{ fontSize: 16 }}>🏢</span>
                       <div>
                         <div style={{ fontSize: 12.5, fontWeight: 700, color: '#0F172A' }}>B2B GST Invoicing</div>
-                        <div style={{ fontSize: 11, color: '#64748B' }}>18% Input Tax Credit with computerized invoices</div>
+                        <div style={{ fontSize: 11, color: '#64748B' }}>GST invoice, so you can claim input tax credit</div>
                       </div>
                     </div>
                     <input

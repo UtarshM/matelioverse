@@ -44,9 +44,10 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
       {/* Left: Image & Trust Highlights */}
       <div>
         <div
+          className="pdp-photo"
           style={{
             height: 380,
-            background: '#F8FAFC',
+            background: '#FFFFFF',
             border: '1px solid #E2E8F0',
             borderRadius: 16,
             display: 'flex',
@@ -115,7 +116,7 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
         </div>
 
         {product.drawing && (
-          <div style={{ marginTop: 16, border: '1px solid #E2E8F0', borderRadius: 16, padding: 16 }}>
+          <div className="pdp-drawing" style={{ marginTop: 16, border: '1px solid #E2E8F0', borderRadius: 16, padding: 16 }}>
             <h2 style={{ fontSize: 15, fontWeight: 800, color: '#0F172A', margin: '0 0 10px' }}>Dimensions</h2>
             <a href={product.drawing} target="_blank" rel="noopener noreferrer" aria-label="Open the dimension drawing full size">
               <img src={product.drawing} alt={`Dimensions of ${product.name}`} loading="lazy" style={{ width: '100%', maxHeight: 420, objectFit: 'contain', display: 'block' }} />
@@ -175,7 +176,7 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
 
         {/* Price Box */}
         <div style={{ background: '#F8FAFC', border: '1px solid #E2E8F0', borderRadius: 14, padding: '16px 20px', marginBottom: 20 }}>
-          <div style={{ display: 'flex', alignItems: 'baseline', gap: 12 }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', columnGap: 12 }}>
             <span style={{ fontSize: 32, fontWeight: 900, color: '#0F172A' }}>
               {rupees(currentUnitPrice)}
             </span>
@@ -296,7 +297,7 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
         )}
 
         {/* Quantity Stepper & ADD CTA */}
-        <div style={{ display: 'flex', gap: 16, alignItems: 'center', marginBottom: 28 }}>
+        <div className="pdp-buy" style={{ display: 'flex', gap: 16, alignItems: 'center', marginBottom: 28 }}>
           <div style={{ display: 'flex', alignItems: 'center', border: '1.5px solid #CBD5E1', borderRadius: 12, overflow: 'hidden', height: 48 }}>
             <button
               type="button"
@@ -339,8 +340,8 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
               boxShadow: '0 4px 16px rgba(0, 168, 107, 0.35)',
             }}
           >
-            <span>ADD TO SITE CART</span>
-            <span>· {rupees(currentUnitPrice * qty)}</span>
+            <span style={{ whiteSpace: 'nowrap' }}>ADD TO CART</span>
+            <span style={{ whiteSpace: 'nowrap' }}>· {rupees(currentUnitPrice * qty)}</span>
           </button>
         </div>
 

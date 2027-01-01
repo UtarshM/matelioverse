@@ -1,6 +1,6 @@
 'use client';
 
-import React, { Suspense, useState, useMemo, useEffect } from 'react';
+import React, { Suspense, useState, useMemo, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { Product } from '@/types';
@@ -83,6 +83,14 @@ export default function CategoriesPage() {
     return Array.from(new Set([0, 1].flatMap((i) => departments.flatMap((d) => d.brands[i] || [])))).slice(0, 20);
   }, [selectedCategory, departments]);
 
+  const categoryName = departments.find((d) => d.slug === selectedCategory)?.name;
+  const isBrowsingAll = selectedCategory === 'all' && selectedBrand === 'all' && !searchQuery.trim();
+  const resultsRef = useRef<HTMLDivElement>(null);
+  const goToPage = (page: number) => {
+    setCurrentPage(page);
+    resultsRef.current?.scrollIntoView({ behavior: 'smooth' });
+  };
+
   const subcategories = departments.find((d) => d.slug === selectedCategory)?.subcategories || [];
 
   const PAGE_SIZE = 36;
@@ -149,17 +157,17 @@ export default function CategoriesPage() {
           <span style={{ color: '#0F172A', fontWeight: 700 }}>Catalog &amp; Categories</span>
         </div>
 
-        <div style={{ marginBottom: 24 }}>
-          <h1 style={{ fontSize: 30, fontWeight: 900, color: '#0F172A', marginBottom: 6 }}>
-            Building Materials Catalog
+        <div style={{ marginBottom: isBrowsingAll ? 24 : 14 }}>
+          <h1 style={{ fontSize: 'clamp(22px, 5vw, 30px)', lineHeight: 1.25, fontWeight: 900, color: '#0F172A', marginBottom: 6, overflowWrap: 'anywhere' }}>
+            {searchQuery.trim() ? `Results for “${searchQuery.trim()}”` : categoryName || (selectedBrand !== 'all' ? selectedBrand : 'Building Materials Catalog')}
           </h1>
-          <p style={{ fontSize: 14, color: '#64748B' }}>
+          {isBrowsingAll && <p style={{ fontSize: 14, color: '#64748B' }}>
             Verified proprietary brands &amp; essential construction supplies across {departments.length > 0 && `${departments.length} `}core categories with direct-from-plant wholesale pricing
-          </p>
+          </p>}
         </div>
 
         {/* Matelio Private Label Brands Highlight Banner (#FCEFD2) */}
-        <div
+        {isBrowsingAll && <div
           style={{
             background: '#FCEFD2',
             border: '1.5px solid #F59E0B',
@@ -207,7 +215,7 @@ export default function CategoriesPage() {
           >
             <span>{onlyPrivateLabels ? '✓ Showing Own Brands' : '⭐ View Own Brands Only'}</span>
           </button>
-        </div>
+        </div>}
 
         {/* Filter Controls Bar */}
         <div
@@ -243,7 +251,7 @@ export default function CategoriesPage() {
             </div>
 
             {/* SLA Toggles */}
-            <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+            <div className="cat-sla-row" style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
               <button
                 type="button"
                 onClick={() => setSelectedSla('all')}
@@ -452,7 +460,7 @@ export default function CategoriesPage() {
         </div>
 
         {/* Results Counter */}
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 18, flexWrap: 'wrap', gap: 8 }}>
+        <div ref={resultsRef} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 18, flexWrap: 'wrap', gap: 8, scrollMarginTop: 190 }}>
           <div style={{ fontSize: 14, color: '#64748B' }}>
             Showing <strong>{totalProducts > 0 ? (currentPage - 1) * PAGE_SIZE + 1 : 0}–{Math.min(currentPage * PAGE_SIZE, totalProducts)}</strong> of <strong>{totalProducts.toLocaleString()}</strong> verified materials
             {selectedCategory !== 'all' && (
@@ -469,7 +477,7 @@ export default function CategoriesPage() {
             href="/rfq"
             style={{ fontSize: 13, fontWeight: 700, color: 'var(--primary-orange)', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: 4 }}
           >
-            <span>Need Custom Tonnage or Wholesale BOQ? Request Quote →</span>
+            <span>Large order? Get a quote →</span>
           </Link>
         </div>
 
@@ -521,8 +529,7 @@ export default function CategoriesPage() {
               <button
                 type="button"
                 onClick={() => {
-                  setCurrentPage((p) => Math.max(1, p - 1));
-                  window.scrollTo({ top: 400, behavior: 'smooth' });
+                  goToPage(Math.max(1, currentPage - 1));
                 }}
                 disabled={currentPage === 1}
                 style={{
@@ -556,8 +563,7 @@ export default function CategoriesPage() {
                     key={pageNum}
                     type="button"
                     onClick={() => {
-                      setCurrentPage(pageNum);
-                      window.scrollTo({ top: 400, behavior: 'smooth' });
+                      goToPage(pageNum);
                     }}
                     style={{
                       width: 40,
@@ -580,8 +586,7 @@ export default function CategoriesPage() {
               <button
                 type="button"
                 onClick={() => {
-                  setCurrentPage((p) => Math.min(totalPages, p + 1));
-                  window.scrollTo({ top: 400, behavior: 'smooth' });
+                  goToPage(Math.min(totalPages, currentPage + 1));
                 }}
                 disabled={currentPage === totalPages}
                 style={{

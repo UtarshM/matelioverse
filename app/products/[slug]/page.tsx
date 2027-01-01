@@ -105,7 +105,7 @@ export default function ProductDetailPage({ params }: Props) {
       <div style={{ background: '#F8FAFC', minHeight: '90vh', padding: '24px 0 60px 0' }}>
         <div className="site-container">
           {/* Breadcrumb Navigation */}
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13, color: '#64748B', marginBottom: 20 }}>
+          <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: 8, fontSize: 13, color: '#64748B', marginBottom: 20 }}>
             <Link href="/" style={{ textDecoration: 'none', color: '#64748B' }}>Home</Link>
             <span>›</span>
             <Link href="/categories" style={{ textDecoration: 'none', color: '#64748B' }}>Categories</Link>
@@ -113,8 +113,8 @@ export default function ProductDetailPage({ params }: Props) {
             <Link href={categoryHref} style={{ textDecoration: 'none', color: '#64748B' }}>
               {product.category}
             </Link>
-            <span>›</span>
-            <span style={{ color: '#0F172A', fontWeight: 700 }}>{product.name}</span>
+            <span className="desk-only">›</span>
+            <span className="desk-only" style={{ color: '#0F172A', fontWeight: 700 }}>{product.name}</span>
           </div>
 
           {/* Interactive PDP Client Component */}

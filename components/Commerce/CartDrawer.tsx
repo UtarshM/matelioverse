@@ -163,13 +163,13 @@ export default function CartDrawer() {
         {items.length > 0 && (
           <div className="cart-drawer-footer">
             <div className="cart-summary-row">
-              <span>Items Subtotal</span>
-              <span style={{ fontWeight: 700, color: '#0F172A' }}>{rupees(subtotal)}</span>
+              <span>{savings > 0 ? 'Total MRP' : 'Items Subtotal'}</span>
+              <span style={{ fontWeight: 700, color: '#0F172A' }}>{rupees(subtotal + savings)}</span>
             </div>
 
             {savings > 0 && (
               <div className="cart-summary-row" style={{ color: '#059669', fontWeight: 700 }}>
-                <span>Total Wholesale Savings</span>
+                <span>You save</span>
                 <span>-{rupees(savings)}</span>
               </div>
             )}

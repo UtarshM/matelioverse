@@ -57,7 +57,7 @@ export default function ProductCard({ product }: ProductCardProps) {
         className="product-card-hover"
       >
         {/* Image & Badges Container */}
-        <div className="pc-img" style={{ position: 'relative', height: 180, background: '#F8FAFC', overflow: 'hidden' }}>
+        <div className="pc-img" style={{ position: 'relative', height: 180, background: '#FFFFFF', overflow: 'hidden' }}>
           <Link href={`/products/${product.slug}`} style={{ display: 'block', width: '100%', height: '100%' }}>
             <img
               src={product.image}

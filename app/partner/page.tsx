@@ -137,7 +137,7 @@ export default function PartnerPage() {
             </div>
 
             {/* Pincode Availability Checker */}
-            <form onSubmit={handlePincodeCheck} style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
+            <form onSubmit={handlePincodeCheck} style={{ display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
               <input
                 type="text"
                 value={checkPincode}

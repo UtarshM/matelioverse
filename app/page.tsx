@@ -119,6 +119,43 @@ export default function HomePage() {
       </section>
 
       {/* ==========================================================================
+           PROMOTIONAL OFFER BANNER SLIDER
+           ========================================================================== */}
+      <PromoBannerSlider />
+
+      <ShopCategories />
+
+      {/* ==========================================================================
+           PRODUCT GRID 1: A MIX FROM ALL CATEGORIES
+           ========================================================================== */}
+      <section style={{ padding: '24px 0 40px 0', background: '#F8FAFC' }}>
+        <div className="site-container">
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: 20 }}>
+            <div>
+              <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, background: 'var(--secondary-mint)', color: 'var(--secondary-green)', padding: '2px 8px', borderRadius: 6, fontSize: 11, fontWeight: 800, textTransform: 'uppercase', marginBottom: 4 }}>
+                ⚡ No Minimum Order
+              </div>
+              <h2 className="section-title-h2" style={{ fontSize: 24, margin: '2px 0 4px 0' }}>
+                Popular Materials
+              </h2>
+              <p style={{ fontSize: 13.5, color: '#64748B' }}>
+                Cement, plywood, paints, tools, locks, electricals and more, delivered to your site
+              </p>
+            </div>
+            <Link href="/categories" style={{ fontSize: 13, fontWeight: 700, color: 'var(--primary-green)', textDecoration: 'none' }}>
+              View All Products ›
+            </Link>
+          </div>
+
+          <div className="pc-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 20 }}>
+            {popular.map((prod) => (
+              <ProductCard key={prod.id} product={prod} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ==========================================================================
            "WHERE WE DELIVER" SERVICEABLE HUBS & LIVE SLA STRIP
            ========================================================================== */}
       <section style={{ background: '#F8FAFC', borderBottom: '1px solid #E2E8F0', padding: '20px 0' }}>
@@ -185,43 +222,6 @@ export default function HomePage() {
                 </div>
               );
             })}
-          </div>
-        </div>
-      </section>
-
-      {/* ==========================================================================
-           PROMOTIONAL OFFER BANNER SLIDER
-           ========================================================================== */}
-      <PromoBannerSlider />
-
-      <ShopCategories />
-
-      {/* ==========================================================================
-           PRODUCT GRID 1: A MIX FROM ALL CATEGORIES
-           ========================================================================== */}
-      <section style={{ padding: '24px 0 40px 0', background: '#F8FAFC' }}>
-        <div className="site-container">
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: 20 }}>
-            <div>
-              <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, background: 'var(--secondary-mint)', color: 'var(--secondary-green)', padding: '2px 8px', borderRadius: 6, fontSize: 11, fontWeight: 800, textTransform: 'uppercase', marginBottom: 4 }}>
-                ⚡ No Minimum Order
-              </div>
-              <h2 className="section-title-h2" style={{ fontSize: 24, margin: '2px 0 4px 0' }}>
-                Popular Materials
-              </h2>
-              <p style={{ fontSize: 13.5, color: '#64748B' }}>
-                Cement, plywood, paints, tools, locks, electricals and more, delivered to your site
-              </p>
-            </div>
-            <Link href="/categories" style={{ fontSize: 13, fontWeight: 700, color: 'var(--primary-green)', textDecoration: 'none' }}>
-              View All Products ›
-            </Link>
-          </div>
-
-          <div className="pc-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 20 }}>
-            {popular.map((prod) => (
-              <ProductCard key={prod.id} product={prod} />
-            ))}
           </div>
         </div>
       </section>
