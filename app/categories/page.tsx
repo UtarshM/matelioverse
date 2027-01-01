@@ -6,6 +6,7 @@ import { useSearchParams } from 'next/navigation';
 import { Product } from '@/types';
 import { PRODUCTS as OWN_BRANDS } from '@/data/products';
 import ProductCard from '@/components/Commerce/ProductCard';
+import CatalogueFilters, { KINDS, NO_NARROWING, type Facets, type Narrowing } from '@/components/Commerce/CatalogueFilters';
 import { useDepartments } from '@/lib/useDepartments';
 
 const PVT_BRANDS = [
@@ -44,21 +45,55 @@ function UrlWatcher({ onChange }: { onChange: (params: URLSearchParams) => void 
   return null;
 }
 
+interface View extends Narrowing {
+  category: string;
+  sub: string; // only within a category
+  brand: string;
+  sla: string;
+  pvt: boolean;
+  q: string;
+  page: number;
+}
+const EVERYTHING: View = { ...NO_NARROWING, category: 'all', sub: '', brand: 'all', sla: 'all', pvt: false, q: '', page: 1 };
+
+/** The same words in the page's address and in the request for products. */
+function toParams(v: View) {
+  const params = new URLSearchParams();
+  const set = (key: string, value: string) => value && value !== 'all' && params.set(key, value);
+  set('category', v.category);
+  set('sub', v.sub);
+  set('brand', v.brand);
+  set('sla', v.sla);
+  set('pvt', v.pvt ? 'true' : '');
+  set('q', v.q.trim());
+  set('sort', v.sort);
+  set('min', v.min);
+  set('max', v.max);
+  set('off', v.off);
+  set('stock', v.stock ? 'true' : '');
+  KINDS.forEach((kind) => v[kind].forEach((value) => params.append(kind, value)));
+  set('page', v.page > 1 ? String(v.page) : '');
+  return params;
+}
+
 export default function CategoriesPage() {
-  const [selectedCategory, setSelectedCategory] = useState<string>('all');
-  const [selectedSub, setSelectedSub] = useState<string>(''); // only within a category
-  const [selectedBrand, setSelectedBrand] = useState<string>('all');
-  const [selectedSla, setSelectedSla] = useState<'all' | 'instant' | 'scheduled'>('all');
-  const [onlyPrivateLabels, setOnlyPrivateLabels] = useState(false);
-  const [searchQuery, setSearchQuery] = useState('');
+  const [view, setView] = useState<View>(EVERYTHING);
+  const [isUrlRead, setIsUrlRead] = useState(false);
+  const { category: selectedCategory, sub: selectedSub, brand: selectedBrand, sla: selectedSla, pvt: onlyPrivateLabels, q: searchQuery, page: currentPage } = view;
+  /** Another choice starts at page 1 again. */
+  const change = (patch: Partial<View>) => setView((v) => ({ ...v, page: 1, ...patch }));
+  const setSelectedSub = (sub: string) => change({ sub });
+  const setSelectedBrand = (brand: string) => change({ brand });
+  const setSelectedSla = (sla: string) => change({ sla });
+  const setOnlyPrivateLabels = (pvt: boolean) => change({ pvt });
+  const setSearchQuery = (q: string) => change({ q });
   const [correctedQuery, setCorrectedQuery] = useState<string | null>(null);
   const departments = useDepartments();
   const allCount = departments.reduce((sum, d) => sum + d.count, 0);
 
   const handleSelectCategory = (slug: string) => {
-    setSelectedCategory(slug);
-    setSelectedSub('');
-    setSelectedBrand('all');
+    // Another category has other sizes, colours and materials
+    change({ category: slug, sub: '', brand: 'all', size: [], colour: [], finish: [], material: [] });
   };
 
   /** Shows what the link asks for. Anything the link does not mention goes back to "all". */
@@ -69,58 +104,69 @@ export default function CategoriesPage() {
     const ownBrand = PVT_BRANDS.find((b) => b.toLowerCase() === target.toLowerCase());
     const isOldLink = !target.startsWith('dept-');
     // Old links put our own brands in other categories: there the brand alone finds them
-    setSelectedCategory((isOldLink ? brand === 'all' && !ownBrand && OLD_CATEGORIES[target] : target) || 'all');
-    setSelectedSub(isOldLink ? '' : params.get('sub') || '');
-    setSelectedBrand(ownBrand || brand);
-    setSearchQuery(params.get('q') || params.get('search') || '');
-    setSelectedSla('all');
-    setOnlyPrivateLabels(false);
+    setView({
+      category: (isOldLink ? brand === 'all' && !ownBrand && OLD_CATEGORIES[target] : target) || 'all',
+      sub: isOldLink ? '' : params.get('sub') || '',
+      brand: ownBrand || brand,
+      q: params.get('q') || params.get('search') || '',
+      sla: params.get('sla') || 'all',
+      pvt: params.get('pvt') === 'true',
+      sort: params.get('sort') || '',
+      min: params.get('min') || '',
+      max: params.get('max') || '',
+      off: params.get('off') || '',
+      stock: params.get('stock') === 'true',
+      size: params.getAll('size'),
+      colour: params.getAll('colour'),
+      finish: params.getAll('finish'),
+      material: params.getAll('material'),
+      page: Math.max(1, parseInt(params.get('page') || '', 10) || 1),
+    });
+    setIsUrlRead(true);
   };
 
+  // The address follows the choices, so that Back from a product and a shared link show the same list.
+  // The browser's own function: through Next, each typed letter would come back as a new link
+  useEffect(() => {
+    if (!isUrlRead) return;
+    const query = toParams(view).toString();
+    History.prototype.replaceState.call(window.history, window.history.state, '', `${window.location.pathname}${query ? `?${query}` : ''}`);
+  }, [view, isUrlRead]);
+
+  const [facets, setFacets] = useState<Facets>({});
+  const [foundBrands, setFoundBrands] = useState<string[]>([]);
   const activeBrands = useMemo(() => {
+    if (searchQuery.trim() && foundBrands.length) return foundBrands; // the brands of what was searched for
     if (selectedCategory !== 'all') return departments.find((d) => d.slug === selectedCategory)?.brands || [];
     // The biggest brands of every category
     return Array.from(new Set([0, 1].flatMap((i) => departments.flatMap((d) => d.brands[i] || [])))).slice(0, 20);
-  }, [selectedCategory, departments]);
+  }, [selectedCategory, departments, searchQuery, foundBrands]);
 
   const categoryName = departments.find((d) => d.slug === selectedCategory)?.name;
   const isBrowsingAll = selectedCategory === 'all' && selectedBrand === 'all' && !searchQuery.trim();
   const resultsRef = useRef<HTMLDivElement>(null);
   const goToPage = (page: number) => {
-    setCurrentPage(page);
+    setView((v) => ({ ...v, page }));
     resultsRef.current?.scrollIntoView({ behavior: 'smooth' });
   };
 
   const subcategories = departments.find((d) => d.slug === selectedCategory)?.subcategories || [];
 
   const PAGE_SIZE = 36;
-  const [currentPage, setCurrentPage] = useState(1);
-
-  // Reset to page 1 on filter changes
-  useEffect(() => {
-    setCurrentPage(1);
-  }, [selectedCategory, selectedSub, selectedBrand, selectedSla, onlyPrivateLabels, searchQuery]);
-
-
   const [products, setProducts] = useState<Product[]>(OWN_BRANDS);
   const [totalProducts, setTotalProducts] = useState<number>(OWN_BRANDS.length);
   const [totalPages, setTotalPages] = useState<number>(1);
   const [isLoading, setIsLoading] = useState<boolean>(false);
 
   useEffect(() => {
+    if (!isUrlRead) return; // not the whole catalogue first
     let isCancelled = false;
     const fetchCatalog = async () => {
       setIsLoading(true);
       try {
-        const params = new URLSearchParams();
-        params.set('page', currentPage.toString());
+        const params = toParams(view);
         params.set('limit', PAGE_SIZE.toString());
-        if (selectedCategory !== 'all') params.set('category', selectedCategory);
-        if (selectedSub) params.set('sub', selectedSub);
-        if (selectedBrand !== 'all') params.set('brand', selectedBrand);
-        if (selectedSla !== 'all') params.set('sla', selectedSla);
-        if (onlyPrivateLabels) params.set('pvt', 'true');
-        if (searchQuery.trim()) params.set('q', searchQuery.trim());
+        params.set('facets', '1');
 
         const res = await fetch(`/api/products?${params.toString()}`);
         if (!res.ok) throw new Error('Failed to fetch materials');
@@ -130,6 +176,8 @@ export default function CategoriesPage() {
           setTotalProducts(data.total || 0);
           setTotalPages(data.totalPages || 1);
           setCorrectedQuery(data.correctedQuery || null);
+          setFacets(data.facets || {});
+          if (view.brand === 'all') setFoundBrands((data.facets?.brand || []).map((o: { value: string }) => o.value));
         }
       } catch (err) {
         console.error('Catalog fetch error:', err);
@@ -142,7 +190,7 @@ export default function CategoriesPage() {
     return () => {
       isCancelled = true;
     };
-  }, [currentPage, selectedCategory, selectedSub, selectedBrand, selectedSla, onlyPrivateLabels, searchQuery]);
+  }, [view, isUrlRead]);
 
   return (
     <div style={{ background: '#F8FAFC', minHeight: '80vh', padding: '24px 0 60px 0' }}>
@@ -459,6 +507,8 @@ export default function CategoriesPage() {
           )}
         </div>
 
+        <CatalogueFilters value={view} facets={isBrowsingAll ? { ...facets, size: [] } : facets /* wires and tiles share no sizes */} total={totalProducts} isLoading={isLoading} onChange={change} />
+
         {/* Results Counter */}
         <div ref={resultsRef} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 18, flexWrap: 'wrap', gap: 8, scrollMarginTop: 190 }}>
           <div style={{ fontSize: 14, color: '#64748B' }}>
@@ -492,15 +542,12 @@ export default function CategoriesPage() {
             <span style={{ fontSize: 40, display: 'block', marginBottom: 10 }}>🔍</span>
             <h3 style={{ fontSize: 18, fontWeight: 800, color: '#0F172A', marginBottom: 6 }}>No matching materials found</h3>
             <p style={{ fontSize: 13.5, color: '#64748B', maxWidth: 360, margin: '0 auto 16px auto' }}>
-              Try loosening your brand or delivery filters, or submit an RFQ to get custom factory sourcing.
+              Try fewer filters or a shorter word, or submit an RFQ to get custom factory sourcing.
             </p>
             <button
               type="button"
               onClick={() => {
-                handleSelectCategory('all');
-                setSelectedSla('all');
-                setOnlyPrivateLabels(false);
-                setSearchQuery('');
+                setView(EVERYTHING);
               }}
               style={{
                 background: 'var(--primary-green)',

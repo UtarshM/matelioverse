@@ -4,6 +4,7 @@ import { gzip } from 'zlib';
 import { APP_LIST, collapseVariants, variantsOf } from '@/lib/appCatalogue';
 import { departmentOf } from '@/lib/departments';
 import { alsoCalled, appQuery, buildVocabulary, correctQuery, hasText, isTapKind, normaliseSizes } from '@/lib/search';
+import { facetsOf, narrow, readNarrowing } from '@/lib/productFilters';
 import { searchRank } from '@/lib/searchRank';
 import type { Product } from '@/types';
 
@@ -31,7 +32,7 @@ function commonFilters(list: Product[], { sla, pvtOnly }: Filters) {
   return list.filter((p) => (sla === 'all' || p.slaType === sla) && (!pvtOnly || p.isPrivateLabel));
 }
 
-/** One card per product, words in any order, sizes and local words understood, typos corrected. */
+/** Every size of every match: words in any order, sizes and local words understood, typos corrected. */
 function findApp(f: Filters): { list: Product[]; correctedQuery: string | null } {
   const { category, sub, brand } = f;
   const filtered = commonFilters(APP_LIST, f).filter((p) => {
@@ -45,7 +46,7 @@ function findApp(f: Filters): { list: Product[]; correctedQuery: string | null }
   });
 
   const query = appQuery(f.typed);
-  if (!query) return { list: collapseVariants(filtered), correctedQuery: null };
+  if (!query) return { list: filtered, correctedQuery: null };
 
   const matching = (q: string) => filtered.filter((p) => hasText(APP_TEXT.get(p.id) || '', q));
   const matchingAllWords = (q: string) => {
@@ -96,7 +97,7 @@ function findApp(f: Filters): { list: Product[]; correctedQuery: string | null }
     .map((p) => ({ p, rank: rank(p) }))
     .sort((a, b) => b.rank - a.rank)
     .map((x) => x.p);
-  return { list: collapseVariants(found), correctedQuery };
+  return { list: found, correctedQuery };
 }
 
 /** The products of the website and of every app version. `catalog` (sent by the app) makes no difference. */
@@ -126,7 +127,9 @@ export async function GET(request: NextRequest) {
     typed: (searchParams.get('q') || '').trim().toLowerCase(),
   };
 
-  const { list: filtered, correctedQuery } = findApp(filters);
+  const { list, correctedQuery } = findApp(filters);
+  const narrowing = readNarrowing(searchParams);
+  const filtered = collapseVariants(narrow(list, narrowing)); // one card per product
 
   const total = filtered.length;
   const totalPages = Math.ceil(total / limit) || 1;
@@ -141,6 +144,7 @@ export async function GET(request: NextRequest) {
     page: safePage,
     limit,
     correctedQuery,
+    ...(searchParams.get('facets') === '1' && { facets: facetsOf(list, narrowing) }),
   });
   const headers: Record<string, string> = {
     'Content-Type': 'application/json',
