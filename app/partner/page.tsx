@@ -349,10 +349,11 @@ export default function PartnerPage() {
               <form onSubmit={handleSubmit}>
                 <div className="two-col-stack" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 14, marginBottom: 14 }}>
                   <div>
-                    <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
+                    <label htmlFor="partner-1" style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
                       Full Name *
                     </label>
                     <input
+                      id="partner-1"
                       type="text"
                       required
                       placeholder="Your Name"
@@ -362,10 +363,11 @@ export default function PartnerPage() {
                     />
                   </div>
                   <div>
-                    <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
+                    <label htmlFor="partner-2" style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
                       Mobile Number *
                     </label>
                     <input
+                      id="partner-2"
                       type="tel"
                       required
                       pattern="[6-9][0-9]{9}"
@@ -381,10 +383,11 @@ export default function PartnerPage() {
 
                 <div className="two-col-stack" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 14, marginBottom: 14 }}>
                   <div>
-                    <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
+                    <label htmlFor="partner-3" style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
                       Target City / District *
                     </label>
                     <input
+                      id="partner-3"
                       type="text"
                       required
                       placeholder="Ahmedabad, Surat, Vadodara, etc."
@@ -394,10 +397,11 @@ export default function PartnerPage() {
                     />
                   </div>
                   <div>
-                    <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
+                    <label htmlFor="partner-4" style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
                       Postal Pincode *
                     </label>
                     <input
+                      id="partner-4"
                       type="text"
                       required
                       placeholder="e.g. 382421"
@@ -409,10 +413,11 @@ export default function PartnerPage() {
                 </div>
 
                 <div style={{ marginBottom: 20 }}>
-                  <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
+                  <label htmlFor="partner-5" style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
                     Current Business Profile &amp; Experience
                   </label>
                   <select
+                    id="partner-5"
                     value={formData.currentBusiness}
                     onChange={(e) => setFormData({ ...formData, currentBusiness: e.target.value })}
                     style={{ width: '100%', border: '1.5px solid #CBD5E1', padding: '10px 14px', borderRadius: 10, fontSize: 13.5, background: '#fff' }}

@@ -38,6 +38,7 @@ export default function HomePage() {
 
   return (
     <div>
+      <h1 style={{ position: 'absolute', width: 1, height: 1, overflow: 'hidden', clipPath: 'inset(50%)' }}>Building materials, bath fittings and hardware online</h1>
       {/* ==========================================================================
            QUICK-COMMERCE EXPRESS DELIVERY STRIP & PINCODE CHECKER
            ========================================================================== */}

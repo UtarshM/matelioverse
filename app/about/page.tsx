@@ -3,7 +3,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'About Us | Matelioverse — India’s Smartest Building Materials Platform',
+  title: 'About Us',
   description: 'Learn about Matelioverse, our mission to modernize India’s ₹100,000 Cr construction retail market, our proprietary private labels, and backing by BuilditIndia.',
 };
 

@@ -137,10 +137,11 @@ export default function ContactPage() {
 
                 <form onSubmit={handleSubmit}>
                   <div style={{ marginBottom: 14 }}>
-                    <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
+                    <label htmlFor="contact-1" style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
                       Your Name *
                     </label>
                     <input
+                      id="contact-1"
                       type="text"
                       required
                       placeholder="Full Name"
@@ -152,10 +153,11 @@ export default function ContactPage() {
 
                   <div className="two-col-stack" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12, marginBottom: 14 }}>
                     <div>
-                      <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
+                      <label htmlFor="contact-2" style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
                         Mobile Phone *
                       </label>
                       <input
+                        id="contact-2"
                         type="tel"
                         required
                         pattern="[6-9][0-9]{9}"
@@ -167,10 +169,11 @@ export default function ContactPage() {
                       />
                     </div>
                     <div>
-                      <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
+                      <label htmlFor="contact-3" style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
                         Email (Optional)
                       </label>
                       <input
+                        id="contact-3"
                         type="email"
                         placeholder="name@company.com"
                         value={formData.email}
@@ -181,10 +184,11 @@ export default function ContactPage() {
                   </div>
 
                   <div style={{ marginBottom: 14 }}>
-                    <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
+                    <label htmlFor="contact-4" style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
                       Inquiry Category
                     </label>
                     <select
+                      id="contact-4"
                       value={formData.subject}
                       onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                       style={{ width: '100%', border: '1.5px solid #CBD5E1', padding: '10px 14px', borderRadius: 10, fontSize: 13.5, background: '#fff' }}
@@ -198,10 +202,11 @@ export default function ContactPage() {
                   </div>
 
                   <div style={{ marginBottom: 20 }}>
-                    <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
+                    <label htmlFor="contact-5" style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
                       Message or Site Details *
                     </label>
                     <textarea
+                      id="contact-5"
                       rows={4}
                       required
                       minLength={5}

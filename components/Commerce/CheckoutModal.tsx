@@ -307,10 +307,11 @@ export default function CheckoutModal() {
 
                 {/* Delivery Site Address */}
                 <div style={{ marginBottom: 14 }}>
-                  <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
+                  <label htmlFor="commerce-check-1" style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
                     Delivery Site Address &amp; Gate Location *
                   </label>
                   <input
+                    id="commerce-check-1"
                     type="text"
                     required
                     minLength={10}

@@ -66,7 +66,20 @@ const LOCAL_WORDS: Record<string, string> = {
   phawda: 'pavda', fawda: 'pavda', pavdo: 'pavda',
   tasla: 'ghamela', tagaru: 'ghamela', balti: 'bucket',
   keel: 'nail', khili: 'nail', pech: 'screw', rassi: 'rope',
+  // common typing slips that are too short to correct by themselves
+  pant: 'paint', pants: 'paint', hinj: 'hinge', hinjes: 'hinge', tils: 'tiles', wshbasin: 'wash basin',
+  // Hindi
+  'नल': 'faucet', 'सीमेंट': 'cement', 'सीमेन्ट': 'cement', 'सरिया': 'tmt rebar', 'पेंट': 'paint', 'रंग': 'paint', 'टाइल': 'tile', 'टाइल्स': 'tile',
+  'पाइप': 'pipe', 'तार': 'wire', 'ताला': 'lock', 'कब्जा': 'hinge', 'सिंक': 'sink', 'टॉयलेट': 'toilet', 'कमोड': 'toilet', 'पंखा': 'fan',
+  'कील': 'nail', 'पेंच': 'screw', 'रस्सी': 'rope', 'बाल्टी': 'bucket', 'हथौड़ा': 'hammer', 'गीजर': 'geyser', 'गीज़र': 'geyser', 'प्लाईवुड': 'plywood', 'रेती': 'sand', 'रेत': 'sand',
+  // Gujarati
+  'નળ': 'faucet', 'સિમેન્ટ': 'cement', 'સળિયા': 'tmt rebar', 'સળિયો': 'tmt rebar', 'રંગ': 'paint', 'પેઇન્ટ': 'paint', 'કલર': 'paint', 'ટાઇલ': 'tile', 'ટાઇલ્સ': 'tile', 'ટાઈલ્સ': 'tile',
+  'પાઇપ': 'pipe', 'પાઈપ': 'pipe', 'વાયર': 'wire', 'તાળું': 'lock', 'મિજાગરા': 'hinge', 'સિંક': 'sink', 'ટોઇલેટ': 'toilet', 'કમોડ': 'toilet', 'પંખો': 'fan',
+  'ખીલી': 'nail', 'સ્ક્રૂ': 'screw', 'દોરડું': 'rope', 'ડોલ': 'bucket', 'હથોડી': 'hammer', 'ગીઝર': 'geyser', 'પ્લાયવુડ': 'plywood', 'રેતી': 'sand',
 };
+
+/** Two words that mean one product. */
+const LOCAL_PHRASES: [RegExp, string][] = [[/\bflush(?:ing)? tanks?\b/g, 'cistern']];
 
 /** Taps are called cocks, mixers and spouts: these kinds are found with "tap" and "faucet" too. */
 const TAPS = new Set(['Basin Taps & Mixers', 'Bib & Angle Cocks', 'Wall Mixers & Bath Spouts', 'Kitchen Faucets']);
@@ -100,7 +113,7 @@ export function normaliseSizes(s: string): string {
 
 /** What the app searches for, from what was typed. */
 export const appQuery = (typed: string) =>
-  normaliseSizes(typed).split(' ').map((w) => (Object.hasOwn(LOCAL_WORDS, w) ? LOCAL_WORDS[w] : w)).join(' ');
+  LOCAL_PHRASES.reduce((q, [from, to]) => q.replace(from, to), normaliseSizes(typed)).split(' ').map((w) => (Object.hasOwn(LOCAL_WORDS, w) ? LOCAL_WORDS[w] : w)).join(' ');
 
 /** Text search where a number must be the whole number: "1inch" is not in "11inch", "6mm" is not in "16mm". */
 export function hasText(hay: string, q: string): boolean {

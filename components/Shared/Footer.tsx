@@ -119,13 +119,11 @@ export default function Footer() {
             © {new Date().getFullYear()} All Rights Reserved by <span style={{ color: '#F97938', fontWeight: 700 }}>Matelioverse</span> · Powered by BuilditIndia
           </p>
           <div className="footer-legal-links">
-            <Link href="/contact">Terms of Trade</Link>
-            <span>·</span>
             <Link href="/privacy">Privacy Policy</Link>
             <span>·</span>
-            <Link href="/contact">Shipping &amp; Delivery SLA</Link>
+            <Link href="/delivery">Delivery</Link>
             <span>·</span>
-            <Link href="/contact">Returns &amp; Replacement</Link>
+            <Link href="/contact">Contact</Link>
           </div>
         </div>
       </div>

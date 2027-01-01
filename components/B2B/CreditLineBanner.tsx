@@ -144,10 +144,11 @@ export default function CreditLineBanner() {
               ) : (
                 <form onSubmit={handleApply}>
                   <div style={{ marginBottom: 14 }}>
-                    <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
+                    <label htmlFor="b2b-credi-1" style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
                       Firm / Contracting Entity Name *
                     </label>
                     <input
+                      id="b2b-credi-1"
                       type="text"
                       required
                       placeholder="e.g. Apex Infra Projects Pvt Ltd"
@@ -158,10 +159,11 @@ export default function CreditLineBanner() {
                   </div>
 
                   <div style={{ marginBottom: 14 }}>
-                    <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
+                    <label htmlFor="b2b-credi-2" style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
                       GSTIN Number *
                     </label>
                     <input
+                      id="b2b-credi-2"
                       type="text"
                       required
                       placeholder="e.g. 24AAACB1234A1Z5"
@@ -173,10 +175,11 @@ export default function CreditLineBanner() {
 
                   <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, marginBottom: 18 }}>
                     <div>
-                      <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
+                      <label htmlFor="b2b-credi-3" style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
                         Annual Turnover
                       </label>
                       <select
+                        id="b2b-credi-3"
                         value={creditForm.turnover}
                         onChange={(e) => setCreditForm({ ...creditForm, turnover: e.target.value })}
                         style={{ width: '100%', border: '1.5px solid #CBD5E1', padding: '10px 12px', borderRadius: 10, fontSize: 13.5, background: '#fff' }}
@@ -189,10 +192,11 @@ export default function CreditLineBanner() {
                     </div>
 
                     <div>
-                      <label style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
+                      <label htmlFor="b2b-credi-4" style={{ display: 'block', fontSize: 12, fontWeight: 700, color: '#334155', marginBottom: 6 }}>
                         Contact Mobile *
                       </label>
                       <input
+                        id="b2b-credi-4"
                         type="tel"
                         required
                         pattern="[6-9][0-9]{9}"

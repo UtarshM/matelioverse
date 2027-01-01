@@ -457,7 +457,7 @@ export default function LoginModal(props: LoginModalProps = {}) {
             </>
 
           <div style={{ textAlign: 'center', fontSize: 11, color: '#94A3B8', marginTop: 16 }}>
-            By continuing, you agree to Matelioverse&apos;s Terms of Trade and Privacy Policy.
+            By continuing, you agree to our <a href="/privacy" style={{ color: '#64748B', textDecoration: 'underline' }}>Privacy Policy</a>.
           </div>
         </div>
       </div>
