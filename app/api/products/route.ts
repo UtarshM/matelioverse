@@ -1,4 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { promisify } from 'util';
+import { gzip } from 'zlib';
 import { APP_LIST, collapseVariants, variantsOf } from '@/lib/appCatalogue';
 import { departmentOf } from '@/lib/departments';
 import { alsoCalled, appQuery, buildVocabulary, correctQuery, hasText, isTapKind, normaliseSizes } from '@/lib/search';
@@ -100,8 +102,8 @@ function findApp(f: Filters): { list: Product[]; correctedQuery: string | null }
 /** The products of the website and of every app version. `catalog` (sent by the app) makes no difference. */
 export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url);
-  const page = parseInt(searchParams.get('page') || '1', 10);
-  const limit = parseInt(searchParams.get('limit') || '36', 10);
+  const page = Math.max(1, parseInt(searchParams.get('page') || '', 10) || 1);
+  const limit = Math.max(1, parseInt(searchParams.get('limit') || '', 10) || 36);
   const group = searchParams.get('group');
   if (group) {
     const products = variantsOf(group);
@@ -132,19 +134,22 @@ export async function GET(request: NextRequest) {
   const start = (safePage - 1) * limit;
   const paginated = filtered.slice(start, start + limit);
 
-  return NextResponse.json(
-    {
-      products: paginated,
-      total,
-      totalPages,
-      page: safePage,
-      limit,
-      correctedQuery,
-    },
-    {
-      headers: {
-        'Cache-Control': 'public, max-age=60, s-maxage=3600',
-      },
-    }
-  );
+  const body = JSON.stringify({
+    products: paginated,
+    total,
+    totalPages,
+    page: safePage,
+    limit,
+    correctedQuery,
+  });
+  const headers: Record<string, string> = {
+    'Content-Type': 'application/json',
+    'Cache-Control': 'public, max-age=60, s-maxage=3600',
+    Vary: 'Accept-Encoding',
+  };
+  // The hosting does not compress this answer, and the full list is over 2 MB: too slow on a weak connection
+  if (body.length > 1400 && /\bgzip\b/.test(request.headers.get('accept-encoding') || '')) {
+    return new NextResponse(new Uint8Array(await promisify(gzip)(body)), { headers: { ...headers, 'Content-Encoding': 'gzip' } });
+  }
+  return new NextResponse(body, { headers });
 }
