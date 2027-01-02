@@ -333,10 +333,9 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
             onClick={handleAddToCart}
             disabled={!product.inStock}
             style={{
-              opacity: product.inStock ? 1 : 0.5,
               flex: 1,
               height: 48,
-              background: 'var(--primary-orange)',
+              background: product.inStock ? 'var(--primary-orange)' : '#64748B',
               color: '#FFFFFF',
               borderRadius: 12,
               fontWeight: 800,
@@ -347,11 +346,11 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
               gap: 10,
               border: 'none',
               cursor: product.inStock ? 'pointer' : 'not-allowed',
-              boxShadow: '0 4px 16px rgba(0, 168, 107, 0.35)',
+              boxShadow: product.inStock ? '0 4px 16px rgba(0, 168, 107, 0.35)' : 'none',
             }}
           >
-            <span style={{ whiteSpace: 'nowrap' }}>ADD TO CART</span>
-            <span style={{ whiteSpace: 'nowrap' }}>· {rupees(currentUnitPrice * qty)}</span>
+            <span style={{ whiteSpace: 'nowrap' }}>{product.inStock ? 'ADD TO CART' : 'OUT OF STOCK'}</span>
+            {product.inStock && <span style={{ whiteSpace: 'nowrap' }}>· {rupees(currentUnitPrice * qty)}</span>}
           </button>
         </div>
 
