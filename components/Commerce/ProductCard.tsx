@@ -112,8 +112,8 @@ export default function ProductCard({ product }: ProductCardProps) {
             <span
               style={{
                 position: 'absolute',
-                top: 10,
-                right: 10,
+                top: product.discountPercent > 0 ? 36 : 10, // the top right corner has the logo of the picture
+                left: 10,
                 background: '#FCEFD2',
                 color: '#92400E',
                 border: '1px solid #F59E0B',

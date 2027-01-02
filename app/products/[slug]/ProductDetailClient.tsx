@@ -97,7 +97,7 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
             <span
               style={{
                 position: 'absolute',
-                top: 14,
+                bottom: 14, // the top right corner has the logo of the picture
                 right: 14,
                 background: '#FCEFD2',
                 color: '#92400E',
