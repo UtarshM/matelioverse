@@ -18,7 +18,7 @@ export default function ClientShell({ children }: { children: React.ReactNode })
   const [isMobileDrawerOpen, setIsMobileDrawerOpen] = useState(false);
   const [isLoyaltyModalOpen, setIsLoyaltyModalOpen] = useState(false);
   const [isTrackingModalOpen, setIsTrackingModalOpen] = useState(false);
-  const { isLoginModalOpen, openLoginModal, closeLoginModal } = useAuth();
+  const { isLoggedIn, isLoginModalOpen, openLoginModal, closeLoginModal } = useAuth();
 
   return (
     <>
@@ -47,8 +47,9 @@ export default function ClientShell({ children }: { children: React.ReactNode })
         isOpen={isMobileDrawerOpen}
         onClose={() => setIsMobileDrawerOpen(false)}
         onOpenLogin={() => openLoginModal('login')}
+        onOpenRewards={() => setIsLoyaltyModalOpen(true)}
       />
-      <MobileBottomNav />
+      <MobileBottomNav onOpenAccount={() => (isLoggedIn ? setIsMobileDrawerOpen(true) : openLoginModal('login'))} />
     </>
   );
 }

@@ -18,7 +18,7 @@ const PRIVATE_LABEL_BRANDS = [
 ];
 
 export default function SubNav() {
-  const { currentHub } = useLocation();
+  const { currentHub, openLocationModal } = useLocation();
   const departments = useDepartments();
   const [activeCategorySlug, setActiveCategorySlug] = useState('');
   const activeCat = departments.find((c) => c.slug === activeCategorySlug) || departments[0];
@@ -31,9 +31,9 @@ export default function SubNav() {
           <div className="mob-delivery-badge">
             <span className="bolt">⚡</span> Matelio Fast: {currentHub.instantSla}
           </div>
-          <div className="mob-delivery-loc-text">
+          <button type="button" className="mob-delivery-loc-text" onClick={openLocationModal}>
             Hub: {currentHub.name} <span className="chevron">▾</span>
-          </div>
+          </button>
         </div>
       </div>
 
@@ -223,10 +223,10 @@ export default function SubNav() {
           </div>
 
           <div className="sub-nav-right-links">
-            <Link href="/categories" className="sub-link" style={{ fontWeight: 700, color: 'var(--primary-orange)' }}>
+            <Link href="/categories" className="sub-link" style={{ fontWeight: 700, color: 'var(--orange-text)' }}>
               Explore Catalog
             </Link>
-            <Link href="/rfq" className="sub-link" style={{ fontWeight: 700, color: 'var(--primary-orange)' }}>
+            <Link href="/rfq" className="sub-link" style={{ fontWeight: 700, color: 'var(--orange-text)' }}>
               ⚡ Bulk BOQ Quote
             </Link>
             <Link href="/about" className="sub-link">

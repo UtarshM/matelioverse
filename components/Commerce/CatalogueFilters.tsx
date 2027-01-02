@@ -13,13 +13,15 @@ export interface Narrowing {
   max: string;
   off: string;
   stock: boolean;
+  sla: string;
+  pvt: boolean;
   size: string[];
   colour: string[];
   finish: string[];
   material: string[];
 }
 
-export const NO_NARROWING: Narrowing = { sort: '', min: '', max: '', off: '', stock: false, size: [], colour: [], finish: [], material: [] };
+export const NO_NARROWING: Narrowing = { sort: '', min: '', max: '', off: '', stock: false, sla: 'all', pvt: false, size: [], colour: [], finish: [], material: [] };
 
 const TITLES: Record<Kind, string> = { size: 'Size or pack', colour: 'Colour', finish: 'Finish', material: 'Material' };
 const SORTS = [
@@ -35,6 +37,10 @@ const PRICES = [
   ['10000', '25000'],
   ['25000', ''],
 ];
+const DELIVERY = [
+  ['instant', '⚡ Matelio Fast (90 Mins)'],
+  ['scheduled', '🚚 Heavy Freight'],
+];
 const rupees = (v: string) => `₹${Number(v).toLocaleString('en-IN')}`;
 const priceLabel = (min: string, max: string) => (!min ? `Under ${rupees(max)}` : !max ? `${rupees(min)} and above` : `${rupees(min)} – ${rupees(max)}`);
 
@@ -44,10 +50,12 @@ interface Props {
   total: number;
   isLoading: boolean;
   onChange: (patch: Partial<Narrowing>) => void;
+  /** The brand buttons, in the same row as Filters and Sort. */
+  children?: React.ReactNode;
 }
 
 /** Filters button with its panel, sorting, and the chosen filters, each of which can be removed. */
-export default function CatalogueFilters({ value, facets, total, isLoading, onChange }: Props) {
+export default function CatalogueFilters({ value, facets, total, isLoading, onChange, children }: Props) {
   const panel = useRef<HTMLDialogElement>(null);
   const [price, setPrice] = useState({ min: value.min, max: value.max }); // used once typing is finished
   useEffect(() => setPrice({ min: value.min, max: value.max }), [value.min, value.max]);
@@ -75,6 +83,8 @@ export default function CatalogueFilters({ value, facets, total, isLoading, onCh
     ...(value.min || value.max ? [{ label: priceLabel(value.min, value.max), remove: () => onChange({ min: '', max: '' }) }] : []),
     ...(value.off ? [{ label: `${value.off}% off or more`, remove: () => onChange({ off: '' }) }] : []),
     ...(value.stock ? [{ label: 'In stock', remove: () => onChange({ stock: false }) }] : []),
+    ...DELIVERY.filter(([v]) => v === value.sla).map(([, label]) => ({ label, remove: () => onChange({ sla: 'all' }) })),
+    ...(value.pvt ? [{ label: 'Matelio brands', remove: () => onChange({ pvt: false }) }] : []),
     ...KINDS.flatMap((kind) => value[kind].map((v) => ({ label: v, remove: () => toggle(kind, v) }))),
   ];
 
@@ -119,6 +129,7 @@ export default function CatalogueFilters({ value, facets, total, isLoading, onCh
             ))}
           </select>
         </label>
+        {children}
       </div>
 
       {chosen.length > 0 && (
@@ -166,6 +177,13 @@ export default function CatalogueFilters({ value, facets, total, isLoading, onCh
               </div>
             </fieldset>
 
+            <fieldset>
+              <legend>Delivery</legend>
+              <div className="cf-chips">
+                {DELIVERY.map(([v, label]) => chip(label, value.sla === v, () => onChange({ sla: value.sla === v ? 'all' : v })))}
+              </div>
+            </fieldset>
+
             {KINDS.map((kind) => {
               const options = facets[kind] || [];
               // A filter with one choice does not narrow anything
@@ -184,6 +202,10 @@ export default function CatalogueFilters({ value, facets, total, isLoading, onCh
             <label className="cf-stock">
               <input type="checkbox" checked={value.stock} onChange={(e) => onChange({ stock: e.target.checked })} />
               In stock only
+            </label>
+            <label className="cf-stock">
+              <input type="checkbox" checked={value.pvt} onChange={(e) => onChange({ pvt: e.target.checked })} />
+              Matelio brands only
             </label>
           </div>
           <div className="cf-foot">

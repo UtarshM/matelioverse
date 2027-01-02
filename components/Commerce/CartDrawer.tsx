@@ -186,7 +186,7 @@ export default function CartDrawer() {
 
             <div className="cart-summary-row cart-summary-total">
               <span>Payable Amount</span>
-              <span style={{ color: 'var(--primary-orange)' }}>{rupees(totalAmount)}</span>
+              <span style={{ color: 'var(--orange-text)' }}>{rupees(totalAmount)}</span>
             </div>
 
             <button

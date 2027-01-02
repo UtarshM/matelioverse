@@ -130,7 +130,7 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
             <h2 style={{ fontSize: 15, fontWeight: 800, color: '#0F172A', margin: '0 0 10px' }}>Dimensions</h2>
             <a href={product.drawing} target="_blank" rel="noopener noreferrer" aria-label="Open the dimension drawing full size">
               <img src={product.drawing} alt={`Dimensions of ${product.name}`} loading="lazy" style={{ width: '100%', maxHeight: 420, objectFit: 'contain', display: 'block' }} />
-              <span style={{ display: 'block', marginTop: 8, fontSize: 12.5, fontWeight: 700, color: 'var(--primary-orange)' }}>Open full size</span>
+              <span style={{ display: 'block', marginTop: 8, fontSize: 12.5, fontWeight: 700, color: 'var(--orange-text)' }}>Open full size</span>
             </a>
           </div>
         )}
@@ -152,7 +152,7 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
       <div>
         {/* Brand & Category */}
         <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 8 }}>
-          <span style={{ fontSize: 13, fontWeight: 800, color: 'var(--primary-orange)', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
+          <span style={{ fontSize: 13, fontWeight: 800, color: 'var(--orange-text)', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
             {product.brand}
           </span>
           <span style={{ color: '#CBD5E1' }}>•</span>
@@ -160,7 +160,7 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
         </div>
 
         {/* Title */}
-        <h1 style={{ fontSize: 24, fontWeight: 900, color: '#0F172A', lineHeight: 1.3, marginBottom: 12 }}>
+        <h1 className="pdp-title" style={{ fontSize: 24, fontWeight: 900, color: '#0F172A', lineHeight: 1.3, marginBottom: 12 }}>
           {product.name}
         </h1>
 
@@ -192,7 +192,7 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
             </span>
             {product.mrp > currentUnitPrice && (
               <>
-                <span style={{ fontSize: 16, color: '#94A3B8', textDecoration: 'line-through' }}>
+                <span style={{ fontSize: 16, color: '#64748B', textDecoration: 'line-through' }}>
                   {rupees(product.mrp)}
                 </span>
                 <span style={{ fontSize: 13, color: '#059669', fontWeight: 800 }}>
@@ -219,7 +219,7 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
           <button
             type="button"
             onClick={openLocationModal}
-            style={{ fontSize: 12, fontWeight: 700, color: 'var(--primary-orange)', textDecoration: 'underline', border: 'none', background: 'none', cursor: 'pointer' }}
+            style={{ fontSize: 12, fontWeight: 700, color: 'var(--orange-text)', textDecoration: 'underline', border: 'none', background: 'none', cursor: 'pointer' }}
           >
             Change Pincode
           </button>
@@ -291,7 +291,7 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
                         <td style={{ padding: '8px 12px' }}>
                           {tier.maxQty ? `${tier.minQty} - ${tier.maxQty}` : `${tier.minQty}+${product.qrBatchVerified ? ' (Mill Direct)' : ''}`} {unitPlural(product.unit)}
                         </td>
-                        <td style={{ padding: '8px 12px', color: 'var(--primary-orange)', fontWeight: 800 }}>
+                        <td style={{ padding: '8px 12px', color: 'var(--orange-text)', fontWeight: 800 }}>
                           {rupees(tier.pricePerUnit)}
                         </td>
                         <td style={{ padding: '8px 12px', color: '#64748B' }}>
@@ -346,7 +346,7 @@ export default function ProductDetailClient({ product, sizes = [] }: { product: 
               gap: 10,
               border: 'none',
               cursor: product.inStock ? 'pointer' : 'not-allowed',
-              boxShadow: product.inStock ? '0 4px 16px rgba(0, 168, 107, 0.35)' : 'none',
+              boxShadow: product.inStock ? '0 4px 16px rgba(201, 79, 32, 0.25)' : 'none',
             }}
           >
             <span style={{ whiteSpace: 'nowrap' }}>{product.inStock ? 'ADD TO CART' : 'OUT OF STOCK'}</span>

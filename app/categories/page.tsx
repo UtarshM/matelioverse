@@ -49,12 +49,10 @@ interface View extends Narrowing {
   category: string;
   sub: string; // only within a category
   brand: string;
-  sla: string;
-  pvt: boolean;
   q: string;
   page: number;
 }
-const EVERYTHING: View = { ...NO_NARROWING, category: 'all', sub: '', brand: 'all', sla: 'all', pvt: false, q: '', page: 1 };
+const EVERYTHING: View = { ...NO_NARROWING, category: 'all', sub: '', brand: 'all', q: '', page: 1 };
 
 /** The same words in the page's address and in the request for products. */
 function toParams(v: View) {
@@ -79,17 +77,13 @@ function toParams(v: View) {
 export default function CategoriesPage() {
   const [view, setView] = useState<View>(EVERYTHING);
   const [isUrlRead, setIsUrlRead] = useState(false);
-  const { category: selectedCategory, sub: selectedSub, brand: selectedBrand, sla: selectedSla, pvt: onlyPrivateLabels, q: searchQuery, page: currentPage } = view;
+  const { category: selectedCategory, sub: selectedSub, brand: selectedBrand, q: searchQuery, page: currentPage } = view;
   /** Another choice starts at page 1 again. */
   const change = (patch: Partial<View>) => setView((v) => ({ ...v, page: 1, ...patch }));
   const setSelectedSub = (sub: string) => change({ sub });
   const setSelectedBrand = (brand: string) => change({ brand });
-  const setSelectedSla = (sla: string) => change({ sla });
-  const setOnlyPrivateLabels = (pvt: boolean) => change({ pvt });
-  const setSearchQuery = (q: string) => change({ q });
   const [correctedQuery, setCorrectedQuery] = useState<string | null>(null);
   const departments = useDepartments();
-  const allCount = departments.reduce((sum, d) => sum + d.count, 0);
 
   const handleSelectCategory = (slug: string) => {
     // Another category has other sizes, colours and materials
@@ -136,11 +130,15 @@ export default function CategoriesPage() {
   const [facets, setFacets] = useState<Facets>({});
   const [foundBrands, setFoundBrands] = useState<string[]>([]);
   const activeBrands = useMemo(() => {
-    if (searchQuery.trim() && foundBrands.length) return foundBrands; // the brands of what was searched for
-    if (selectedCategory !== 'all') return departments.find((d) => d.slug === selectedCategory)?.brands || [];
-    // The biggest brands of every category
-    return Array.from(new Set([0, 1].flatMap((i) => departments.flatMap((d) => d.brands[i] || [])))).slice(0, 20);
-  }, [selectedCategory, departments, searchQuery, foundBrands]);
+    // The brands of the chosen category and type, or of what was searched for
+    let brands = foundBrands;
+    if (selectedCategory === 'all' && !searchQuery.trim()) {
+      // The biggest brands of every category
+      brands = Array.from(new Set([0, 1].flatMap((i) => departments.flatMap((d) => d.brands[i] || [])))).slice(0, 20);
+    }
+    if (selectedBrand === 'all') return brands;
+    return [selectedBrand, ...brands.filter((b) => b !== selectedBrand)];
+  }, [selectedCategory, departments, searchQuery, foundBrands, selectedBrand]);
 
   const categoryName = departments.find((d) => d.slug === selectedCategory)?.name;
   const isBrowsingAll = selectedCategory === 'all' && selectedBrand === 'all' && !searchQuery.trim();
@@ -151,6 +149,15 @@ export default function CategoriesPage() {
   };
 
   const subcategories = departments.find((d) => d.slug === selectedCategory)?.subcategories || [];
+
+  const department = departments.find((d) => d.slug === selectedCategory);
+  const tiles = searchQuery.trim()
+    ? [] // the results come first
+    : department
+    ? [{ name: '', count: department.count, image: '' }, ...subcategories].map((s) => ({
+        key: s.name, id: undefined, name: s.name || 'All types', count: s.count, image: s.image, isOn: selectedSub === s.name, onClick: () => setSelectedSub(s.name),
+      }))
+    : departments.map((d) => ({ key: d.slug, id: d.slug, name: d.name, count: d.count, image: d.image, isOn: false, onClick: () => handleSelectCategory(d.slug) }));
 
   const PAGE_SIZE = 36;
   const [products, setProducts] = useState<Product[]>(OWN_BRANDS);
@@ -202,330 +209,71 @@ export default function CategoriesPage() {
         <div style={{ display: 'flex', alignItems: 'center', gap: 8, fontSize: 13, color: '#64748B', marginBottom: 12 }}>
           <Link href="/" style={{ textDecoration: 'none', color: '#64748B' }}>Home</Link>
           <span>›</span>
-          <span style={{ color: '#0F172A', fontWeight: 700 }}>Catalog &amp; Categories</span>
+          {selectedCategory === 'all' ? (
+            <span style={{ color: '#0F172A', fontWeight: 700 }}>All categories</span>
+          ) : (
+            <>
+              <button type="button" className="ct-back" onClick={() => handleSelectCategory('all')}>All categories</button>
+              <span>›</span>
+              <span style={{ color: '#0F172A', fontWeight: 700 }}>{categoryName}</span>
+            </>
+          )}
         </div>
 
         <div style={{ marginBottom: isBrowsingAll ? 24 : 14 }}>
           <h1 style={{ fontSize: 'clamp(22px, 5vw, 30px)', lineHeight: 1.25, fontWeight: 900, color: '#0F172A', marginBottom: 6, overflowWrap: 'anywhere' }}>
             {searchQuery.trim() ? `Results for “${searchQuery.trim()}”` : categoryName || (selectedBrand !== 'all' ? selectedBrand : 'Building Materials Catalog')}
           </h1>
+          {searchQuery.trim() && <button type="button" className="ct-back" style={{ fontSize: 14, textDecoration: 'underline' }} onClick={() => change({ q: '' })}>Clear search</button>}
           {isBrowsingAll && <p style={{ fontSize: 14, color: '#64748B' }}>
             Verified proprietary brands &amp; essential construction supplies across {departments.length > 0 && `${departments.length} `}core categories with direct-from-plant wholesale pricing
           </p>}
         </div>
 
-        {/* Matelio Private Label Brands Highlight Banner (#FCEFD2) */}
-        {isBrowsingAll && <div
-          style={{
-            background: '#FCEFD2',
-            border: '1.5px solid #F59E0B',
-            borderRadius: 16,
-            padding: '16px 20px',
-            marginBottom: 20,
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            flexWrap: 'wrap',
-            gap: 12,
-            boxShadow: '0 2px 10px rgba(180, 83, 9, 0.08)',
-          }}
-        >
-          <div style={{ maxWidth: 700 }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4 }}>
-              <span style={{ fontSize: 11, background: '#F59E0B', color: '#FFFFFF', padding: '2px 8px', borderRadius: 6, fontWeight: 800 }}>
-                ⭐ PROPRIETARY PRIVATE LABELS
-              </span>
-              <span style={{ fontSize: 12, fontWeight: 800, color: '#92400E' }}>
-                Higher Margins (20–35%) · Direct Plant Supply
-              </span>
-            </div>
-            <p style={{ fontSize: 12.5, color: '#78350F', margin: 0, lineHeight: 1.4 }}>
-              Boost retail profitability with Matelioverse certified own-brands: <strong>TileTrendz, Tuffar Steel, EzyWall Panels, Bondex, Sanivo, HydroLine, CemXtra, Strongfab, ReflectoGlass</strong>.
-            </p>
+        {/* Types of the chosen category, or all categories, with their pictures */}
+        {tiles.length > 1 && (
+          <div className="ct-tiles">
+            {tiles.map((t) => (
+              <button key={t.key} id={t.id} type="button" className="ct-tile" aria-pressed={t.isOn} onClick={t.onClick}>
+                <span className="ct-picture">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  {t.image ? <img src={t.image} alt="" loading="lazy" /> : 'All'}
+                </span>
+                <span className="ct-name">{t.name}</span>
+                <span className="ct-count">{t.count.toLocaleString('en-IN')}</span>
+              </button>
+            ))}
           </div>
-          <button
-            type="button"
-            onClick={() => setOnlyPrivateLabels(!onlyPrivateLabels)}
-            style={{
-              padding: '8px 18px',
-              borderRadius: 20,
-              fontSize: 12.5,
-              fontWeight: 800,
-              border: '1.5px solid #D97706',
-              background: onlyPrivateLabels ? '#D97706' : '#FFFFFF',
-              color: onlyPrivateLabels ? '#FFFFFF' : '#92400E',
-              cursor: 'pointer',
-              display: 'flex',
-              alignItems: 'center',
-              gap: 6,
-              boxShadow: '0 2px 6px rgba(180, 83, 9, 0.15)',
-            }}
-          >
-            <span>{onlyPrivateLabels ? '✓ Showing Own Brands' : '⭐ View Own Brands Only'}</span>
-          </button>
-        </div>}
+        )}
 
-        {/* Filter Controls Bar */}
-        <div
-          style={{
-            background: '#FFFFFF',
-            border: '1px solid #E2E8F0',
-            borderRadius: 16,
-            padding: '16px 20px',
-            marginBottom: 28,
-            boxShadow: '0 2px 8px rgba(0,0,0,0.02)',
-            display: 'flex',
-            flexDirection: 'column',
-            gap: 16,
-          }}
-        >
-          {/* Top Row: Search & Quick Toggles */}
-          <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between' }}>
-            <div style={{ flex: 1, minWidth: 'min(260px, 100%)' }}>
-              <input
-                type="text"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search products by brand (e.g. UltraTech, Fevicol, Hettich, Ozone)..."
-                style={{
-                  width: '100%',
-                  border: '1.5px solid #CBD5E1',
-                  borderRadius: 10,
-                  padding: '9px 14px',
-                  fontSize: 13.5,
-                  outline: 'none',
-                }}
-              />
-            </div>
-
-            {/* SLA Toggles */}
-            <div className="cat-sla-row" style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-              <button
-                type="button"
-                onClick={() => setSelectedSla('all')}
-                style={{
-                  padding: '8px 14px',
-                  borderRadius: 8,
-                  fontSize: 12.5,
-                  fontWeight: 700,
-                  border: `1.5px solid ${selectedSla === 'all' ? 'var(--primary-orange)' : '#CBD5E1'}`,
-                  background: selectedSla === 'all' ? 'var(--primary-orange-light)' : '#FFFFFF',
-                  color: selectedSla === 'all' ? 'var(--primary-orange-active)' : '#475569',
-                  cursor: 'pointer',
-                }}
-              >
-                All Delivery SLAs
-              </button>
-
-              <button
-                type="button"
-                onClick={() => setSelectedSla('instant')}
-                style={{
-                  padding: '8px 14px',
-                  borderRadius: 8,
-                  fontSize: 12.5,
-                  fontWeight: 700,
-                  border: `1.5px solid ${selectedSla === 'instant' ? 'var(--primary-orange)' : '#CBD5E1'}`,
-                  background: selectedSla === 'instant' ? 'var(--secondary-mint)' : '#FFFFFF',
-                  color: selectedSla === 'instant' ? 'var(--secondary-green)' : '#475569',
-                  cursor: 'pointer',
-                }}
-              >
-                ⚡ Matelio Fast (90 Mins)
-              </button>
-
-              <button
-                type="button"
-                onClick={() => setSelectedSla('scheduled')}
-                style={{
-                  padding: '8px 14px',
-                  borderRadius: 8,
-                  fontSize: 12.5,
-                  fontWeight: 700,
-                  border: `1.5px solid ${selectedSla === 'scheduled' ? 'var(--primary-orange)' : '#CBD5E1'}`,
-                  background: selectedSla === 'scheduled' ? 'var(--primary-orange-tint)' : '#FFFFFF',
-                  color: selectedSla === 'scheduled' ? 'var(--primary-orange-active)' : '#475569',
-                  cursor: 'pointer',
-                }}
-              >
-                🚚 Heavy Freight
-              </button>
-            </div>
-
-            {/* Private Label Toggle */}
-            <label style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 13, fontWeight: 700, color: '#0F172A', cursor: 'pointer' }}>
-              <input
-                type="checkbox"
-                checked={onlyPrivateLabels}
-                onChange={(e) => setOnlyPrivateLabels(e.target.checked)}
-                style={{ width: 16, height: 16, accentColor: 'var(--primary-orange)' }}
-              />
-              <span>Matelio Brands Only</span>
-            </label>
-          </div>
-
-          {/* Category Pills Scroller */}
-          <div style={{ display: 'flex', gap: 8, overflowX: 'auto', paddingBottom: 4 }}>
+        <CatalogueFilters value={view} facets={isBrowsingAll ? { ...facets, size: [] } : facets /* wires and tiles share no sizes */} total={totalProducts} isLoading={isLoading} onChange={change}>
+          {activeBrands.length > 1 && activeBrands.map((brand) => (
             <button
+              key={brand}
               type="button"
-              onClick={() => handleSelectCategory('all')}
-              style={{
-                padding: '6px 14px',
-                borderRadius: 20,
-                fontSize: 12,
-                fontWeight: 700,
-                whiteSpace: 'nowrap',
-                border: 'none',
-                background: selectedCategory === 'all' ? 'var(--secondary-green)' : '#F1F5F9',
-                color: selectedCategory === 'all' ? '#FFFFFF' : '#475569',
-                cursor: 'pointer',
-              }}
+              className="cf-chip"
+              aria-pressed={selectedBrand === brand}
+              onClick={() => setSelectedBrand(selectedBrand === brand ? 'all' : brand)}
             >
-              All Categories ({allCount.toLocaleString('en-IN')})
+              {brand}
+              {selectedBrand === brand && <span aria-hidden="true"> ✕</span>}
             </button>
-
-            {departments.map((d) => {
-              const isSelected = selectedCategory === d.slug;
-              return (
-                <button
-                  key={d.slug}
-                  id={d.slug}
-                  type="button"
-                  onClick={() => handleSelectCategory(d.slug)}
-                  style={{
-                    padding: '6px 14px',
-                    borderRadius: 20,
-                    fontSize: 12,
-                    fontWeight: 700,
-                    whiteSpace: 'nowrap',
-                    border: 'none',
-                    background: isSelected ? 'var(--primary-orange)' : 'var(--secondary-mint)',
-                    color: isSelected ? '#FFFFFF' : 'var(--secondary-green)',
-                    cursor: 'pointer',
-                  }}
-                >
-                  {d.name} ({d.count})
-                </button>
-              );
-            })}
-          </div>
-
-          {/* Sub-categories of the chosen category */}
-          {subcategories.length > 1 && (
-            <div style={{ display: 'flex', gap: 8, overflowX: 'auto', paddingBottom: 4 }}>
-              {[{ name: '', count: 0 }, ...subcategories].map((s) => {
-                const isSelected = selectedSub === s.name;
-                return (
-                  <button
-                    key={s.name}
-                    type="button"
-                    aria-pressed={isSelected}
-                    onClick={() => setSelectedSub(s.name)}
-                    style={{
-                      padding: '5px 12px',
-                      borderRadius: 14,
-                      fontSize: 12,
-                      fontWeight: isSelected ? 700 : 500,
-                      whiteSpace: 'nowrap',
-                      border: `1px solid ${isSelected ? 'var(--primary-orange)' : '#CBD5E1'}`,
-                      background: isSelected ? 'var(--primary-orange-light)' : '#FFFFFF',
-                      color: isSelected ? 'var(--primary-orange-active)' : '#475569',
-                      cursor: 'pointer',
-                    }}
-                  >
-                    {s.name ? `${s.name} (${s.count})` : 'All types'}
-                  </button>
-                );
-              })}
-            </div>
-          )}
-
-          {/* Associated Brands Filter Chips */}
-          {activeBrands.length > 0 && (
-            <div style={{ display: 'flex', alignItems: 'center', gap: 8, overflowX: 'auto', paddingTop: 10, borderTop: '1px dashed #E2E8F0' }}>
-              <span style={{ fontSize: 11.5, fontWeight: 700, color: '#64748B', whiteSpace: 'nowrap' }}>
-                🏷️ Brands:
-              </span>
-              <button
-                type="button"
-                onClick={() => setSelectedBrand('all')}
-                style={{
-                  padding: '4px 10px',
-                  borderRadius: 14,
-                  fontSize: 11.5,
-                  fontWeight: selectedBrand === 'all' ? 700 : 500,
-                  whiteSpace: 'nowrap',
-                  border: selectedBrand === 'all' ? '1.5px solid var(--primary-green)' : '1px solid #CBD5E1',
-                  background: selectedBrand === 'all' ? 'var(--secondary-mint)' : '#FFFFFF',
-                  color: selectedBrand === 'all' ? 'var(--secondary-green)' : '#475569',
-                  cursor: 'pointer',
-                }}
-              >
-                All Brands
-              </button>
-              {activeBrands.map((brand) => {
-                const isBrandSelected = selectedBrand === brand;
-                const isPvt = PVT_BRANDS.some(
-                  (b) => b.toLowerCase() === brand.toLowerCase() || brand.toLowerCase().includes(b.toLowerCase())
-                );
-                return (
-                  <button
-                    key={brand}
-                    type="button"
-                    onClick={() => setSelectedBrand(isBrandSelected ? 'all' : brand)}
-                    style={{
-                      padding: '4px 10px',
-                      borderRadius: 14,
-                      fontSize: 11.5,
-                      fontWeight: isBrandSelected || isPvt ? 700 : 500,
-                      whiteSpace: 'nowrap',
-                      border: isBrandSelected
-                        ? '1.5px solid var(--primary-orange)'
-                        : isPvt
-                        ? '1px solid #F59E0B'
-                        : '1px solid #CBD5E1',
-                      background: isBrandSelected
-                        ? 'var(--primary-orange-light)'
-                        : isPvt
-                        ? '#FCEFD2'
-                        : '#FFFFFF',
-                      color: isBrandSelected
-                        ? 'var(--primary-orange-active)'
-                        : isPvt
-                        ? '#92400E'
-                        : '#475569',
-                      cursor: 'pointer',
-                      transition: 'all 0.15s',
-                    }}
-                  >
-                    {isPvt && <span style={{ marginRight: 3 }}>⭐</span>}
-                    {brand}
-                  </button>
-                );
-              })}
-            </div>
-          )}
-        </div>
-
-        <CatalogueFilters value={view} facets={isBrowsingAll ? { ...facets, size: [] } : facets /* wires and tiles share no sizes */} total={totalProducts} isLoading={isLoading} onChange={change} />
+          ))}
+        </CatalogueFilters>
 
         {/* Results Counter */}
-        <div ref={resultsRef} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 18, flexWrap: 'wrap', gap: 8, scrollMarginTop: 190 }}>
+        <div ref={resultsRef} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 14, flexWrap: 'wrap', gap: 8, scrollMarginTop: 190 }}>
           <div style={{ fontSize: 14, color: '#64748B' }}>
-            Showing <strong>{totalProducts > 0 ? (currentPage - 1) * PAGE_SIZE + 1 : 0}–{Math.min(currentPage * PAGE_SIZE, totalProducts)}</strong> of <strong>{totalProducts.toLocaleString()}</strong> verified materials
-            {selectedCategory !== 'all' && (
-              <span> in <em>{selectedSub || departments.find((c) => c.slug === selectedCategory)?.name}</em></span>
-            )}
-            {selectedBrand !== 'all' && (
-              <span> by <strong>{selectedBrand}</strong></span>
-            )}
+            <strong style={{ color: '#0F172A' }}>{totalProducts.toLocaleString('en-IN')}</strong> {totalProducts === 1 ? 'product' : 'products'}
+            {selectedSub && <span> in {selectedSub}</span>}
+            {selectedBrand !== 'all' && <span> by {selectedBrand}</span>}
             {correctedQuery && (
               <span> for “{correctedQuery}”</span>
             )}
           </div>
           <Link
             href="/rfq"
-            style={{ fontSize: 13, fontWeight: 700, color: 'var(--primary-orange)', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: 4 }}
+            style={{ fontSize: 13, fontWeight: 700, color: 'var(--orange-text)', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: 4 }}
           >
             <span>Large order? Get a quote →</span>
           </Link>

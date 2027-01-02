@@ -8,9 +8,10 @@ interface MobileDrawerProps {
   isOpen: boolean;
   onClose: () => void;
   onOpenLogin: () => void;
+  onOpenRewards: () => void;
 }
 
-export default function MobileDrawer({ isOpen, onClose, onOpenLogin }: MobileDrawerProps) {
+export default function MobileDrawer({ isOpen, onClose, onOpenLogin, onOpenRewards }: MobileDrawerProps) {
   const { user, isLoggedIn, logout, openLoginModal } = useAuth();
   if (!isOpen) return null;
 
@@ -46,6 +47,9 @@ export default function MobileDrawer({ isOpen, onClose, onOpenLogin }: MobileDra
             <span>📄</span> <span>Bulk BOQ Quote</span>
             <span className="mob-badge-hot">INSTANT</span>
           </Link>
+          <button type="button" className="mob-drawer-link" style={{ width: '100%', border: 0, background: 'none', font: 'inherit', textAlign: 'left', cursor: 'pointer' }} onClick={() => { onClose(); onOpenRewards(); }}>
+            <span>🎁</span> <span>Matelio Cash &amp; Referrals</span>
+          </button>
           <Link href="/partner" className="mob-drawer-link" onClick={onClose}>
             <span>🤝</span> <span>Partner With Us</span>
             <span className="mob-badge-hot">FRANCHISE</span>

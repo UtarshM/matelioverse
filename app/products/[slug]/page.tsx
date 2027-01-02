@@ -135,7 +135,7 @@ export default function ProductDetailPage({ params }: Props) {
                 </div>
                 <Link
                   href={categoryHref}
-                  style={{ fontSize: 13, fontWeight: 700, color: 'var(--primary-orange)', textDecoration: 'none' }}
+                  style={{ fontSize: 13, fontWeight: 700, color: 'var(--orange-text)', textDecoration: 'none' }}
                 >
                   View Category ›
                 </Link>

@@ -163,7 +163,7 @@ export default function HomePage() {
         <div className="site-container">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 14, marginBottom: 14 }}>
             <div>
-              <div style={{ fontSize: 11.5, fontWeight: 800, color: 'var(--primary-orange)', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
+              <div style={{ fontSize: 11.5, fontWeight: 800, color: 'var(--orange-text)', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
                 Active Service Coverage
               </div>
               <h3 style={{ fontSize: 18, fontWeight: 900, color: '#0F172A', margin: '2px 0 0 0' }}>
@@ -244,7 +244,7 @@ export default function HomePage() {
                 Primary billet Fe550D TMT, OPC 53 cement, AAC panels, and vitrified tiles with computerized test sheets
               </p>
             </div>
-            <Link href="/rfq" style={{ fontSize: 13, fontWeight: 800, color: 'var(--primary-orange)', textDecoration: 'none' }}>
+            <Link href="/rfq" style={{ fontSize: 13, fontWeight: 800, color: 'var(--orange-text)', textDecoration: 'none' }}>
               Plan Bulk Consignment →
             </Link>
           </div>
@@ -454,7 +454,7 @@ export default function HomePage() {
                         {b.highlight}
                       </span>
                     </div>
-                    <div style={{ fontSize: 11.5, fontWeight: 700, color: 'var(--primary-orange)', textTransform: 'uppercase', marginBottom: 6 }}>
+                    <div style={{ fontSize: 11.5, fontWeight: 700, color: 'var(--orange-text)', textTransform: 'uppercase', marginBottom: 6 }}>
                       {b.category}
                     </div>
                     <p style={{ fontSize: 12.5, color: '#64748B', lineHeight: 1.45, margin: 0 }}>

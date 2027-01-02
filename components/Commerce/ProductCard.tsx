@@ -135,7 +135,7 @@ export default function ProductCard({ product }: ProductCardProps) {
           <div>
             {/* Brand and Unit */}
             <div className="pc-brand-row" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 4 }}>
-              <span style={{ fontSize: 11.5, fontWeight: 800, color: 'var(--primary-orange)', textTransform: 'uppercase' }}>
+              <span style={{ fontSize: 11.5, fontWeight: 800, color: 'var(--orange-text)', textTransform: 'uppercase' }}>
                 {product.brand}
               </span>
               <span style={{ fontSize: 11, color: '#64748B', fontWeight: 600 }}>
@@ -154,7 +154,7 @@ export default function ProductCard({ product }: ProductCardProps) {
             <div className="pc-trust" style={{ display: 'flex', gap: 6, flexWrap: 'wrap', marginBottom: 10 }}>
               {product.qrBatchVerified && (
                 <span className="trust-badge-pill" title="Lab Tested Batch Verification">
-                  <span style={{ color: 'var(--primary-orange)' }}>✓</span> QR Verified
+                  <span style={{ color: 'var(--orange-text)' }}>✓</span> QR Verified
                 </span>
               )}
               {product.bisCertified && (
@@ -201,7 +201,7 @@ export default function ProductCard({ product }: ProductCardProps) {
                   {rupees(product.sellingPrice)}
                 </span>
                 {product.mrp > product.sellingPrice && (
-                  <span style={{ fontSize: 12, color: '#94A3B8', textDecoration: 'line-through' }}>
+                  <span style={{ fontSize: 12, color: '#64748B', textDecoration: 'line-through' }}>
                     {rupees(product.mrp)}
                   </span>
                 )}
